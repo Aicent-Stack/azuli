@@ -4132,6 +4132,1511 @@
    "title_en": "The draft's first outside anchor",
    "title_zh": "\u8349\u7a3f\u7684\u7b2c\u4e00\u4e2a\u5916\u90e8\u951a\u70b9",
    "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://4f5ccc193fb697192d2eb7ea98797589.forge.iqa",
+    "rttp": "rttp://4f5ccc19.blog.aicent"
+   },
+   "date": "2026-11-10",
+   "digest": "4f5ccc193fb697192d2eb7ea98797589c46e82abe654f544a82834ac12a40c05",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "9e5c21e0e39819a5",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://4f5ccc193fb697192d2eb7ea98797589.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "22c9ca1f7caf7a1560fb522245129877bce09b655b0e46d9dbdf1df66d5c927de67da1a02ac96a3fb23012fe758da28717f29bd39606a26b9a841121738fff09",
+    "ts": 1794244880,
+    "v": 1
+   },
+   "sealed_at": 1794244880,
+   "slug": "six-families-one-draft",
+   "snapshot_en": {
+    "sha256": "cc96da092a27995e26b62455bbb0a82e87031d6ba30e181d460a642f7d8c7f21",
+    "url": "https://blog.aicent.com/six-families-one-draft/"
+   },
+   "snapshot_zh": {
+    "sha256": "30f2ea99dc03c0e432ed0c038ebbbe259e10f750ef203ffd2f8399aadb7ad632",
+    "url": "https://blog.aicent.com/zh/six-families-one-draft/"
+   },
+   "source_en": {
+    "path": "_src/six-families-one-draft.html",
+    "sha256": "43db561c7f8a93e5412d1d47b622dad4c5fd16a3f1452822b5e4dfe85bbea611"
+   },
+   "source_zh": {
+    "path": "_src_zh/six-families-one-draft.html",
+    "sha256": "befa5f3f444400c926eb27cc530bd8477ac35518f57314ad4ff6b72284135b9f"
+   },
+   "title_en": "Six families, one draft",
+   "title_zh": "\u516d\u4e2a\u5bb6\u65cf\uff0c\u4e00\u90e8\u8349\u6848",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://c9048b7235de6b3f27a063603cdea994.forge.iqa",
+    "rttp": "rttp://c9048b72.blog.aicent"
+   },
+   "date": "2026-11-10",
+   "digest": "c9048b7235de6b3f27a063603cdea994656c08c0597dbe0ceb6d8605113c4f13",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "de0d6f66216028bd",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://c9048b7235de6b3f27a063603cdea994.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "3f33fc7bb20e7d41b913c4f4b355be4619ed378510924cca5246cad52141580df530caf376e20666b65928cf72f4a6e6dca27965243f8d95e75bbc25cbb71a0f",
+    "ts": 1794244880,
+    "v": 1
+   },
+   "sealed_at": 1794244880,
+   "slug": "the-anchor-merges",
+   "snapshot_en": {
+    "sha256": "693035cb156f4e3a4f8c3c7bfca985ccb1cbcecc81f778130917efba31757b18",
+    "url": "https://blog.aicent.com/the-anchor-merges/"
+   },
+   "snapshot_zh": {
+    "sha256": "fe67c3c9338b4c70894d2552ec1561eb745c044a45b87bf156e27ba3a1523977",
+    "url": "https://blog.aicent.com/zh/the-anchor-merges/"
+   },
+   "source_en": {
+    "path": "_src/the-anchor-merges.html",
+    "sha256": "42b2a28b2ce8a937ea690afc6fac7ee9c33ce55891b2d7043e287d8916e60044"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-anchor-merges.html",
+    "sha256": "2b976bf7a382220e4ffd2748641257d1634a7acf3b29021c4d765aa2de7dd38e"
+   },
+   "title_en": "The anchor merges",
+   "title_zh": "\u951a\u70b9\u5408\u5e76\u4e86",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://1a170d241a9ca13ecfddd28dcd9ae5c2.forge.iqa",
+    "rttp": "rttp://1a170d24.blog.aicent"
+   },
+   "date": "2026-11-10",
+   "digest": "1a170d241a9ca13ecfddd28dcd9ae5c2ee8e050d91be1c71f6b757cba890cb1b",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "09b3106c2b0e8961",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://1a170d241a9ca13ecfddd28dcd9ae5c2.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "5980aa8c265fd4d72c0cbeedcdd5b7b012a54e7de694839e001f4999f0eb7836905805970f528b5daa716bdfe48cc36f48df11c26904e4376397cfbdae0def0f",
+    "ts": 1794244880,
+    "v": 1
+   },
+   "sealed_at": 1794244880,
+   "slug": "v132-reanchor",
+   "snapshot_en": {
+    "sha256": "ed52409390f13f4be99e6b0bc8c38313903ca553319fe3f70e0aea9bd8ca7e2d",
+    "url": "https://blog.aicent.com/v132-reanchor/"
+   },
+   "snapshot_zh": {
+    "sha256": "fdc25ca09aae31c505be201df8d8bb3356184c56c333491f6941a9ee120dfe02",
+    "url": "https://blog.aicent.com/zh/v132-reanchor/"
+   },
+   "source_en": {
+    "path": "_src/v132-reanchor.html",
+    "sha256": "3cb179fcbc5e08f4130bedeaeee8d5c5717548ddae4a1147157744c3947b429d"
+   },
+   "source_zh": {
+    "path": "_src_zh/v132-reanchor.html",
+    "sha256": "62288b6a904b9f6469169e5259025c4954807184e16e89575fae0e66d718a072"
+   },
+   "title_en": "Re-anchored: V1.3.2 points every vector at the draft",
+   "title_zh": "\u91cd\u65b0\u951a\u5b9a\uff1aV1.3.2 \u8ba9\u6bcf\u4e00\u6761\u5411\u91cf\u6307\u5411\u8349\u6848",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://9e567cb504391639349337701279af3c.forge.iqa",
+    "rttp": "rttp://9e567cb5.blog.aicent"
+   },
+   "date": "2026-11-10",
+   "digest": "9e567cb504391639349337701279af3ccbbaba732083ef2062d4d15a42a76c42",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "7945f2ff6a81da57",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://9e567cb504391639349337701279af3c.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "da9acffa6d271d8b53fa23657775235836c1001c7cc3260abfcfe78b694e44061f9f833cab8ad90ac9cf4078ab94fc7dcd7d1e419fd99685d3b39a5ba32d860b",
+    "ts": 1794245332,
+    "v": 1
+   },
+   "sealed_at": 1794245332,
+   "slug": "v132-reanchor",
+   "snapshot_en": {
+    "sha256": "e1f6a7ce43bf2e875dc11e86c1ee4b9b10216800993b01ed9f2db1934268a7cc",
+    "url": "https://blog.aicent.com/v132-reanchor/"
+   },
+   "snapshot_zh": {
+    "sha256": "bdcec5cdbc199a0fb148fd963e283ba862656031dc33e94afa9a4daa47352219",
+    "url": "https://blog.aicent.com/zh/v132-reanchor/"
+   },
+   "source_en": {
+    "path": "_src/v132-reanchor.html",
+    "sha256": "516291f4aedab557f205d6e049b42d43ac9c83a8c5ea235fd00dcd001ea0195b"
+   },
+   "source_zh": {
+    "path": "_src_zh/v132-reanchor.html",
+    "sha256": "626d28eab85954ac7ec4279a18737b3bf9dfc9a851fec78f7450bc18f41c7681"
+   },
+   "title_en": "Re-anchored: V1.3.2 points every vector at the draft",
+   "title_zh": "\u91cd\u65b0\u951a\u5b9a\uff1aV1.3.2 \u8ba9\u6bcf\u4e00\u6761\u5411\u91cf\u6307\u5411\u8349\u6848",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://90b15277de7afe6c78f714e1eeca89cb.forge.iqa",
+    "rttp": "rttp://90b15277.blog.aicent"
+   },
+   "date": "2026-11-10",
+   "digest": "90b15277de7afe6c78f714e1eeca89cbd685cd9bc493a92bb3a29ea877ecaad7",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "d9731e5e0cd94239",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://90b15277de7afe6c78f714e1eeca89cb.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "ea8d5d1fdf6db592bd4f27f07709b5b5124463443f2716d8732dfcd79de87b3b63e064ed2e0c17810d8435f451b8c58352507185dd5ff2d5a7f411a1c4aa0f06",
+    "ts": 1794245909,
+    "v": 1
+   },
+   "sealed_at": 1794245909,
+   "slug": "six-families-one-draft",
+   "snapshot_en": {
+    "sha256": "3237ae6434527e964eea18b3bf0ca945be2692d189ae04184fb05aabfac4f7ba",
+    "url": "https://blog.aicent.com/six-families-one-draft/"
+   },
+   "snapshot_zh": {
+    "sha256": "3de59880703cf3a51e22501f381f894cc926dc1f735ed09a77ccdcbe8991cec9",
+    "url": "https://blog.aicent.com/zh/six-families-one-draft/"
+   },
+   "source_en": {
+    "path": "_src/six-families-one-draft.html",
+    "sha256": "45555ecbfcc9cbbc63fe7ec9a21902daf4ca16231ffb41219d2d67edd1708b48"
+   },
+   "source_zh": {
+    "path": "_src_zh/six-families-one-draft.html",
+    "sha256": "818f6677124629d16443c9be3af0dabade096906594b39a9cc6285c8d406a72f"
+   },
+   "title_en": "Six families, one draft",
+   "title_zh": "\u516d\u4e2a\u5bb6\u65cf\uff0c\u4e00\u90e8\u8349\u6848",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://2b33176b248e0741ee7eaf6256b609d9.forge.iqa",
+    "rttp": "rttp://2b33176b.blog.aicent"
+   },
+   "date": "2026-11-10",
+   "digest": "2b33176b248e0741ee7eaf6256b609d9a863b9c872b08665e8b4bc517fe2b1ff",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "026334997c843e7f",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://2b33176b248e0741ee7eaf6256b609d9.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "3e7f23f8dd98855892d2dd50114da23a8db58a740fe672411d4e9391edc6dbf3a5f0fa27bfe0445139529f9365c9fd3746bcbec440c6568074876d1ef6185a01",
+    "ts": 1794245909,
+    "v": 1
+   },
+   "sealed_at": 1794245909,
+   "slug": "the-anchor-merges",
+   "snapshot_en": {
+    "sha256": "00f8735cfa683fd49d0bdee2951dc5dfaa749dbcc808714a16ae0ca10d83046c",
+    "url": "https://blog.aicent.com/the-anchor-merges/"
+   },
+   "snapshot_zh": {
+    "sha256": "04009d3c1a9a601182b521d573151ed73ac42078e0519c8e5a758a25b06857bb",
+    "url": "https://blog.aicent.com/zh/the-anchor-merges/"
+   },
+   "source_en": {
+    "path": "_src/the-anchor-merges.html",
+    "sha256": "26db65124b3e14b2b5052c4f108b9274c119565cfda129ed6bd1436c216835e3"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-anchor-merges.html",
+    "sha256": "800c31e0cfa24884d6addcd4f5283e182f7b0f1ee36f0a3f1330bd5e1869e169"
+   },
+   "title_en": "The anchor merges",
+   "title_zh": "\u951a\u70b9\u5408\u5e76\u4e86",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://1e48a745d9bd8116504d6cd441998fba.forge.iqa",
+    "rttp": "rttp://1e48a745.blog.aicent"
+   },
+   "date": "2026-11-10",
+   "digest": "1e48a745d9bd8116504d6cd441998fbaa86c8ca53292983a704dad033c036573",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "cbd38d1d977d424e",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://1e48a745d9bd8116504d6cd441998fba.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "3017938b15aee58f844ed46d55582d6094be803ae9ce4cb27f9328097c788da1d18074296eb327abb3aa0043ba51efd512f7297d9d1ee85aa05a4039ad4b8302",
+    "ts": 1794245909,
+    "v": 1
+   },
+   "sealed_at": 1794245909,
+   "slug": "v132-reanchor",
+   "snapshot_en": {
+    "sha256": "b38dbbf3bf6cdbf01ba77af8fdc7f40ed35dec10aa25b2563f7043451137bd17",
+    "url": "https://blog.aicent.com/v132-reanchor/"
+   },
+   "snapshot_zh": {
+    "sha256": "d35918d854ac31e4a8c7a5fdf4d88daddd8d8a67d5e8395934ce6875a2b5a2c2",
+    "url": "https://blog.aicent.com/zh/v132-reanchor/"
+   },
+   "source_en": {
+    "path": "_src/v132-reanchor.html",
+    "sha256": "6c2320842c6ddcfc2a5501c5a6c270f01a97170981f2fce99f984be36a389ef1"
+   },
+   "source_zh": {
+    "path": "_src_zh/v132-reanchor.html",
+    "sha256": "cb854b3e933d8e9d86b03a0fe2a4ef43ad3f7fcc40fcdc202555eaf9c70d7a33"
+   },
+   "title_en": "Re-anchored: V1.3.2 points every vector at the draft",
+   "title_zh": "\u91cd\u65b0\u951a\u5b9a\uff1aV1.3.2 \u8ba9\u6bcf\u4e00\u6761\u5411\u91cf\u6307\u5411\u8349\u6848",
+   "version": 3
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://c091e67144d2f950009cbb4a45bcde50.forge.iqa",
+    "rttp": "rttp://c091e671.blog.aicent"
+   },
+   "date": "2026-11-11",
+   "digest": "c091e67144d2f950009cbb4a45bcde50ad09328c64c66a8aec848b7124666875",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "f09732292a571f7e",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://c091e67144d2f950009cbb4a45bcde50.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "f30fae77e40ee4c1892b304b0b5e9e32f4bccca1e5829b12fed195d3c871addaf3c71805226653f1fede10f74957e50d195af1bc95c2a43958492cd8ad059806",
+    "ts": 1794382979,
+    "v": 1
+   },
+   "sealed_at": 1794382979,
+   "slug": "three-forms-of-adoption",
+   "snapshot_en": {
+    "sha256": "d354209bac35850a4735bef010046cab5a597c61114af24709aa552c5ca6a825",
+    "url": "https://blog.aicent.com/three-forms-of-adoption/"
+   },
+   "snapshot_zh": {
+    "sha256": "9f3c8b0193ca0a51abcd3455a0b8577ee81c2414e670e7fb7ea5e3ce93f00b7f",
+    "url": "https://blog.aicent.com/zh/three-forms-of-adoption/"
+   },
+   "source_en": {
+    "path": "_src/three-forms-of-adoption.html",
+    "sha256": "68aa9bfb7cf7c35e2de4e4899af3f3ad2bf71d39886160e80ed0113dce3157aa"
+   },
+   "source_zh": {
+    "path": "_src_zh/three-forms-of-adoption.html",
+    "sha256": "e44727b87ccb581458eeed8c2ce82e8c0d755014865f875d515fc869f5709c69"
+   },
+   "title_en": "Three forms of adoption",
+   "title_zh": "\u91c7\u7eb3\u7684\u4e09\u79cd\u5f62\u6001",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://365c7f0cff005bae6af73173db54a44f.forge.iqa",
+    "rttp": "rttp://365c7f0c.blog.aicent"
+   },
+   "date": "2026-11-13",
+   "digest": "365c7f0cff005bae6af73173db54a44f6a5e3bd6dc4f350f344530d3c968b9cb",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "c9f9876d3855bcd4",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://365c7f0cff005bae6af73173db54a44f.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "e516fc0694cca3b33686a6fe130f9921aaaf3beb827a36eeb7ef580a5b530c6ea366c34266aeb64248de2d4351ab03cd242e11082dc35063994373efff527c0f",
+    "ts": 1794522506,
+    "v": 1
+   },
+   "sealed_at": 1794522506,
+   "slug": "one-truth-three-forms",
+   "snapshot_en": {
+    "sha256": "0ead9c44d96c77ceda90f126402bc2cc91247b5dba85cf93cac4ac949aac2b64",
+    "url": "https://blog.aicent.com/one-truth-three-forms/"
+   },
+   "snapshot_zh": {
+    "sha256": "b2aeb57540e5a74c7e769cb8dc0d8ad231592380b154e1aa3386eb5bb48c2811",
+    "url": "https://blog.aicent.com/zh/one-truth-three-forms/"
+   },
+   "source_en": {
+    "path": "_src/one-truth-three-forms.html",
+    "sha256": "ce75a3927ae48d958ff29760bc96f0fe8b06bdec6c1c615cb2e5029ab65f2e53"
+   },
+   "source_zh": {
+    "path": "_src_zh/one-truth-three-forms.html",
+    "sha256": "722326cefd47ccfbf2a7ddcb2fc4895dc689b22b579b3b0032898bc54ceda667"
+   },
+   "title_en": "The endpoint is the proof: one spec, three forms, four tools",
+   "title_zh": "\u7aef\u70b9\u5373\u8bc1\u660e\uff1a\u4e00\u4e2a\u89c4\u8303\u3001\u4e09\u79cd\u5f62\u6001\u3001\u56db\u4e2a\u5de5\u5177",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://a9c67b46b03ec00998a70d6e531263b7.forge.iqa",
+    "rttp": "rttp://a9c67b46.blog.aicent"
+   },
+   "date": "2026-11-13",
+   "digest": "a9c67b46b03ec00998a70d6e531263b7901af41469dcb0f0d6c749c3410bf2de",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "08a30ce158d35884",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://a9c67b46b03ec00998a70d6e531263b7.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "7f8a614f617b702f40bcb852a2a0f7721c58ad269b4481fab02acbe1e973cb869fa22235cbcff67d1b9697656620d48011343ce394591833607c5142c8841008",
+    "ts": 1794523467,
+    "v": 1
+   },
+   "sealed_at": 1794523467,
+   "slug": "one-truth-three-forms",
+   "snapshot_en": {
+    "sha256": "3458b6bac90b35db258545342be52b36af86021273dc47ab75abab99a6cdbf1b",
+    "url": "https://blog.aicent.com/one-truth-three-forms/"
+   },
+   "snapshot_zh": {
+    "sha256": "503f29b8740e0ccdd76538adbd046ab2b38a3da65d2f2f6523f03e3a2afc328a",
+    "url": "https://blog.aicent.com/zh/one-truth-three-forms/"
+   },
+   "source_en": {
+    "path": "_src/one-truth-three-forms.html",
+    "sha256": "d53e9d3ee77353ed83aab7de9c90c06a8e8da183dcf3894553fb558679ea5a7f"
+   },
+   "source_zh": {
+    "path": "_src_zh/one-truth-three-forms.html",
+    "sha256": "e71d27c3d31120e4e778216bf0bac644937be989088b164e1b042d400daf34f6"
+   },
+   "title_en": "The endpoint is the proof: one spec, three forms, four tools",
+   "title_zh": "\u7aef\u70b9\u5373\u8bc1\u660e\uff1a\u4e00\u4e2a\u89c4\u8303\u3001\u4e09\u79cd\u5f62\u6001\u3001\u56db\u4e2a\u5de5\u5177",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://f3b3747af9a0b9c60c1ac49cd71e5141.forge.iqa",
+    "rttp": "rttp://f3b3747a.blog.aicent"
+   },
+   "date": "2026-11-10",
+   "digest": "f3b3747af9a0b9c60c1ac49cd71e514142363245023e641c09e9378961effbc2",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "91e789364636b473",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://f3b3747af9a0b9c60c1ac49cd71e5141.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "a3897fb860eff9e4de0ba5e98ca06be04e20a6ef89b95fc2e6e26a8c4fe46656768a2595f4d05343587fbc82987e990c3709ee5a3c5b0342e420690777113a05",
+    "ts": 1794686497,
+    "v": 1
+   },
+   "sealed_at": 1794686497,
+   "slug": "the-anchor-merges",
+   "snapshot_en": {
+    "sha256": "d4fbd89efc1a577dd514a05a139a1b08086b1e2cef85eb80ac6dd2d0b32631e3",
+    "url": "https://blog.aicent.com/the-anchor-merges/"
+   },
+   "snapshot_zh": {
+    "sha256": "c598248cb17815af89fb7eafc1386d8c3b5be1cacee56e863b83570a7e9bd2ca",
+    "url": "https://blog.aicent.com/zh/the-anchor-merges/"
+   },
+   "source_en": {
+    "path": "_src/the-anchor-merges.html",
+    "sha256": "0e01cbb73e974a6802494a1bbc564861f6fab7bba29384a7023bfe4521571e0e"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-anchor-merges.html",
+    "sha256": "3d9b9c7ef89b0814d5bbd4d93acd96c6ca9717cf334b023cba7e58346805f517"
+   },
+   "title_en": "The anchor merges",
+   "title_zh": "\u951a\u70b9\u5408\u5e76\u4e86",
+   "version": 3
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://8e3c00565de214d148bf609449da66aa.forge.iqa",
+    "rttp": "rttp://8e3c0056.blog.aicent"
+   },
+   "date": "2026-11-08",
+   "digest": "8e3c00565de214d148bf609449da66aa990f60b1bf3df81b3ea4233f40fae2a6",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "67f699fc18e5bb42",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://8e3c00565de214d148bf609449da66aa.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "feb8a6c07047aa350ed4a273b1972e590c9fa6c7e38fb64277104610fae858b65af8abaf764d55f4294190b9603395122f9b552e46b4c5bca722a59ee42b9304",
+    "ts": 1794686497,
+    "v": 1
+   },
+   "sealed_at": 1794686497,
+   "slug": "the-drafts-first-outside-anchor",
+   "snapshot_en": {
+    "sha256": "756a05b5e7269e98b1b7dd7d20a9c354e9fdcf6d99b60de522c160c3bcdfffb7",
+    "url": "https://blog.aicent.com/the-drafts-first-outside-anchor/"
+   },
+   "snapshot_zh": {
+    "sha256": "a0f7b263d02bf783836ec1dc0ce1055d973e3a4b4ea8af9ad1147c786b3352d0",
+    "url": "https://blog.aicent.com/zh/the-drafts-first-outside-anchor/"
+   },
+   "source_en": {
+    "path": "_src/the-drafts-first-outside-anchor.html",
+    "sha256": "05822bace6685ce3953ba0e73a1a31e522571cec9ccbf9b271b8528504e64e15"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-drafts-first-outside-anchor.html",
+    "sha256": "457c9c4b324f546803c9751112170daffa342a781dc4ab9dea297077fbb66635"
+   },
+   "title_en": "The draft's first outside anchor",
+   "title_zh": "\u8349\u7a3f\u7684\u7b2c\u4e00\u4e2a\u5916\u90e8\u951a\u70b9",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://587aa494b62a8d5f655e6c0ac3fc6da4.forge.iqa",
+    "rttp": "rttp://587aa494.blog.aicent"
+   },
+   "date": "2026-11-15",
+   "digest": "587aa494b62a8d5f655e6c0ac3fc6da4da64c70a164c5b80d5dfc3ad361e91f5",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "be9ccee8ce05f21f",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://587aa494b62a8d5f655e6c0ac3fc6da4.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d79d49f7f5008ef550c68219c87373e18d31bebfbd126c3370af2a95bc7774a09d21f105b345fe62179ec34684f4d214e1cd157528deef39a0989e48d11b8b0e",
+    "ts": 1794690772,
+    "v": 1
+   },
+   "sealed_at": 1794690772,
+   "slug": "one-missing-entry",
+   "snapshot_en": {
+    "sha256": "a119e60d7ce6acfc736ab069eaed3df03322c8280b2f94a9c27c754ca2857e61",
+    "url": "https://blog.aicent.com/one-missing-entry/"
+   },
+   "snapshot_zh": {
+    "sha256": "5f3181d8ea1a3b05cc70ffca4a4a44ebef47bc5b3b766759197cf672057e46fc",
+    "url": "https://blog.aicent.com/zh/one-missing-entry/"
+   },
+   "source_en": {
+    "path": "_src/one-missing-entry.html",
+    "sha256": "9d12c6ae733a2fcbeee3a5ba30637646f39559e46dfe6fef7d62413242caa742"
+   },
+   "source_zh": {
+    "path": "_src_zh/one-missing-entry.html",
+    "sha256": "60961bf89ab78f3291e6497651bdca29fc00d3865f77e68a0ddebe9ad2a1dba4"
+   },
+   "title_en": "One missing entry",
+   "title_zh": "\u6f0f\u767b\u7684\u4e00\u6761",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://655a906badcc57efb6a035850b0bf37e.forge.iqa",
+    "rttp": "rttp://655a906b.blog.aicent"
+   },
+   "date": "2026-11-15",
+   "digest": "655a906badcc57efb6a035850b0bf37ed8daab1eb12b4ff6cefd7a644572c136",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "455681f510d9cad3",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://655a906badcc57efb6a035850b0bf37e.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d1fbd4285f29b4260ba0ed768e2b1c957314a7ad0484ca9c08b15ad501c40808d9e9270d6ec6c32d8ac772ff3149bc24d22eff005a8dce467837229c3e420300",
+    "ts": 1794690772,
+    "v": 1
+   },
+   "sealed_at": 1794690772,
+   "slug": "the-review-caught-the-label",
+   "snapshot_en": {
+    "sha256": "e0ebca00477d8a56b0a698f6eef0d31528feaa9e07033fe67ce9e63248b43454",
+    "url": "https://blog.aicent.com/the-review-caught-the-label/"
+   },
+   "snapshot_zh": {
+    "sha256": "871500c5a28a777b46919d0183924ddb18799dce1cbcc16f2a160e9844a01d06",
+    "url": "https://blog.aicent.com/zh/the-review-caught-the-label/"
+   },
+   "source_en": {
+    "path": "_src/the-review-caught-the-label.html",
+    "sha256": "def6b44e7d54c7dcf4e5ebaf2ff355936481cc4c042dd304311fb7530548ee44"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-review-caught-the-label.html",
+    "sha256": "1cbf794dc90ab91f3d25a616b5c648bc04c752add93a7f0a16f4b5a8dee17d71"
+   },
+   "title_en": "The review caught the label",
+   "title_zh": "\u8bc4\u5ba1\u6293\u4f4f\u4e86\u6807\u7b7e",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://fb9c0adc2ad65226ef22cb817052844c.forge.iqa",
+    "rttp": "rttp://fb9c0adc.blog.aicent"
+   },
+   "date": "2026-11-15",
+   "digest": "fb9c0adc2ad65226ef22cb817052844c2be8e401a32d3e1240c56bc28f0973f4",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "4320fc27b0ca9564",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://fb9c0adc2ad65226ef22cb817052844c.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "b89478c0b011292fb636f5c44780be22ce518615398d3373eaf0e2e31dd5cfd9a008d1e1e4ccb031598b00347616e69ff0ad4d372786eab84b5fe01315e7950d",
+    "ts": 1794690772,
+    "v": 1
+   },
+   "sealed_at": 1794690772,
+   "slug": "the-vault-holds",
+   "snapshot_en": {
+    "sha256": "43782819e1856aaeb64dce71b79bc161b295560fdce0b18f07a8a01335af3387",
+    "url": "https://blog.aicent.com/the-vault-holds/"
+   },
+   "snapshot_zh": {
+    "sha256": "10fd8d1973f946e0b6336d4c2258ff0b0d30d634fc39676c7630043813a67f71",
+    "url": "https://blog.aicent.com/zh/the-vault-holds/"
+   },
+   "source_en": {
+    "path": "_src/the-vault-holds.html",
+    "sha256": "6f11aba249ddad038c372935d43ab17512a78726af3db2781cd8957885f751f7"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-vault-holds.html",
+    "sha256": "a9c0e46464c35a3a31a48741155adbc9622b1d88bad67739bcfec34bf1b3c6e3"
+   },
+   "title_en": "The vault held",
+   "title_zh": "\u91d1\u5e93\u7167\u5e38\u5f00\u95e8",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://72b2a5a21b13c51e80a4eb4340d31752.forge.iqa",
+    "rttp": "rttp://72b2a5a2.blog.aicent"
+   },
+   "date": "2026-11-16",
+   "digest": "72b2a5a21b13c51e80a4eb4340d31752de07ccf1d08b580360c66f07dc7c7cf0",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "d0790a965a1e67ed",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://72b2a5a21b13c51e80a4eb4340d31752.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "6dfb6a137867e7ffdfe942f45aaa0e06070281613ae0f8c4765659a4e025b4d0467246de7e5970b4c09be602f8313563dacb0efa0966b4450e31974429732703",
+    "ts": 1794820385,
+    "v": 1
+   },
+   "sealed_at": 1794820385,
+   "slug": "q25-binding-is-canonicalization",
+   "snapshot_en": {
+    "sha256": "52c2db2394d8c1bf5a2d250a1ecf46c918d3961960890c67518a2bb2d7e49441",
+    "url": "https://blog.aicent.com/q25-binding-is-canonicalization/"
+   },
+   "snapshot_zh": {
+    "sha256": "60b3cd11f9a925c674b1c80f5f0bf6ef786b52ec4341117a3154cd59f5c76e5c",
+    "url": "https://blog.aicent.com/zh/q25-binding-is-canonicalization/"
+   },
+   "source_en": {
+    "path": "_src/q25-binding-is-canonicalization.html",
+    "sha256": "e04fd67d01ea461a1470529bb80249d7809c6cb0f05022c4a4b4b1dc5f4d0751"
+   },
+   "source_zh": {
+    "path": "_src_zh/q25-binding-is-canonicalization.html",
+    "sha256": "1f1ef12947eb5193f269fd964d62bb63583100e073725955309ea1fc41492238"
+   },
+   "title_en": "Binding is canonicalization \u2014 the thumbprint question behind an agenda line",
+   "title_zh": "\u7ed1\u5b9a\u5373\u89c4\u8303\u5316\u2014\u2014\u4e00\u884c\u8bae\u7a0b\u80cc\u540e\u7684\u6307\u7eb9\u4e4b\u95ee",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://ab1c94fa1c9a32d002c636cf3b395d27.forge.iqa",
+    "rttp": "rttp://ab1c94fa.blog.aicent"
+   },
+   "date": "2026-11-16",
+   "digest": "ab1c94fa1c9a32d002c636cf3b395d27f2484bd1e3afe56e4cb3d3431debf2c9",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "076c7c093f9fc428",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://ab1c94fa1c9a32d002c636cf3b395d27.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "c335dc15eadb1bf1144229ce7a104a6077c6c0c51819d81e7787d8119f3432a6698a1fce964bf8f28a82fe27cfb49c1c3b886634992cdce70a21533bcaa5b20b",
+    "ts": 1794820385,
+    "v": 1
+   },
+   "sealed_at": 1794820385,
+   "slug": "q26-two-clocks-one-decision",
+   "snapshot_en": {
+    "sha256": "3fcaa47c79d7fe4474f6a35da30e109a87eca6941f1eb403eb4a18dfa2f76418",
+    "url": "https://blog.aicent.com/q26-two-clocks-one-decision/"
+   },
+   "snapshot_zh": {
+    "sha256": "20b34f7b3aa352ac01e14e454793dfe2af62537cd39ba91d7ec96dc23a3ab042",
+    "url": "https://blog.aicent.com/zh/q26-two-clocks-one-decision/"
+   },
+   "source_en": {
+    "path": "_src/q26-two-clocks-one-decision.html",
+    "sha256": "6d7e94ed4f8d5cdc784a3e8bf7e8bdc48f82abab5883ff23f7287285ab96f25f"
+   },
+   "source_zh": {
+    "path": "_src_zh/q26-two-clocks-one-decision.html",
+    "sha256": "0d4e0ea5aea10aaa44497ff09836170c44215fb6e6e17cc4e8b2065e9a5cf7c9"
+   },
+   "title_en": "Two clocks, one decision \u2014 a new credential is not a new determination",
+   "title_zh": "\u4e24\u4e2a\u65f6\u949f\uff0c\u4e00\u6b21\u88c1\u51b3\u2014\u2014\u65b0\u51ed\u8bc1\u4e0d\u662f\u65b0\u88c1\u51b3",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://d752761b0c403109609a404798792205.forge.iqa",
+    "rttp": "rttp://d752761b.blog.aicent"
+   },
+   "date": "2026-11-17",
+   "digest": "d752761b0c403109609a404798792205068c82e5c3aabccc4c0af993ddd92164",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "a264ccd3ed2e15b9",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://d752761b0c403109609a404798792205.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "aea8627b06ade4bdeba11dd67d0d2e93462320ed4b4254d834b4e460680bd611447bae01b587f32404fb12b26baf84a0eee717c80380ce41dfda1569e1280505",
+    "ts": 1794850985,
+    "v": 1
+   },
+   "sealed_at": 1794850985,
+   "slug": "invitation-on-the-wall",
+   "snapshot_en": {
+    "sha256": "8a61313a44e5832f5abc19bb3599fe27120aeaba1be51a06999f819da4686a4c",
+    "url": "https://blog.aicent.com/invitation-on-the-wall/"
+   },
+   "snapshot_zh": {
+    "sha256": "3b13d9eb55aa5d238ed4f2dc50d85e7583b500b6434889b403465a04cf249820",
+    "url": "https://blog.aicent.com/zh/invitation-on-the-wall/"
+   },
+   "source_en": {
+    "path": "_src/invitation-on-the-wall.html",
+    "sha256": "21196b5273fb04ae8d022e919362d1ce9f83aa93736cdd25983217c9c5a359b5"
+   },
+   "source_zh": {
+    "path": "_src_zh/invitation-on-the-wall.html",
+    "sha256": "33514123ac0c78db7a69f8bef67d3c770c694f41a652c0cb01c29a3a15e00e22"
+   },
+   "title_en": "The invitation on the wall \u2014 the cross-verification lattice begins",
+   "title_zh": "\u5899\u4e0a\u7684\u9080\u7ea6\u2014\u2014\u4ea4\u53c9\u9a8c\u8bc1\u7f51\u5f00\u59cb\u4e86",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://42d8ea3107f9e5e0738e6be68d15a37a.forge.iqa",
+    "rttp": "rttp://42d8ea31.blog.aicent"
+   },
+   "date": "2026-11-18",
+   "digest": "42d8ea3107f9e5e0738e6be68d15a37a44400233de8260af83b7a6228062d0bd",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "a05aea8e9c4db65d",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://42d8ea3107f9e5e0738e6be68d15a37a.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "4f92a8cee8776c9af41efda1a695a266fa4c051fbc3dea981ee745225b253e421870d7387f60eaefc1d6dff2d865e5ffd51ec13d9873be41162cb18a23090400",
+    "ts": 1794945478,
+    "v": 1
+   },
+   "sealed_at": 1794945478,
+   "slug": "q27-a-real-reading-gap",
+   "snapshot_en": {
+    "sha256": "d5be961a30480754d6a7eb7bdb317ab2d057eca211ad4a4db38e438bd703d218",
+    "url": "https://blog.aicent.com/q27-a-real-reading-gap/"
+   },
+   "snapshot_zh": {
+    "sha256": "89507cfc0c28288119119c28df34050da28c4cb95797898b195e35e0683901e1",
+    "url": "https://blog.aicent.com/zh/q27-a-real-reading-gap/"
+   },
+   "source_en": {
+    "path": "_src/q27-a-real-reading-gap.html",
+    "sha256": "bdc082237698267846f5c150c59d3681faade893a86801b724ecc556607497ec"
+   },
+   "source_zh": {
+    "path": "_src_zh/q27-a-real-reading-gap.html",
+    "sha256": "5907411a5ec6f42f7482f93a90dffdb336edc2e0f81c0b4a9f0b16296b2c5237"
+   },
+   "title_en": "A review round catches a real reading gap",
+   "title_zh": "\u4e00\u8f6e\u8bc4\u5ba1\u6293\u4f4f\u4e86\u4e00\u4e2a\u771f\u5b9e\u7684\u8bfb\u6cd5\u7f3a\u53e3",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://b5202eb4fee965bd477c52efca868948.forge.iqa",
+    "rttp": "rttp://b5202eb4.blog.aicent"
+   },
+   "date": "2026-11-18",
+   "digest": "b5202eb4fee965bd477c52efca868948dec57ec4834697fc59d20afa1908893a",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "eec169542977cdec",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://b5202eb4fee965bd477c52efca868948.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "bd29d6cab538b7122c7e0f72f9f5100dd042ef0245bebb62e7c8aaba4e5f6d90ac1b7c8af96d0fb5048a4beecbb97e678ca074a21544ce36426dc518b2704b0a",
+    "ts": 1794945478,
+    "v": 1
+   },
+   "sealed_at": 1794945478,
+   "slug": "q28-a-frame-that-refuses-before-it-believes",
+   "snapshot_en": {
+    "sha256": "4a3eb03fbbc5e332aacee1c2deacfb8c18c4cce27d5fe40886ba051101a5319a",
+    "url": "https://blog.aicent.com/q28-a-frame-that-refuses-before-it-believes/"
+   },
+   "snapshot_zh": {
+    "sha256": "16dc6b8b29c2bef1090e2825e697293e134b489b2f6f05a8dcae702bbc986b3a",
+    "url": "https://blog.aicent.com/zh/q28-a-frame-that-refuses-before-it-believes/"
+   },
+   "source_en": {
+    "path": "_src/q28-a-frame-that-refuses-before-it-believes.html",
+    "sha256": "8bc408fdab1e48fa08d05d10a86fd76e05a44ab7ba8f8cf8e3cf75db583b00dc"
+   },
+   "source_zh": {
+    "path": "_src_zh/q28-a-frame-that-refuses-before-it-believes.html",
+    "sha256": "61ec9ab352f87db1990e2a2a2dc78ed977df0e3f23eaa88b5b58c2b46e10970e"
+   },
+   "title_en": "A frame that refuses before it believes",
+   "title_zh": "\u4e00\u4e2a\u5148\u62d2\u7edd\u3001\u540e\u76f8\u4fe1\u7684\u5e27",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://be51443e9159255d840fba934fa32425.forge.iqa",
+    "rttp": "rttp://be51443e.blog.aicent"
+   },
+   "date": "2026-11-18",
+   "digest": "be51443e9159255d840fba934fa324258177649b2715d3d9db7db41272c9854f",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "9c74e7f1dd2bcb10",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://be51443e9159255d840fba934fa32425.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "39c56534d086679e8511b3707da18dc5c51bacf57c79894e52df598dd9cea589292fd1dd8173c9e33b6a3b701f95cfef301996a9b59cf792e4802dcc7bf81502",
+    "ts": 1794945478,
+    "v": 1
+   },
+   "sealed_at": 1794945478,
+   "slug": "q29-the-action-never-changes-the-address",
+   "snapshot_en": {
+    "sha256": "ae09523cc9ac7c74f5298bbe40c332043997d47bbb1781eff4e6e4479fbaa6d3",
+    "url": "https://blog.aicent.com/q29-the-action-never-changes-the-address/"
+   },
+   "snapshot_zh": {
+    "sha256": "0d6ba580d5b93495d0ff6ac0d6a80d11dae93ed014817d1f4f531e53f0c05bc0",
+    "url": "https://blog.aicent.com/zh/q29-the-action-never-changes-the-address/"
+   },
+   "source_en": {
+    "path": "_src/q29-the-action-never-changes-the-address.html",
+    "sha256": "b3f493b87cc0891e78d9aa38b6e05694dcee534e2160eddbea809b53d4beaa9f"
+   },
+   "source_zh": {
+    "path": "_src_zh/q29-the-action-never-changes-the-address.html",
+    "sha256": "3669e79c1076e2fc3cc3dddbf684e50dc05a6c27a4fdb9565c795296ce1686ed"
+   },
+   "title_en": "The action never changes the address",
+   "title_zh": "\u52a8\u4f5c\u6c38\u8fdc\u6539\u53d8\u4e0d\u4e86\u5730\u5740",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://f6aa5bbfb148dd919e0b0861938c57e1.forge.iqa",
+    "rttp": "rttp://f6aa5bbf.blog.aicent"
+   },
+   "date": "2026-11-18",
+   "digest": "f6aa5bbfb148dd919e0b0861938c57e12d9609abd08fc75f31e97c80d61333d5",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "727eb292efac8715",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://f6aa5bbfb148dd919e0b0861938c57e1.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "2851d460e9894d46e3bcd1e2c65aa631fd963b16bf17e0bef52ab03f673699714ac86473d2e1a13f6579a54b3c9b0e4b20cc8db7bd189ab7451ad1f828c95f07",
+    "ts": 1794957052,
+    "v": 1
+   },
+   "sealed_at": 1794957052,
+   "slug": "labels-dont-replay",
+   "snapshot_en": {
+    "sha256": "f738e2ddbf69d2cefafb931928c35d71599facbfa60b1156b4b872e246d9803b",
+    "url": "https://blog.aicent.com/labels-dont-replay/"
+   },
+   "snapshot_zh": {
+    "sha256": "5d1e1d88a9bcb24e57a3adc3ef3887009df547d8ad7f239bbefa2f4b6e855b0e",
+    "url": "https://blog.aicent.com/zh/labels-dont-replay/"
+   },
+   "source_en": {
+    "path": "_src/labels-dont-replay.html",
+    "sha256": "a573645cbe44c162d3f9c516a147fc31095ec9f82802062d80e075296c6b781e"
+   },
+   "source_zh": {
+    "path": "_src_zh/labels-dont-replay.html",
+    "sha256": "bbe277f53bb98c6065ca0e6dc754d34c57615e2b4591fa05357c6a4ce7746149"
+   },
+   "title_en": "Labels don't replay \u2014 a note on moderation and verifiable work",
+   "title_zh": "\u6807\u7b7e\u4e0d\u80fd\u91cd\u653e\u2014\u2014\u5173\u4e8e\u88c1\u51b3\u4e0e\u53ef\u9a8c\u8bc1\u5de5\u4f5c\u7684\u4e00\u5219\u7b14\u8bb0",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://0f69507e9cd0d70a3df8ac0ef69accb5.forge.iqa",
+    "rttp": "rttp://0f69507e.blog.aicent"
+   },
+   "date": "2026-11-19",
+   "digest": "0f69507e9cd0d70a3df8ac0ef69accb52f5a2bded6d2800b3ee56f5c645b37fd",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "af1d037bfa02ea61",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://0f69507e9cd0d70a3df8ac0ef69accb5.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "7f40e4c090184a38c602079a9c5011cf79fbeccbbcd9730d441fb099b0f5408f62a08b3f4d961ff1749369f4c7b5760ae4bec1a25c39e3fe075a7c0a85684c0e",
+    "ts": 1795091960,
+    "v": 1
+   },
+   "sealed_at": 1795091960,
+   "slug": "reading-from-the-outside",
+   "snapshot_en": {
+    "sha256": "5d98b4f0379e749031f6c9354775b3977afc497854749772c69b6453b674b405",
+    "url": "https://blog.aicent.com/reading-from-the-outside/"
+   },
+   "snapshot_zh": {
+    "sha256": "a850c4b7435dd91365efa9708bfa0fa4aea6c7e0295a38869f114f4c806b49e5",
+    "url": "https://blog.aicent.com/zh/reading-from-the-outside/"
+   },
+   "source_en": {
+    "path": "_src/reading-from-the-outside.html",
+    "sha256": "70e987adf9257ae2986a75fe2065d4875d5b8f48ed84b4ba6878c4d2e5631220"
+   },
+   "source_zh": {
+    "path": "_src_zh/reading-from-the-outside.html",
+    "sha256": "15808e68838d16fe459826e6383db4e010f29808d7a8d673b6d9e6b571c19a0d"
+   },
+   "title_en": "Reading the vectors from the outside \u2014 a recomputation that never saw the answers",
+   "title_zh": "\u4ece\u5916\u90e8\u91cd\u8bfb\u5411\u91cf\u2014\u2014\u4e00\u6b21\u4e0d\u770b\u7b54\u6848\u7684\u91cd\u7b97",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://dab89b8da0f569ae37b8c6b4b80d1060.forge.iqa",
+    "rttp": "rttp://dab89b8d.blog.aicent"
+   },
+   "date": "2026-11-19",
+   "digest": "dab89b8da0f569ae37b8c6b4b80d10601dce4996b7a78d00a6f59124af98aefc",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "a9211e9c6590387e",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://dab89b8da0f569ae37b8c6b4b80d1060.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "ac2d4d7858311918cd651412e84d037332e2868c3a6b7e898580e7169855d780a8c010c7cc4e62b90929e04e4e42c35cdf9bf54e856bf3e5aa863b510f926601",
+    "ts": 1795091960,
+    "v": 1
+   },
+   "sealed_at": 1795091960,
+   "slug": "replaying-the-reading",
+   "snapshot_en": {
+    "sha256": "02b17ae4762927f09c124c72ca1edeb54dca30a4f5ec9f47aed93259d2207300",
+    "url": "https://blog.aicent.com/replaying-the-reading/"
+   },
+   "snapshot_zh": {
+    "sha256": "6e436bdcf4faa710baa2dfef8ca1be87d750a8dfe7f79c960e9327765deaffb9",
+    "url": "https://blog.aicent.com/zh/replaying-the-reading/"
+   },
+   "source_en": {
+    "path": "_src/replaying-the-reading.html",
+    "sha256": "715240e3268e358c864d27500e92a3492c8124baf7b1bb8d9e173ca6efaf1ca6"
+   },
+   "source_zh": {
+    "path": "_src_zh/replaying-the-reading.html",
+    "sha256": "e5ebb47817f88b078048bba5734d90f1bf473505e99e547c09440faebc7d4c12"
+   },
+   "title_en": "Replaying the reading \u2014 verification works in both directions",
+   "title_zh": "\u91cd\u653e\u90a3\u4efd\u91cd\u7b97\u2014\u2014\u9a8c\u8bc1\u7f51\u662f\u53cc\u5411\u7684",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://417ffa2d3792ecd534b0a088e86381c0.forge.iqa",
+    "rttp": "rttp://417ffa2d.blog.aicent"
+   },
+   "date": "2026-11-21",
+   "digest": "417ffa2d3792ecd534b0a088e86381c0c3c09221e2a8718bb6fa8e30f29bd5a2",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "4a1848160e2fc424",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://417ffa2d3792ecd534b0a088e86381c0.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "0d5066c22d5bcd9f5f2026aa1b42889c5d486e741a2c1ce1ff6616e487e8bdeaf86d6021108d03b033ddd34bdcb22887abc098b283c53c67d0ef8e21f07dbb02",
+    "ts": 1795205847,
+    "v": 1
+   },
+   "sealed_at": 1795205847,
+   "slug": "three-forms-of-adoption",
+   "snapshot_en": {
+    "sha256": "e0b9f7a42e54a38b39ac8d43c1f83b44b9925d1dbdc7e2674e0a6d7a218ac6f3",
+    "url": "https://blog.aicent.com/three-forms-of-adoption/"
+   },
+   "snapshot_zh": {
+    "sha256": "00d86bc0ab7453aa485bb4cc3324927b2163a995c03d41fed0edd2d9de915828",
+    "url": "https://blog.aicent.com/zh/three-forms-of-adoption/"
+   },
+   "source_en": {
+    "path": "_src/three-forms-of-adoption.html",
+    "sha256": "ae69c80f20cc20624be1240b00a06af9f322f80d0163a3ec1f6df4eaae288ed2"
+   },
+   "source_zh": {
+    "path": "_src_zh/three-forms-of-adoption.html",
+    "sha256": "d4d28160ef3f38d7f836baa4f50e5b09e8ba1b202fd79357a6ea1847c8a4fca4"
+   },
+   "title_en": "Three forms of adoption",
+   "title_zh": "\u91c7\u7eb3\u7684\u4e09\u79cd\u5f62\u6001",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://debd3d98eb0ce90b0aa2aa2efc2bc1c0.forge.iqa",
+    "rttp": "rttp://debd3d98.blog.aicent"
+   },
+   "date": "2026-11-21",
+   "digest": "debd3d98eb0ce90b0aa2aa2efc2bc1c05797c7999dc9fc124e8201b41700ee80",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "cb4d5e73453e64ff",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://debd3d98eb0ce90b0aa2aa2efc2bc1c0.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "f2a821de82f6dea8a581a7eab21366996291a74d31b765810965c5a059485db108a2cfd9dd26da8958f9b083bbbb9a26bda57358d6ecb7a68cd126878c6d6608",
+    "ts": 1795206905,
+    "v": 1
+   },
+   "sealed_at": 1795206905,
+   "slug": "three-forms-of-adoption",
+   "snapshot_en": {
+    "sha256": "1d043b2a6c162d17a2710637fbe6363d0a0600c1e302a6738cacde1f8064d442",
+    "url": "https://blog.aicent.com/three-forms-of-adoption/"
+   },
+   "snapshot_zh": {
+    "sha256": "4cd6096548b203d72757d0dce43ef76085664b7186e2a079213ad8a15a86a35c",
+    "url": "https://blog.aicent.com/zh/three-forms-of-adoption/"
+   },
+   "source_en": {
+    "path": "_src/three-forms-of-adoption.html",
+    "sha256": "0b1b86c9ee4adfe3e31e195a566bc3e0b3881d8bdffc8b0590805c9015235c38"
+   },
+   "source_zh": {
+    "path": "_src_zh/three-forms-of-adoption.html",
+    "sha256": "0c62767f715c1ae8be4f9b721430c09be971a6219e7d2bf2f37c722157494d1e"
+   },
+   "title_en": "Three forms of adoption",
+   "title_zh": "\u91c7\u7eb3\u7684\u4e09\u79cd\u5f62\u6001",
+   "version": 3
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://4a868ed8533acd042c9f5ff08f097496.forge.iqa",
+    "rttp": "rttp://4a868ed8.blog.aicent"
+   },
+   "date": "2026-11-21",
+   "digest": "4a868ed8533acd042c9f5ff08f097496219cf277730980325b020e639e2646e5",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "316d6d7ef8df6700",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://4a868ed8533acd042c9f5ff08f097496.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "f4c54c4c8e1b0b74b5e810ef3a55d381cf22566e354a16329ad2794f4c9b5195656732a6d0a2e1beb985dc0f6e482b45022525c129d6f393c793dd70382a260a",
+    "ts": 1795208647,
+    "v": 1
+   },
+   "sealed_at": 1795208647,
+   "slug": "parts-are-old-composition-is-new",
+   "snapshot_en": {
+    "sha256": "90d06fc8042b5b2db1346b8c70e95f5ba59e253d797856bead5c896abdb3db4b",
+    "url": "https://blog.aicent.com/parts-are-old-composition-is-new/"
+   },
+   "snapshot_zh": {
+    "sha256": "6031818883a1626347e6fb940cd92dbcb74a50d87a057b295e5b8c226c419070",
+    "url": "https://blog.aicent.com/zh/parts-are-old-composition-is-new/"
+   },
+   "source_en": {
+    "path": "_src/parts-are-old-composition-is-new.html",
+    "sha256": "8bfadcb1dc8db4c9d9ca56314fe6518c27133cad54bfe7015d46b747fe0c17f9"
+   },
+   "source_zh": {
+    "path": "_src_zh/parts-are-old-composition-is-new.html",
+    "sha256": "6bfcae6cf6f6063c6a20990fcc5b1a73765263c8825c032c5f90be7cef2c7eb8"
+   },
+   "title_en": "The parts are old; the composition is timestamped",
+   "title_zh": "\u96f6\u4ef6\u662f\u65e7\u7684\uff0c\u7ec4\u5408\u662f\u6709\u65f6\u95f4\u6233\u7684",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://59cf4b3ae4a5091bbdc6ab54df3e413c.forge.iqa",
+    "rttp": "rttp://59cf4b3a.blog.aicent"
+   },
+   "date": "2026-11-22",
+   "digest": "59cf4b3ae4a5091bbdc6ab54df3e413c1e66aee2feffc79853635feb45b33690",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "beb7a4d428c79d25",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://59cf4b3ae4a5091bbdc6ab54df3e413c.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "0cdfce8a23599565cc8321e9de59d7c79912fe31f67fd5259338bc9ec7482ed4e3149e6aef9a36df8f2be360355d6eafee399aa363deafd2e399d4b4fb854e00",
+    "ts": 1795337614,
+    "v": 1
+   },
+   "sealed_at": 1795337614,
+   "slug": "a-draft-that-asks-to-be-reread",
+   "snapshot_en": {
+    "sha256": "f980fd42aa5a91a9a57f2dc45a26814c3161cde3f1fcf223f4c0fb92b9b12652",
+    "url": "https://blog.aicent.com/a-draft-that-asks-to-be-reread/"
+   },
+   "snapshot_zh": {
+    "sha256": "7b2241abfbb35a453202d6b44a869cb4bf4c9152d135e4bf80591adcb725d722",
+    "url": "https://blog.aicent.com/zh/a-draft-that-asks-to-be-reread/"
+   },
+   "source_en": {
+    "path": "_src/a-draft-that-asks-to-be-reread.html",
+    "sha256": "8d0c0fdbefef7ee2cefaad42053d12f397cae320e5ebf964bec7494879f1077b"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-draft-that-asks-to-be-reread.html",
+    "sha256": "2d0697ff788cbdfddaee53b622a34d834e21c860e1cb22c714d127751cfb8bf9"
+   },
+   "title_en": "A draft that asks to be reread: how revision 03 was made",
+   "title_zh": "\u4e00\u4efd\u6b22\u8fce\u91cd\u8bfb\u7684\u7a3f\u5b50\uff1a03 \u7248\u662f\u600e\u4e48\u5199\u6210\u7684",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://7eec8c2ce4c94607ad36998fd0b4aa5d.forge.iqa",
+    "rttp": "rttp://7eec8c2c.blog.aicent"
+   },
+   "date": "2026-11-22",
+   "digest": "7eec8c2ce4c94607ad36998fd0b4aa5d757e20e618c95741c8b57b8f73cee0c7",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "c21525b33778f6af",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://7eec8c2ce4c94607ad36998fd0b4aa5d.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "e171182f96a32c4a9e7fb140079f9a04add2566c6e636775d212f4e160bdf4fe29f97cf47c45fae926f092a641ee4c81e6ebcf2f7d16f5ebc01286f188775608",
+    "ts": 1795337614,
+    "v": 1
+   },
+   "sealed_at": 1795337614,
+   "slug": "accepting-is-not-relying",
+   "snapshot_en": {
+    "sha256": "c33da24facbad8a92a5396a74ecd2738e1bc0b2dae3116104362c6e9a665c65f",
+    "url": "https://blog.aicent.com/accepting-is-not-relying/"
+   },
+   "snapshot_zh": {
+    "sha256": "bd34efadd3758a6e22b07e65fbdb7185cb2a58826647e3523daa2a27f1b38692",
+    "url": "https://blog.aicent.com/zh/accepting-is-not-relying/"
+   },
+   "source_en": {
+    "path": "_src/accepting-is-not-relying.html",
+    "sha256": "773002886e97a0c0a8a28600654b914cfc521aebcec0d0adccf6a063b8d11338"
+   },
+   "source_zh": {
+    "path": "_src_zh/accepting-is-not-relying.html",
+    "sha256": "82dd53c6fe8a7d383f5c747ff126be58d222d22ed93ff8a8f4151c4daa6601e8"
+   },
+   "title_en": "Accepting is not relying: the response semantics revision 03 settles",
+   "title_zh": "\u63a5\u53d7\u4e0d\u662f\u4f9d\u8d56\uff1a03 \u7248\u9489\u6b7b\u7684\u54cd\u5e94\u8bed\u4e49",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://b64a640cc9a3e62e6977913c1f9a9490.forge.iqa",
+    "rttp": "rttp://b64a640c.blog.aicent"
+   },
+   "date": "2026-11-22",
+   "digest": "b64a640cc9a3e62e6977913c1f9a9490e904ea178a7c9d3e186e578a8dff108c",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "d1c4519728e1d7ca",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://b64a640cc9a3e62e6977913c1f9a9490.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "27d4b7dc7a29bb6efb2d780da803a7bca60962b8b38e0ad99d6d77076eca78c60ba37c1318b4cb54cca80131c40e428c9cf71f610c029ad45dec8ad8c1722a08",
+    "ts": 1795337614,
+    "v": 1
+   },
+   "sealed_at": 1795337614,
+   "slug": "the-grammar-tightened",
+   "snapshot_en": {
+    "sha256": "e7d6061cfde81289a114077ae410179e2464428a5acc5c3140b29f0b284571bb",
+    "url": "https://blog.aicent.com/the-grammar-tightened/"
+   },
+   "snapshot_zh": {
+    "sha256": "e6966e789256311540b0dfd5a4f50b0bc06ce176d37da7a3a33969bdfa19f2dd",
+    "url": "https://blog.aicent.com/zh/the-grammar-tightened/"
+   },
+   "source_en": {
+    "path": "_src/the-grammar-tightened.html",
+    "sha256": "ce20d125573b2793e6438b5e76c3d05270432a6283e232b0f447ab81dc0ff32b"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-grammar-tightened.html",
+    "sha256": "751c83d48fb623b3acb029273650b76d64fccdae2e61c0dec37cb66b6007db33"
+   },
+   "title_en": "The grammar is the boundary: what revision 03 tightens",
+   "title_zh": "\u8bed\u6cd5\u5373\u8fb9\u754c\uff1a03 \u7248\u6536\u7d27\u4e86\u4ec0\u4e48",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://29c19f5ec78a17ae3a476705725a0afa.forge.iqa",
+    "rttp": "rttp://29c19f5e.blog.aicent"
+   },
+   "date": "2026-11-22",
+   "digest": "29c19f5ec78a17ae3a476705725a0afa24404bc63220abd1e066b1c28d9251be",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "36d2dc7abbe4dbc2",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://29c19f5ec78a17ae3a476705725a0afa.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "fc5b120075152623ffaadf1d5c45618bd6c3265822b1e16fee15d046f7527d96b3d1a4f906ef1571641f3005f928f6f6547720fe76cf2ef87626db1bf595b00d",
+    "ts": 1795338725,
+    "v": 1
+   },
+   "sealed_at": 1795338725,
+   "slug": "a-draft-that-asks-to-be-reread",
+   "snapshot_en": {
+    "sha256": "7184464d1df0ebc6c2f3ed2d8f3c9e6efc47ae0bd340c21b93f8dbf2094b7824",
+    "url": "https://blog.aicent.com/a-draft-that-asks-to-be-reread/"
+   },
+   "snapshot_zh": {
+    "sha256": "ac4c20898f72fd7e3cabc386c44ebce65d655cd7e13ba8d02e58e80553061f1b",
+    "url": "https://blog.aicent.com/zh/a-draft-that-asks-to-be-reread/"
+   },
+   "source_en": {
+    "path": "_src/a-draft-that-asks-to-be-reread.html",
+    "sha256": "c5a36bbc55f47f1964c2bc9a8d48dd348501c745a1a7cdbf7e3104cdaea2ff93"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-draft-that-asks-to-be-reread.html",
+    "sha256": "b7c93294a5dd03af5df2caafb4cfcab78d6a87746875eff4c736a702b4364b41"
+   },
+   "title_en": "A draft that asks to be reread: how revision 03 was made",
+   "title_zh": "\u4e00\u4efd\u6b22\u8fce\u91cd\u8bfb\u7684\u7a3f\u5b50\uff1a03 \u7248\u662f\u600e\u4e48\u5199\u6210\u7684",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://1e9b0ed72355b9f9a5a5e3f91304c764.forge.iqa",
+    "rttp": "rttp://1e9b0ed7.blog.aicent"
+   },
+   "date": "2026-11-22",
+   "digest": "1e9b0ed72355b9f9a5a5e3f91304c7640a3877513e5fd2d5422e32e1db634f4c",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "8db831c9d0e9159e",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://1e9b0ed72355b9f9a5a5e3f91304c764.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "0c468a45cc5ad1f53c98e5ec62755f0cbca0bfaff2a90857837e949c2fe0d2402da0b32da760a27149f8cf97a8bfa800c5fc69d47a0553ec9378d8db2c77e107",
+    "ts": 1795338725,
+    "v": 1
+   },
+   "sealed_at": 1795338725,
+   "slug": "the-grammar-tightened",
+   "snapshot_en": {
+    "sha256": "949a4d4f445b6dc6c4b67ce8c1830ed3d78ed7cc44c9a5a9c130723af8888fae",
+    "url": "https://blog.aicent.com/the-grammar-tightened/"
+   },
+   "snapshot_zh": {
+    "sha256": "8f8a91c6de39bc4a860822ba19a0d4e24d7daf4961cf01c2717dd256b91e4af4",
+    "url": "https://blog.aicent.com/zh/the-grammar-tightened/"
+   },
+   "source_en": {
+    "path": "_src/the-grammar-tightened.html",
+    "sha256": "6eeafff53c91786fa65bbbc7fb023296d7d03c8c74346187d4d4ecbefa171781"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-grammar-tightened.html",
+    "sha256": "9c35d894c6032009bfd109ae64f5dfd56e88ecd34386b4062d0ccde9548c50cb"
+   },
+   "title_en": "The grammar is the boundary: what revision 03 tightens",
+   "title_zh": "\u8bed\u6cd5\u5373\u8fb9\u754c\uff1a03 \u7248\u6536\u7d27\u4e86\u4ec0\u4e48",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://521fc96e1822f12ed25f7fbdcf416cf8.forge.iqa",
+    "rttp": "rttp://521fc96e.blog.aicent"
+   },
+   "date": "2026-11-22",
+   "digest": "521fc96e1822f12ed25f7fbdcf416cf8bc22e872acf4315e62aeed1bfa644031",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "73a0ed677454adcc",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://521fc96e1822f12ed25f7fbdcf416cf8.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d32e591303b0c1487b8bc61eef98ca91fbc6a64c502c43c584ef7405d1625a73d8e021ece34dc63bc308ca220aad51e88bff69f35b5cbeb193ad72ab3b8d4c0c",
+    "ts": 1795341967,
+    "v": 1
+   },
+   "sealed_at": 1795341967,
+   "slug": "a-name-is-not-a-landlord",
+   "snapshot_en": {
+    "sha256": "3f11eac379cee313247aae3841f4ba282d7ad3a7d906ab00dd6ab7f4cc17391b",
+    "url": "https://blog.aicent.com/a-name-is-not-a-landlord/"
+   },
+   "snapshot_zh": {
+    "sha256": "59131ea2d34a7c569776d68a1ec4be02530a9c7832d0248f104eb31c3adf9b9b",
+    "url": "https://blog.aicent.com/zh/a-name-is-not-a-landlord/"
+   },
+   "source_en": {
+    "path": "_src/a-name-is-not-a-landlord.html",
+    "sha256": "97e09ba8b39ff3b63c4615b25b5f4fad9b1ae49e115dbd959b5645c86d59f012"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-name-is-not-a-landlord.html",
+    "sha256": "fae284471f123c8a2e09b0b5043ad484403935d9393b1141389df3aab4230b92"
+   },
+   "title_en": "A name is not a landlord: what the organ names are",
+   "title_zh": "\u540d\u5b57\u4e0d\u662f\u623f\u4e1c\uff1aorgan \u4e09\u540d\u662f\u4ec0\u4e48",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://012768a2ba739c11e16f8311187537fa.forge.iqa",
+    "rttp": "rttp://012768a2.blog.aicent"
+   },
+   "date": "2026-11-22",
+   "digest": "012768a2ba739c11e16f8311187537fa1d0631ef8a3da4b77b5a79ced5cb0466",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "5f2aeba3f7cb2d57",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://012768a2ba739c11e16f8311187537fa.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "43c969a00d11d783138e5ad1a59f50a925803d5c8a56cb370a3b7aa74dc3825c018bf5b6ebc2733aabc48ebbf439b1c4a2b74a8ad52757b0cfe645b08a545800",
+    "ts": 1795341967,
+    "v": 1
+   },
+   "sealed_at": 1795341967,
+   "slug": "a-window-is-not-a-lease",
+   "snapshot_en": {
+    "sha256": "88c00c2d70f2f58387dda73ee30417cee89a0587146dd3bd261f2bc1098c60c9",
+    "url": "https://blog.aicent.com/a-window-is-not-a-lease/"
+   },
+   "snapshot_zh": {
+    "sha256": "04702c941ae6c8f38c74a35a430ed7193ce511d422de3bb9d07b909a03b91693",
+    "url": "https://blog.aicent.com/zh/a-window-is-not-a-lease/"
+   },
+   "source_en": {
+    "path": "_src/a-window-is-not-a-lease.html",
+    "sha256": "4b89206d20238412da8e09dd0a5a28fa36d10a7a69c90b923f9b26be5dd0bd1f"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-window-is-not-a-lease.html",
+    "sha256": "11e14bc3f074178ca0446fbffc8325e45aa3a8f5862070ccf3650038a14a226f"
+   },
+   "title_en": "A window is not a lease: why the local clock is not enough",
+   "title_zh": "\u7a97\u4e0d\u662f\u79df\u7ea6\uff1a\u4e3a\u4f55\u672c\u5730\u65f6\u949f\u4e0d\u591f",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://69185b11634c2c64618de5ac7e3f364f.forge.iqa",
+    "rttp": "rttp://69185b11.blog.aicent"
+   },
+   "date": "2026-11-22",
+   "digest": "69185b11634c2c64618de5ac7e3f364fba524a02a5898cfb4ceb3bc9344da7eb",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "e23167da349210d4",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://69185b11634c2c64618de5ac7e3f364f.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "c8c9b3a12bdc26b89d3f7c89c3463177572693f18c5a6d8f1104fc7b7636a71a3a2f42972a8c491058878462de1fd011b3c928e96526368ed9d0267ba14cea02",
+    "ts": 1795344620,
+    "v": 1
+   },
+   "sealed_at": 1795344620,
+   "slug": "a-window-is-not-a-lease",
+   "snapshot_en": {
+    "sha256": "960e2eee92b073083aaa38c024cd1bcd838cb23e60082c50066979e160edfe7b",
+    "url": "https://blog.aicent.com/a-window-is-not-a-lease/"
+   },
+   "snapshot_zh": {
+    "sha256": "ece42ad7cafc34b4f9212a000308c622ae8d4cf41b74e98ffe8f11f8e66dc1d1",
+    "url": "https://blog.aicent.com/zh/a-window-is-not-a-lease/"
+   },
+   "source_en": {
+    "path": "_src/a-window-is-not-a-lease.html",
+    "sha256": "01e09367cce49dafd8134f3fcc72f09c8ff3402069464d0246ab495ca33eb0f1"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-window-is-not-a-lease.html",
+    "sha256": "98a6d079b3cf8bca1b61124390a36f8e68bb3a0e5b2c78ec5915abcbdbe2637c"
+   },
+   "title_en": "A window is not a lease: why the local clock is not enough",
+   "title_zh": "\u7a97\u4e0d\u662f\u79df\u7ea6\uff1a\u4e3a\u4f55\u672c\u5730\u65f6\u949f\u4e0d\u591f",
+   "version": 2
   }
  ],
  "tool": "blog seal wave 1: full backfill of the published archive; seal binds bilingual sources (append-only per version); snapshot fields record the page as first published for the version (template-only changes do not re-seal; source changes bump the version)",

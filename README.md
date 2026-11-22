@@ -6,7 +6,7 @@ Byte-identical mirror of the sealed artifacts published by the RTTP & IQA dual-p
 
 ## What this is
 
-- **Canonical ledger**: `https://iqa.org/attestations/release-attestations.json` — the append-only release ledger (143 records as of this snapshot, ledger file sha256 `f639bd2d58db45ba7ae1a860e67805c80716f22be66e27dcd7e9c13ff07b1de4`). A byte-identical snapshot is mirrored at [`ledger/release-attestations.json`](ledger/release-attestations.json).
+- **Canonical ledger**: `https://iqa.org/attestations/release-attestations.json` — the append-only release ledger (189 records as of the 2026-11-22 ledger refresh, ledger file sha256 `7bad26b06d1acd11b24781eef3677851c1c34983c51cdd7cf4321ea2c73d6280`). A byte-identical snapshot is mirrored at [`ledger/release-attestations.json`](ledger/release-attestations.json).
 - **Verification**: every artifact tarball in this repository has its sha256 recorded in the ledger. `SHA256SUMS` covers all 166 mirrored files:
 
   ```
@@ -27,7 +27,7 @@ Byte-identical mirror of the sealed artifacts published by the RTTP & IQA dual-p
 
 ## Provenance
 
-Snapshot taken 2026-11-10 from a byte-verified full-server backup (16,531 members, archive sha256 `075c00b0e23a2d3f412d45e8d890f618fefb2e3b5d598b79335f1dd9a57eb04a`); every extracted artifact was cross-checked against the ledger before commit. This repository contains public artifacts only.
+Snapshot taken 2026-11-10 from a byte-verified full-server backup (16,531 members, archive sha256 `075c00b0e23a2d3f412d45e8d890f618fefb2e3b5d598b79335f1dd9a57eb04a`); every extracted artifact was cross-checked against the ledger before commit. This repository contains public artifacts only. Ledger refresh 2026-11-22: `ledger/release-attestations.json` and `ledger/blog-seals.json` replaced byte-for-byte from the canonical hosts (append-only ledgers); artifact sync for the 2026-11-11 through 2026-11-22 window is pending a full vault sync.
 
 ---
 RTTP & IQA Organization · Sites: https://rttp.com · https://iqa.org · Blog: https://blog.aicent.com
