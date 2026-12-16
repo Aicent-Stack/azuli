@@ -45,7 +45,7 @@
     "sha256": "ab7bcdfd5bfbd6eacec79494ee266baa4f70afc34155a40dc3bc38fe85801ba1"
    },
    "title_en": "The protocol war is over: ACP has folded into A2A, and the nameplate layer is still empty",
-   "title_zh": "\u534f\u8bae\u6218\u4e89\u7ed3\u675f\u4e86\uff1aACP \u5e76\u5165 A2A\uff0c\u95e8\u724c\u5c42\u8fd8\u662f\u7a7a\u7684",
+   "title_zh": "协议战争结束了：ACP 并入 A2A，门牌层还是空的",
    "version": 1
   },
   {
@@ -88,7 +88,7 @@
     "sha256": "6f641ed16d8d70509e27f7026bfa156f94992458e7f42e8076cab3f43d8ced20"
    },
    "title_en": "Agent identity week: four days, four answers, and 99.1%",
-   "title_zh": "\u667a\u80fd\u4f53\u8eab\u4efd\u5468\uff1a\u56db\u5929\uff0c\u56db\u79cd\u7b54\u6848\uff0c\u548c 99.1%",
+   "title_zh": "智能体身份周：四天，四种答案，和 99.1%",
    "version": 1
   },
   {
@@ -131,7 +131,7 @@
     "sha256": "ce1a96e7f5fa1878c58a52f3cd38e649986b16f70fc098865836058a44e9edef"
    },
    "title_en": "Canonicalize or reject: one address, one spelling",
-   "title_zh": "\u89c4\u8303\u5316\u8fd8\u662f\u62d2\u7edd\uff1a\u4e00\u4e2a\u5730\u5740\u53ea\u80fd\u6709\u4e00\u79cd\u5199\u6cd5",
+   "title_zh": "规范化还是拒绝：一个地址只能有一种写法",
    "version": 1
   },
   {
@@ -173,8 +173,8 @@
     "path": "_src_zh/challenge.html",
     "sha256": "83bab2691d85af5ecf8c47d72ff426ad06e39fb57c665544c31130a0a0e1093b"
    },
-   "title_en": "A public challenge - any language, fully offline \u2014 if it doesn't run, it's on us",
-   "title_zh": "\u4e00\u4e2a\u516c\u5f00\u6311\u6218\uff1a\u4efb\u610f\u8bed\u8a00\u3001\u5b8c\u5168\u79bb\u7ebf\uff0c\u8dd1\u4e0d\u901a\u7b97\u6211\u4eec\u7684",
+   "title_en": "A public challenge - any language, fully offline — if it doesn't run, it's on us",
+   "title_zh": "一个公开挑战：任意语言、完全离线，跑不通算我们的",
    "version": 1
   },
   {
@@ -217,7 +217,7 @@
     "sha256": "f6ffb7d0d27e2b11678d18034730b39b59a1cc1ea893679a910c842d6c45d6dc"
    },
    "title_en": "Containment month: what OpenAI's pause says about fences",
-   "title_zh": "\u904f\u5236\u4e4b\u6708\uff1aOpenAI \u6682\u505c\u8bad\u7ec3\uff0c\u4e0e\u56f4\u680f\u7684\u6781\u9650",
+   "title_zh": "遏制之月：OpenAI 暂停训练，与围栏的极限",
    "version": 1
   },
   {
@@ -260,7 +260,7 @@
     "sha256": "1e6a869e7fc068ec1da95766829a930398f94fd7d59328b8a3e118db3a282808"
    },
    "title_en": "Why agent addresses should be derived, not assigned",
-   "title_zh": "\u4e3a\u4ec0\u4e48 Agent \u7684\u5730\u5740\u4e0d\u8be5\"\u5206\u914d\"\uff0c\u8be5\"\u6d3e\u751f\"",
+   "title_zh": "为什么 Agent 的地址不该\"分配\"，该\"派生\"",
    "version": 1
   },
   {
@@ -302,8 +302,8 @@
     "path": "_src_zh/envelope-128.html",
     "sha256": "b6d1af91c1a10cf0a0af07fdca4b2933c6b0a2bc892ab114301e4a79f9dcadb4"
    },
-   "title_en": "What fits in 128 bytes \u2014 trust you can re-verify offline",
-   "title_zh": "128 \u5b57\u8282\u91cc\u88c5\u4e0b\u4e86\u4ec0\u4e48\u2014\u2014\u4e00\u4efd\u53ef\u4ee5\u79bb\u7ebf\u590d\u6838\u7684\u4fe1\u4efb",
+   "title_en": "What fits in 128 bytes — trust you can re-verify offline",
+   "title_zh": "128 字节里装下了什么——一份可以离线复核的信任",
    "version": 1
   },
   {
@@ -346,7 +346,7 @@
     "sha256": "1bbcefe4d3a24d1aa98ece41a049acb06a5ddb5d2897d9ca03c33f8073086e44"
    },
    "title_en": "Experimental by design: the Informational position and protocol humility",
-   "title_zh": "\u5b9e\u9a8c\u6027\uff0c\u662f\u523b\u610f\u7684\uff1aInformational \u5b9a\u4f4d\u4e0e\u534f\u8bae\u8c26\u5351",
+   "title_zh": "实验性，是刻意的：Informational 定位与协议谦卑",
    "version": 1
   },
   {
@@ -389,7 +389,7 @@
     "sha256": "1d303911a70511c68ed2fea6e5ef38266f44aec971a7e21fdd2720db8a3f11a4"
    },
    "title_en": "Three client disciplines: fail-closed is an attack-surface list, not a slogan",
-   "title_zh": "\u4e09\u6761\u5ba2\u6237\u7aef\u94c1\u5f8b\uff1afail-closed \u4e0d\u662f\u53e3\u53f7\u662f\u653b\u9632\u6e05\u5355",
+   "title_zh": "三条客户端铁律：fail-closed 不是口号是攻防清单",
    "version": 1
   },
   {
@@ -432,7 +432,7 @@
     "sha256": "0a96f83fc3437e3b876c4ff533f833a6f6a41cabc3e48aea09fcfd5440bc280b"
    },
    "title_en": "The protocol does not own genesis",
-   "title_zh": "\u534f\u8bae\u4e0d\u62e5\u6709\u521b\u4e16\u7eaa",
+   "title_zh": "协议不拥有创世纪",
    "version": 1
   },
   {
@@ -475,7 +475,7 @@
     "sha256": "77f8f6210434c058478ad6fa893c5b491963378375a7e18f18fef5d2e4665707"
    },
    "title_en": "Four questions, four answers: our hand-in to the Agentic Web report",
-   "title_zh": "\u56db\u95ee\u56db\u7b54\uff1a\u6211\u4eec\u7ed9\u667a\u80fd\u4f53\u7f51\u7edc\u62a5\u544a\u4ea4\u7684\u7b54\u5377",
+   "title_zh": "四问四答：我们给智能体网络报告交的答卷",
    "version": 1
   },
   {
@@ -518,7 +518,7 @@
     "sha256": "339acf24e03bc0dfdb106d5ccb469d2a52b4237f5e0484aca3c9d3d4794706b2"
    },
    "title_en": "Four questions to the W3C AI Agent Protocol Community Group",
-   "title_zh": "\u5bc4\u7ed9 W3C \u667a\u80fd\u4f53\u534f\u8bae\u793e\u533a\u7ec4\u7684\u56db\u95ee",
+   "title_zh": "寄给 W3C 智能体协议社区组的四问",
    "version": 1
   },
   {
@@ -561,7 +561,7 @@
     "sha256": "bd3d635df2a2564f15f44b183c5652e6a26a2d16828a4594e3b979c747f8e198"
    },
    "title_en": "How we ran it: from a named seat to a posted report in one day",
-   "title_zh": "\u6211\u4eec\u600e\u4e48\u8dd1\u7684\uff1a\u4ece\u88ab\u70b9\u540d\u5230\u4ea4\u51fa\u62a5\u544a\u53ea\u7528\u4e86\u4e00\u5929",
+   "title_zh": "我们怎么跑的：从被点名到交出报告只用了一天",
    "version": 1
   },
   {
@@ -604,7 +604,7 @@
     "sha256": "c1be057a5cc01dd64293c4c5e5feb9b3e51ab4be4e1d62107d34f97bccb2bb4b"
    },
    "title_en": "The lab that scores behavior: a conformance lab opens its doors, and names us",
-   "title_zh": "\u7ed9\u884c\u4e3a\u6253\u5206\u7684\u5b9e\u9a8c\u5ba4\uff1a\u4e00\u81f4\u6027\u5b9e\u9a8c\u5ba4\u5f00\u95e8\uff0c\u5e76\u70b9\u5230\u4e86\u6211\u4eec\u7684\u540d\u5b57",
+   "title_zh": "给行为打分的实验室：一致性实验室开门，并点到了我们的名字",
    "version": 1
   },
   {
@@ -647,7 +647,7 @@
     "sha256": "abea932c72584b29dcf6c35787f122f5cd1106dc42b428f8a6ca58d33973e3eb"
    },
    "title_en": "Four MCP tools, thirty seconds to verify a cryptographic proof",
-   "title_zh": "\u56db\u4e2a MCP \u5de5\u5177\uff0c30 \u79d2\u9a8c\u8bc1\u4e00\u4efd\u5bc6\u7801\u5b66\u8bc1\u636e\u2014\u2014iqa-mcp \u4e0a\u624b",
+   "title_zh": "四个 MCP 工具，30 秒验证一份密码学证据——iqa-mcp 上手",
    "version": 1
   },
   {
@@ -690,7 +690,7 @@
     "sha256": "814608038348f8d38f02eebe1d7a57a91a171518ee88b64ab9b6819a5e7703fb"
    },
    "title_en": "Trust has no lifetime appointment",
-   "title_zh": "\u4e3a\u4ec0\u4e48\u4fe1\u4efb\u5fc5\u987b\u6bcf 120 \u79d2\u91cd\u5ba1\u4e00\u6b21\uff1f",
+   "title_zh": "为什么信任必须每 120 秒重审一次？",
    "version": 1
   },
   {
@@ -733,7 +733,7 @@
     "sha256": "e706bda72bf8136b0969a7d7d45256f815b4e2a5f7ea172ce9acb639003d89dd"
    },
    "title_en": "No stop button on the wire",
-   "title_zh": "\u7ebf\u4e0a\u6ca1\u6709\u6025\u505c\u6309\u94ae",
+   "title_zh": "线上没有急停按钮",
    "version": 1
   },
   {
@@ -776,7 +776,7 @@
     "sha256": "15a9c194b7d183cfd209aee0add6819af82de6df6333f9233ed3ec2c2681a4dc"
    },
    "title_en": "Why two schemes live in one document",
-   "title_zh": "\u4e24\u4e2a\u65b9\u6848\u4e3a\u4ec0\u4e48\u4f4f\u5728\u540c\u4e00\u4efd\u6587\u6863\u91cc",
+   "title_zh": "两个方案为什么住在同一份文档里",
    "version": 1
   },
   {
@@ -819,7 +819,7 @@
     "sha256": "3f289718031b236e21d993237c4b026e66a26ec91956970b53c9313965da8a94"
    },
    "title_en": "Institutional trust and mathematical trust are 128 bytes apart",
-   "title_zh": "\u5236\u5ea6\u53ef\u4fe1\u4e0e\u6570\u5b66\u53ef\u4fe1\u4e4b\u95f4\uff0c\u5dee\u4e00\u4e2a 128 \u5b57\u8282",
+   "title_zh": "制度可信与数学可信之间，差一个 128 字节",
    "version": 1
   },
   {
@@ -862,7 +862,7 @@
     "sha256": "eb8f4b881770086861be45f27376e7cef6aa956525787c24d6b46dc7f1e227c9"
    },
    "title_en": "The front door: what Personal Agent Protocol answers, and what it cannot",
-   "title_zh": "\u6b63\u95e8\uff1aPersonal Agent Protocol \u56de\u7b54\u4e86\u4ec0\u4e48\uff0c\u56de\u7b54\u4e0d\u4e86\u4ec0\u4e48",
+   "title_zh": "正门：Personal Agent Protocol 回答了什么，回答不了什么",
    "version": 1
   },
   {
@@ -905,7 +905,7 @@
     "sha256": "2c2f44f873c48c6c8dae97c04fcb5b1c6f03a3d74b05570ffacd7ea0c2346918"
    },
    "title_en": "Parsing is not attestation: why a syntactically valid subject is still untrusted",
-   "title_zh": "\u89e3\u6790\u4e0d\u662f\u8bc1\u660e\uff1a\u4e3a\u4ec0\u4e48\u8bed\u6cd5\u6b63\u786e\u7684\u4e3b\u4f53\u4ecd\u7136\u4e0d\u53ef\u4fe1",
+   "title_zh": "解析不是证明：为什么语法正确的主体仍然不可信",
    "version": 1
   },
   {
@@ -948,7 +948,7 @@
     "sha256": "61e3109747de775dd6e63e2b42467585e72a228682aac06f6d82e985e2ec8583"
    },
    "title_en": "One bug, five organizations: the hallway problem has a name",
-   "title_zh": "\u4e00\u4e2a\u7f3a\u9677\uff0c\u4e94\u5bb6\u673a\u6784\uff1a\u8d70\u5eca\u95ee\u9898\u7ec8\u4e8e\u6709\u4e86\u540d\u5b57",
+   "title_zh": "一个缺陷，五家机构：走廊问题终于有了名字",
    "version": 1
   },
   {
@@ -991,7 +991,7 @@
     "sha256": "fed0f92eee787c93ac408bacf45966faa767e7a1920817624d0b7093f417c313"
    },
    "title_en": "Two roads to a client_id: the DID-native road and the metadata road",
-   "title_zh": "client_id \u7684\u4e24\u6761\u8def\uff1aDID \u539f\u751f\u8def\u4e0e\u5143\u6570\u636e\u6587\u6863\u8def",
+   "title_zh": "client_id 的两条路：DID 原生路与元数据文档路",
    "version": 1
   },
   {
@@ -1034,7 +1034,7 @@
     "sha256": "da50dbe2b13128381ef09659f159a6f580a4530785f1bec1bad75fe48f087b16"
    },
    "title_en": "Standing is a lease, not a reputation: after first contact",
-   "title_zh": "standing \u662f\u79df\u7ea6\uff0c\u4e0d\u662f\u58f0\u8a89\uff1a\u521d\u6b21\u63a5\u89e6\u4e4b\u540e",
+   "title_zh": "standing 是租约，不是声誉：初次接触之后",
    "version": 1
   },
   {
@@ -1077,7 +1077,7 @@
     "sha256": "30e0f34bc637bcec29833d77ca11d95c3d19ebb218c702c7d5027f06d9897895"
    },
    "title_en": "Three maps, one fence: layers of trust, axes of conformance, three questions",
-   "title_zh": "\u4e09\u5f20\u5730\u56fe\uff0c\u4e00\u9053\u6805\u680f\uff1a\u4fe1\u4efb\u7684\u4e09\u5c42\u3001\u5408\u89c4\u7684\u4e09\u8f74\u3001\u6211\u4eec\u7684\u4e09\u95ee",
+   "title_zh": "三张地图，一道栅栏：信任的三层、合规的三轴、我们的三问",
    "version": 1
   },
   {
@@ -1120,7 +1120,7 @@
     "sha256": "40528dfe4a4e160e974d5c1d1175e95e64fc167f59f404f7881c66529a339ffa"
    },
    "title_en": "One behaviour, three registers: fail-closed, a draft, a class, and a live question",
-   "title_zh": "\u4e00\u4e2a\u884c\u4e3a\uff0c\u4e09\u79cd\u767b\u8bb0\uff1aFail-closed \u7684\u8349\u6848\u3001\u7c7b\u4e0e\u8fdb\u884c\u4e2d\u7684\u95ee\u9898",
+   "title_zh": "一个行为，三种登记：Fail-closed 的草案、类与进行中的问题",
    "version": 1
   },
   {
@@ -1163,7 +1163,7 @@
     "sha256": "c38aad5152b2f9ae69f3a6f0283d0ef808430ffbb4dcf2bbb62e55a89dfa43f2"
    },
    "title_en": "What revision -01 of draft-li-rttp-iqa-addressing adds: the lease, the wire, and the answer semantics",
-   "title_zh": "draft-li-rttp-iqa-addressing-01 \u65b0\u589e\u4e86\u4ec0\u4e48\uff1a\u4fe1\u4efb\u79df\u7ea6\u3001\u7ebf\u683c\u5f0f\u4e0e\u5e94\u7b54\u8bed\u4e49",
+   "title_zh": "draft-li-rttp-iqa-addressing-01 新增了什么：信任租约、线格式与应答语义",
    "version": 1
   },
   {
@@ -1206,7 +1206,7 @@
     "sha256": "8616351bf570ea315ee243066554ca12158e2ea4475f8760793de6f9f3ae171d"
    },
    "title_en": "The \"Please\" question: where the delegator's policy lives",
-   "title_zh": "\"\u300cPlease\u300d\u4e4b\u95ee\uff1a\u59d4\u6258\u4eba\u7684\u653f\u7b56\u4f4f\u5728\u54ea\u91cc\"",
+   "title_zh": "\"「Please」之问：委托人的政策住在哪里\"",
    "version": 1
   },
   {
@@ -1249,7 +1249,7 @@
     "sha256": "2e11ce52c20b3dd9bc91db1a3fcb04dc951f699c59b6d948c596e6e417f8c565"
    },
    "title_en": "Can a model read the policy? Interpretation is not verification",
-   "title_zh": "\u6a21\u578b\u80fd\u8bfb\u61c2\u653f\u7b56\u5417\uff1a\u89e3\u91ca\u4e0d\u662f\u9a8c\u8bc1",
+   "title_zh": "模型能读懂政策吗：解释不是验证",
    "version": 1
   },
   {
@@ -1292,7 +1292,7 @@
     "sha256": "13ad50cd9128a4fd9dce51edefe62cf69f3b7a318794cca17c2f7efd2b4b0dd3"
    },
    "title_en": "The interpreter and the clock: a design rule for composing both",
-   "title_zh": "\u89e3\u91ca\u5668\u4e0e\u65f6\u949f\uff1a\u4e00\u6761\u7ec4\u5408\u4e24\u8005\u7684\u8bbe\u8ba1\u89c4\u5219",
+   "title_zh": "解释器与时钟：一条组合两者的设计规则",
    "version": 1
   },
   {
@@ -1335,7 +1335,7 @@
     "sha256": "17264075f5703d14f85279b2cd8eada64d792ddb40339d1db4b1b4d85d4f45ac"
    },
    "title_en": "What happens mid-task: the lease is the halt",
-   "title_zh": "\u8fd0\u884c\u4e2d\u600e\u4e48\u529e\uff1a\u79df\u7ea6\u5c31\u662f\u53eb\u505c",
+   "title_zh": "运行中怎么办：租约就是叫停",
    "version": 1
   },
   {
@@ -1378,7 +1378,7 @@
     "sha256": "d5b15456b87b8093ad9f55ca87cba6ee930ca476849b8f6f65757641a96858f5"
    },
    "title_en": "Identity proof is not authorization: the split the whole room converged on",
-   "title_zh": "\u8eab\u4efd\u8bc1\u660e\u4e0d\u662f\u6388\u6743\uff1a\u6574\u4e2a\u623f\u95f4\u6536\u655b\u51fa\u7684\u90a3\u6761\u5206\u754c\u7ebf",
+   "title_zh": "身份证明不是授权：整个房间收敛出的那条分界线",
    "version": 1
   },
   {
@@ -1421,7 +1421,7 @@
     "sha256": "ed3ab2ca6671d6837a8e9ecb58758fbe7e1682d469342c2f85f5f1fa4d0d514c"
    },
    "title_en": "Reading the run report: how to referee our conformance run without trusting us",
-   "title_zh": "\u8bfb\u61c2\u8dd1\u5206\u62a5\u544a\uff1a\u5982\u4f55\u4e0d\u4fe1\u4efb\u6211\u4eec\u4e5f\u80fd\u5f53\u88c1\u5224",
+   "title_zh": "读懂跑分报告：如何不信任我们也能当裁判",
    "version": 1
   },
   {
@@ -1464,7 +1464,7 @@
     "sha256": "4028a3414ddeba8c77186047e507997835bba1a69131782855d8fd46d89a30ae"
    },
    "title_en": "Revision 3, recorded the same way",
-   "title_zh": "\u7b2c\u4e09\u4fee\u8ba2\u7248\uff0c\u540c\u6cd5\u5165\u6863",
+   "title_zh": "第三修订版，同法入档",
    "version": 1
   },
   {
@@ -1507,7 +1507,7 @@
     "sha256": "5651ffa22c654bae3b53ba81b13cd228c1317f2e5d13ec64edb1c30969284df8"
    },
    "title_en": "Two answers to agent identity: AIRS and the RTTP/IQA design",
-   "title_zh": "Agent \u8eab\u4efd\u7684\u4e24\u4efd\u7b54\u6848\uff1aAIRS \u4e0e RTTP/IQA \u8bbe\u8ba1",
+   "title_zh": "Agent 身份的两份答案：AIRS 与 RTTP/IQA 设计",
    "version": 1
   },
   {
@@ -1550,7 +1550,7 @@
     "sha256": "bf58f5be2e41f9fb72dde06f4a02245a23057cbf4ddaba7351913f5a525be703"
    },
    "title_en": "A signature is not trust: three silent questions in the agent protocol stack",
-   "title_zh": "\u7b7e\u540d\u4e0d\u7b49\u4e8e\u53ef\u4fe1\uff1a\u667a\u80fd\u4f53\u534f\u8bae\u6808\u91cc\u6c89\u9ed8\u7684\u4e09\u4e2a\u95ee\u9898",
+   "title_zh": "签名不等于可信：智能体协议栈里沉默的三个问题",
    "version": 1
   },
   {
@@ -1593,7 +1593,7 @@
     "sha256": "7c9fe3fe9e2a9902e54982c5dee11fdc468a1bbc7f0655eae675df545789026d"
    },
    "title_en": "Why sixteen bytes: the security ledger of ROUTE_SHARD",
-   "title_zh": "\u4e3a\u4ec0\u4e48\u662f 16 \u5b57\u8282\uff1aROUTE_SHARD \u7684\u653b\u9632\u8d26",
+   "title_zh": "为什么是 16 字节：ROUTE_SHARD 的攻防账",
    "version": 1
   },
   {
@@ -1636,7 +1636,7 @@
     "sha256": "d0734c8dd73bb3a8660e6e51b45ad4ec65c065a00c8545580107d9652d89e1d6"
    },
    "title_en": "MCP deleted the session: where does state live now?",
-   "title_zh": "MCP \u5220\u6389\u4e86\u4f1a\u8bdd\uff1a\u72b6\u6001\u4ece\u6b64\u4f4f\u54ea",
+   "title_zh": "MCP 删掉了会话：状态从此住哪",
    "version": 1
   },
   {
@@ -1679,7 +1679,7 @@
     "sha256": "fbc262f21c2c91e0cda254c88ed19e3b86cbcecd3ac6f7050537db617304cc52"
    },
    "title_en": "Why 120 seconds: trust on a lease",
-   "title_zh": "\u4e3a\u4ec0\u4e48\u662f 120 \u79d2\uff1a\u4fe1\u4efb\u7684\u79df\u7ea6\u5236",
+   "title_zh": "为什么是 120 秒：信任的租约制",
    "version": 1
   },
   {
@@ -1722,7 +1722,7 @@
     "sha256": "8d86f608a2c514751a185d7e56ed8d7a95f7e94098397727495a094d9fe1bf4c"
    },
    "title_en": "The current landscape: 16+1 names, two pillars on the standards path",
-   "title_zh": "\u5f53\u524d\u683c\u5c40\uff1a16+1 \u4e2a\u540d\u5b57\uff0c\u4e24\u6839\u8d70\u89c4\u8303\u8def\u5f84\u7684\u67f1\u5b50",
+   "title_zh": "当前格局：16+1 个名字，两根走规范路径的柱子",
    "version": 1
   },
   {
@@ -1764,8 +1764,8 @@
     "path": "_src_zh/the-label-before-the-spec.html",
     "sha256": "f3ec1427b86788544714a0d12320d8e7619810c295ed8aae92db5ad4312dad35"
    },
-   "title_en": "The label before the spec: what \u201cA2A-compliant\u201d actually verifies",
-   "title_zh": "\u6807\u7b7e\u5148\u4e8e\u89c4\u8303\uff1a\u300cA2A \u517c\u5bb9\u300d\u5230\u5e95\u9a8c\u8bc1\u4e86\u4ec0\u4e48",
+   "title_en": "The label before the spec: what “A2A-compliant” actually verifies",
+   "title_zh": "标签先于规范：「A2A 兼容」到底验证了什么",
    "version": 1
   },
   {
@@ -1808,7 +1808,7 @@
     "sha256": "733fcc1be78b2a1b6b7bbd57821bf94c4bbd4ffeb889ecbbb7ab14938aa9828f"
    },
    "title_en": "Who signs the first piece of evidence: the off-axis epoch anchor",
-   "title_zh": "\u7b2c\u4e00\u4efd\u8bc1\u636e\u7531\u8c01\u7b7e\u53d1\uff1a\u8f74\u5916\u7eaa\u5143\u951a",
+   "title_zh": "第一份证据由谁签发：轴外纪元锚",
    "version": 1
   },
   {
@@ -1851,7 +1851,7 @@
     "sha256": "465f8efb24f936c1ed29c4d9548045e3c35c01ed21d8f76736f746ad75456d42"
    },
    "title_en": "The registry vacuum: who owns the name before the spec ships?",
-   "title_zh": "\u6ce8\u518c\u8868\u7684\u771f\u7a7a\u671f\uff1a\u89c4\u8303\u53d1\u8d27\u4e4b\u524d\uff0c\u540d\u5b57\u5f52\u8c01",
+   "title_zh": "注册表的真空期：规范发货之前，名字归谁",
    "version": 1
   },
   {
@@ -1894,7 +1894,7 @@
     "sha256": "de0ac63162a184e759cb227a142a03e7f4d8bebdf6a210d869ed6fde3e800f25"
    },
    "title_en": "The shape keeps reappearing: sealed evidence, fail-closed, recomputable by anyone",
-   "title_zh": "\u5f62\u72b6\u5728\u91cd\u73b0\uff1a\u5bc6\u5c01\u8bc1\u636e\u3001fail-closed\u3001\u4efb\u4f55\u4eba\u53ef\u91cd\u7b97",
+   "title_zh": "形状在重现：密封证据、fail-closed、任何人可重算",
    "version": 1
   },
   {
@@ -1937,7 +1937,7 @@
     "sha256": "09ff6f14d29335c54950d6d64864189fe327bd5580ac83841d9c009d7cf49141"
    },
    "title_en": "True derivation, fake derivation, and our own birthday ledger",
-   "title_zh": "\u771f\u6d3e\u751f\u3001\u5047\u6d3e\u751f\uff0c\u4e0e\u6211\u4eec\u81ea\u5df1\u7684\u751f\u65e5\u8d26",
+   "title_zh": "真派生、假派生，与我们自己的生日账",
    "version": 1
   },
   {
@@ -1980,7 +1980,7 @@
     "sha256": "e9df0238a2045984580ba756a10c0a3baed05d57a41da7dd0330e086ce4dee1e"
    },
    "title_en": "One protocol can't hold it - why addressing and attestation are two schemes",
-   "title_zh": "\u4e00\u4e2a\u534f\u8bae\u88c5\u4e0d\u4e0b\uff1a\u8bed\u4e49\u5bfb\u5740\u4e0e\u4fe1\u4efb\u8bc1\u660e\u4e3a\u4ec0\u4e48\u5206\u6210\u4e24\u4e2a scheme",
+   "title_zh": "一个协议装不下：语义寻址与信任证明为什么分成两个 scheme",
    "version": 1
   },
   {
@@ -2023,7 +2023,7 @@
     "sha256": "51d9fff9e16f0759c605541f3a9960bbcb116b57248ec5dfa5ecad1f2be6de79"
    },
    "title_en": "After the W3C Agentic Web report: the identity layer has landed, the addressing layer is still blank",
-   "title_zh": "W3C \u667a\u80fd\u4f53\u7f51\u7edc\u62a5\u544a\u8bfb\u540e\uff1a\u8eab\u4efd\u5c42\u5df2\u843d\u5b50\uff0c\u5bfb\u5740\u5c42\u4ecd\u662f\u7a7a\u683c",
+   "title_zh": "W3C 智能体网络报告读后：身份层已落子，寻址层仍是空格",
    "version": 1
   },
   {
@@ -2066,7 +2066,7 @@
     "sha256": "41dba4fd78d2eccdbb132c8b7ebab9b95f329fb2f6faa28de38f41136a5942c7"
    },
    "title_en": "A page declares what it can do; an app asks who is asking",
-   "title_zh": "\u7f51\u7ad9\u58f0\u660e\u5b83\u80fd\u505a\u4ec0\u4e48\uff0c\u5e94\u7528\u95ee\u662f\u8c01\u5728\u95ee",
+   "title_zh": "网站声明它能做什么，应用问是谁在问",
    "version": 1
   },
   {
@@ -2109,7 +2109,7 @@
     "sha256": "f3997afe16f4d5c7218fa0e612a1f6fb58876e6ca66ca0fd04e5cf8e73393255"
    },
    "title_en": "Where AICENT comes from: AI plus the centre",
-   "title_zh": "AICENT \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1aAI \u52a0\u4e0a\u90a3\u4e2a\u4e2d\u67a2",
+   "title_zh": "AICENT 这个名字从哪来：AI 加上那个中枢",
    "version": 1
   },
   {
@@ -2152,7 +2152,7 @@
     "sha256": "7e18ac89d41ee9afdaf5672df9029d118e48799db50d605335ae6eb5c5311664"
    },
    "title_en": "Where AICENT-NET comes from: our own name, plus an ordinary word",
-   "title_zh": "AICENT-NET \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1a\u81ea\u5df1\u7684\u540d\u5b57\uff0c\u52a0\u4e00\u4e2a\u666e\u901a\u8bcd",
+   "title_zh": "AICENT-NET 这个名字从哪来：自己的名字，加一个普通词",
    "version": 1
   },
   {
@@ -2194,8 +2194,8 @@
     "path": "_src_zh/c007-where-bewho-comes-from.html",
     "sha256": "a9a1fb4f005fc55d37a57a27a474d168e030d86fc0e19be248de5bcbccdb544c"
    },
-   "title_en": "Where BEWHO\u00ae comes from: a sentence, not an acronym",
-   "title_zh": "BEWHO\u00ae \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1a\u4e00\u53e5\u8bdd\uff0c\u4e0d\u662f\u4e00\u4e2a\u7f29\u5199",
+   "title_en": "Where BEWHO® comes from: a sentence, not an acronym",
+   "title_zh": "BEWHO® 这个名字从哪来：一句话，不是一个缩写",
    "version": 1
   },
   {
@@ -2238,7 +2238,7 @@
     "sha256": "fe0fdb2cbbf042082b224946f9e27ade4ddf4685934913a49db27b2423793e3c"
    },
    "title_en": "Where CMTN comes from: a subtitle, not an expansion",
-   "title_zh": "CMTN \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1a\u526f\u6807\u9898\uff0c\u4e0d\u662f\u5168\u79f0",
+   "title_zh": "CMTN 这个名字从哪来：副标题，不是全称",
    "version": 1
   },
   {
@@ -2281,7 +2281,7 @@
     "sha256": "3cdbd88d7d7253db5fcadf525513a074da7878acf34d408162caeb7d06202a56"
    },
    "title_en": "Where DIOON comes from: a cycad, not a coinage",
-   "title_zh": "DIOON \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1a\u4e00\u682a\u82cf\u94c1\uff0c\u4e0d\u662f\u4e00\u4e2a\u751f\u9020\u8bcd",
+   "title_zh": "DIOON 这个名字从哪来：一株苏铁，不是一个生造词",
    "version": 1
   },
   {
@@ -2323,8 +2323,8 @@
     "path": "_src_zh/c000-where-epoekie-comes-from.html",
     "sha256": "d65f586d922d7a996345af122a6c0a5e58d36052f808836491202a5c645f3390"
    },
-   "title_en": "Where Epoekie\u00ae comes from: the one who dwells upon",
-   "title_zh": "Epoekie\u00ae \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1a\u5c45\u4e8e\u5176\u4e0a\u7684\u90a3\u4e00\u4f4d",
+   "title_en": "Where Epoekie® comes from: the one who dwells upon",
+   "title_zh": "Epoekie® 这个名字从哪来：居于其上的那一位",
    "version": 1
   },
   {
@@ -2366,8 +2366,8 @@
     "path": "_src_zh/c005-where-gtiot-comes-from.html",
     "sha256": "5be4a5514e3da51c2bdcbe1f4e273f62db53bbec96e19a2bde0ad4fd7ade8d7d"
    },
-   "title_en": "Where GTIOT\u00ae comes from: the live word it borrowed, and the loop it runs instead",
-   "title_zh": "GTIOT\u00ae \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1a\u501f\u4e86\u4e00\u4e2a\u6d3b\u7740\u7684\u70ed\u8bcd\uff0c\u7136\u540e\u8dd1\u8d77\u4e86\u53e6\u4e00\u6761\u95ed\u73af",
+   "title_en": "Where GTIOT® comes from: the live word it borrowed, and the loop it runs instead",
+   "title_zh": "GTIOT® 这个名字从哪来：借了一个活着的热词，然后跑起了另一条闭环",
    "version": 1
   },
   {
@@ -2410,7 +2410,7 @@
     "sha256": "baa13b171aac973e01acdd5ef078b4790b567f960f539e9e55f3360fa1a92660"
    },
    "title_en": "Where GUI-XU comes from: a trench that never fills, and a pillar with no address",
-   "title_zh": "GUI-XU \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1a\u4e00\u4e2a\u4e0d\u4f1a\u6ee1\u7684\u58d1\uff0c\u4e0e\u4e00\u6839\u6ca1\u6709\u5730\u5740\u7684\u652f\u67f1",
+   "title_zh": "GUI-XU 这个名字从哪来：一个不会满的壑，与一根没有地址的支柱",
    "version": 1
   },
   {
@@ -2453,7 +2453,7 @@
     "sha256": "1e8e5b8dc82ec2e08b86f1ba67cfdd4e730b186653ca9119c8897d9791c83407"
    },
    "title_en": "Where IQA comes from: two words kept, one word swapped",
-   "title_zh": "IQA \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1a\u4e24\u4e2a\u8bcd\u7167\u6284\uff0c\u4e00\u4e2a\u8bcd\u6362\u6389",
+   "title_zh": "IQA 这个名字从哪来：两个词照抄，一个词换掉",
    "version": 1
   },
   {
@@ -2495,8 +2495,8 @@
     "path": "_src_zh/c011-where-itsun-comes-from.html",
     "sha256": "d86639ff2b27cfcb1db5ef8dff6b945d29b6b6e41b3e3eeb230a625e371b8f4d"
    },
-   "title_en": "Where ITSUN\u00ae comes from: the safest rung on the ladder",
-   "title_zh": "ITSUN\u00ae \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1a\u9636\u68af\u4e0a\u6700\u5b89\u5168\u7684\u4e00\u6863",
+   "title_en": "Where ITSUN® comes from: the safest rung on the ladder",
+   "title_zh": "ITSUN® 这个名字从哪来：阶梯上最安全的一档",
    "version": 1
   },
   {
@@ -2538,8 +2538,8 @@
     "path": "_src_zh/c016-where-maxcap-comes-from.html",
     "sha256": "b97b2a06072ac10a47298039839737565077902eaeddb83894210ba03235e325"
    },
-   "title_en": "Where MAXCAP\u00ae comes from: the only component without a number",
-   "title_zh": "MAXCAP\u00ae \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1a\u5168\u7cfb\u5217\u552f\u4e00\u4e00\u4e2a\u6ca1\u6709\u7f16\u53f7\u7684\u7ec4\u4ef6",
+   "title_en": "Where MAXCAP® comes from: the only component without a number",
+   "title_zh": "MAXCAP® 这个名字从哪来：全系列唯一一个没有编号的组件",
    "version": 1
   },
   {
@@ -2582,7 +2582,7 @@
     "sha256": "ee2cbb80f8cb500e296ebefb0f37531d2f989fba3323601bd5c7258ca8b2d2fb"
    },
    "title_en": "Where MOLOON comes from: a moon, an extra letter, and a reading that is ours",
-   "title_zh": "MOLOON \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1a\u4e00\u4e2a\u6708\u4eae\uff0c\u4e00\u4e2a\u591a\u51fa\u6765\u7684\u5b57\u6bcd\uff0c\u548c\u4e00\u4e2a\u5c5e\u4e8e\u6211\u4eec\u7684\u8bfb\u6cd5",
+   "title_zh": "MOLOON 这个名字从哪来：一个月亮，一个多出来的字母，和一个属于我们的读法",
    "version": 1
   },
   {
@@ -2624,8 +2624,8 @@
     "path": "_src_zh/c014-where-picsi-comes-from.html",
     "sha256": "b7489e71f03a3c9228e6ac1ce39a084bc99c1fb1b02081f57841f13c14018a81"
    },
-   "title_en": "Where PICSI\u00ae comes from: the only name built from inside the stack",
-   "title_zh": "PICSI\u00ae \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1a\u5168\u6808\u552f\u4e00\u4e00\u4e2a\u4ece\u5185\u90e8\u62fc\u51fa\u6765\u7684\u540d\u5b57",
+   "title_en": "Where PICSI® comes from: the only name built from inside the stack",
+   "title_zh": "PICSI® 这个名字从哪来：全栈唯一一个从内部拼出来的名字",
    "version": 1
   },
   {
@@ -2668,7 +2668,7 @@
     "sha256": "36971503f0d0ff40dbf8d97eb07334afc11a849fe7d0bf9fb876dc4e4abb498d"
    },
    "title_en": "Where RPKI comes from: the name that collides",
-   "title_zh": "RPKI \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1a\u649e\u4e0a\u7684\u90a3\u4e00\u4e2a",
+   "title_zh": "RPKI 这个名字从哪来：撞上的那一个",
    "version": 1
   },
   {
@@ -2711,7 +2711,7 @@
     "sha256": "7b9fdee607005b75b461beaa5a2781c4d357b31cf7ed627461c9f09db236f500"
    },
    "title_en": "Where RTTP comes from: four borrowed words and one empty letter space",
-   "title_zh": "RTTP \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1a\u56db\u4e2a\u501f\u6765\u7684\u8bcd\uff0c\u4e00\u683c\u6ca1\u4eba\u5360\u7684\u5b57\u6bcd",
+   "title_zh": "RTTP 这个名字从哪来：四个借来的词，一格没人占的字母",
    "version": 1
   },
   {
@@ -2753,8 +2753,8 @@
     "path": "_src_zh/c010-where-sascar-comes-from.html",
     "sha256": "11fe9b54621e0dcbdd7b3919b04b50bf5e4fbc3ea9048280ae8ec1245e7c9a29"
    },
-   "title_en": "Where SASCAR\u00ae comes from: the name printed, the boundary drawn",
-   "title_zh": "SASCAR\u00ae \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1a\u540d\u5b57\u5370\u51fa\u6765\uff0c\u8fb9\u754c\u4e5f\u5212\u6e05\u695a",
+   "title_en": "Where SASCAR® comes from: the name printed, the boundary drawn",
+   "title_zh": "SASCAR® 这个名字从哪来：名字印出来，边界也划清楚",
    "version": 1
   },
   {
@@ -2797,7 +2797,7 @@
     "sha256": "79ec43abdbc78d558e48301f21d4caebf359fe3f15e9fff73dfe42d743d72e49"
    },
    "title_en": "Where the trust anchor lives: registry, federation, or derivation",
-   "title_zh": "\u4fe1\u4efb\u7684\u951a\u70b9\u653e\u5728\u54ea\uff1a\u767b\u8bb0\u65b9\u3001\u8054\u90a6\uff0c\u8fd8\u662f\u6d3e\u751f",
+   "title_zh": "信任的锚点放在哪：登记方、联邦，还是派生",
    "version": 1
   },
   {
@@ -2840,7 +2840,7 @@
     "sha256": "3553b163906533dbedc28fde794151dcafee94a794aa0fc0981cbd532ffc14cd"
    },
    "title_en": "Where ZCMK comes from: four letters that line up, and a tax that is not a commission",
-   "title_zh": "ZCMK \u8fd9\u4e2a\u540d\u5b57\u4ece\u54ea\u6765\uff1a\u5bf9\u5f97\u6700\u9f50\u7684\u56db\u4e2a\u5b57\u6bcd\uff0c\u548c\u90a3\u4e2a\u4e0d\u662f\u4f63\u91d1\u7684\u767e\u5206\u6bd4",
+   "title_zh": "ZCMK 这个名字从哪来：对得最齐的四个字母，和那个不是佣金的百分比",
    "version": 1
   },
   {
@@ -2883,7 +2883,7 @@
     "sha256": "3f576823bf3966ebf709101f4214392bbb53174d7bd50169fe5e4eb6f9d4acf7"
    },
    "title_en": "When Agents Must Prove Themselves",
-   "title_zh": "\u5f53 Agent \u5fc5\u987b\u81ea\u8bc1",
+   "title_zh": "当 Agent 必须自证",
    "version": 1
   },
   {
@@ -2926,7 +2926,7 @@
     "sha256": "eec26222a8bb8f726aa9a77fdab48bac07f6ca4a45f89ef4de54f9c31096c047"
    },
    "title_en": "The condition and its facts: what a delegation's DENY stands on",
-   "title_zh": "\u6761\u4ef6\u4e0e\u5b83\u7684\u4e8b\u5b9e\uff1a\u4e00\u6b21\u59d4\u6258\u7684 DENY \u7ad9\u5728\u4ec0\u4e48\u4e0a\u9762",
+   "title_zh": "条件与它的事实：一次委托的 DENY 站在什么上面",
    "version": 1
   },
   {
@@ -2969,7 +2969,7 @@
     "sha256": "28764b9c946617e3ea63d55df6ab40cacce8fb43a09630557fcf64ce8c990076"
    },
    "title_en": "Three moments, one race: when a delegation's status is decided",
-   "title_zh": "\u4e09\u4e2a\u65f6\u523b\uff0c\u4e00\u573a\u7ade\u6001\uff1a\u59d4\u6258\u7684\u72b6\u6001\u5728\u4f55\u65f6\u88ab\u51b3\u5b9a",
+   "title_zh": "三个时刻，一场竞态：委托的状态在何时被决定",
    "version": 1
   },
   {
@@ -3012,7 +3012,7 @@
     "sha256": "77d75e0174417940786651e970b52617b2fdd2b162a6bfcd3d83904cc0d5fc95"
    },
    "title_en": "The exception that leaves a receipt: VOC and the readable refusal",
-   "title_zh": "\u7559\u56de\u6267\u7684\u4f8b\u5916\uff1aVOC \u4e0e\u53ef\u8bfb\u7684\u62d2\u7edd",
+   "title_zh": "留回执的例外：VOC 与可读的拒绝",
    "version": 1
   },
   {
@@ -3055,7 +3055,7 @@
     "sha256": "3651bb447cad92d5a6a302f3a3cf80faa0c85b5f57a446b803c296a758998350"
    },
    "title_en": "Agent identity week: four days, four answers, and 99.1%",
-   "title_zh": "\u667a\u80fd\u4f53\u8eab\u4efd\u5468\uff1a\u56db\u5929\uff0c\u56db\u79cd\u7b54\u6848\uff0c\u548c 99.1%",
+   "title_zh": "智能体身份周：四天，四种答案，和 99.1%",
    "version": 2
   },
   {
@@ -3098,7 +3098,7 @@
     "sha256": "f6ffb7d0d27e2b11678d18034730b39b59a1cc1ea893679a910c842d6c45d6dc"
    },
    "title_en": "Containment month: what OpenAI's pause says about fences",
-   "title_zh": "\u904f\u5236\u4e4b\u6708\uff1aOpenAI \u6682\u505c\u8bad\u7ec3\uff0c\u4e0e\u56f4\u680f\u7684\u6781\u9650",
+   "title_zh": "遏制之月：OpenAI 暂停训练，与围栏的极限",
    "version": 2
   },
   {
@@ -3141,7 +3141,7 @@
     "sha256": "77f8f6210434c058478ad6fa893c5b491963378375a7e18f18fef5d2e4665707"
    },
    "title_en": "Four questions, four answers: our hand-in to the Agentic Web report",
-   "title_zh": "\u56db\u95ee\u56db\u7b54\uff1a\u6211\u4eec\u7ed9\u667a\u80fd\u4f53\u7f51\u7edc\u62a5\u544a\u4ea4\u7684\u7b54\u5377",
+   "title_zh": "四问四答：我们给智能体网络报告交的答卷",
    "version": 2
   },
   {
@@ -3184,7 +3184,7 @@
     "sha256": "eb8f4b881770086861be45f27376e7cef6aa956525787c24d6b46dc7f1e227c9"
    },
    "title_en": "The front door: what Personal Agent Protocol answers, and what it cannot",
-   "title_zh": "\u6b63\u95e8\uff1aPersonal Agent Protocol \u56de\u7b54\u4e86\u4ec0\u4e48\uff0c\u56de\u7b54\u4e0d\u4e86\u4ec0\u4e48",
+   "title_zh": "正门：Personal Agent Protocol 回答了什么，回答不了什么",
    "version": 2
   },
   {
@@ -3227,7 +3227,7 @@
     "sha256": "61e3109747de775dd6e63e2b42467585e72a228682aac06f6d82e985e2ec8583"
    },
    "title_en": "One bug, five organizations: the hallway problem has a name",
-   "title_zh": "\u4e00\u4e2a\u7f3a\u9677\uff0c\u4e94\u5bb6\u673a\u6784\uff1a\u8d70\u5eca\u95ee\u9898\u7ec8\u4e8e\u6709\u4e86\u540d\u5b57",
+   "title_zh": "一个缺陷，五家机构：走廊问题终于有了名字",
    "version": 2
   },
   {
@@ -3270,7 +3270,7 @@
     "sha256": "bf58f5be2e41f9fb72dde06f4a02245a23057cbf4ddaba7351913f5a525be703"
    },
    "title_en": "A signature is not trust: three silent questions in the agent protocol stack",
-   "title_zh": "\u7b7e\u540d\u4e0d\u7b49\u4e8e\u53ef\u4fe1\uff1a\u667a\u80fd\u4f53\u534f\u8bae\u6808\u91cc\u6c89\u9ed8\u7684\u4e09\u4e2a\u95ee\u9898",
+   "title_zh": "签名不等于可信：智能体协议栈里沉默的三个问题",
    "version": 2
   },
   {
@@ -3313,7 +3313,7 @@
     "sha256": "d0734c8dd73bb3a8660e6e51b45ad4ec65c065a00c8545580107d9652d89e1d6"
    },
    "title_en": "MCP deleted the session: where does state live now?",
-   "title_zh": "MCP \u5220\u6389\u4e86\u4f1a\u8bdd\uff1a\u72b6\u6001\u4ece\u6b64\u4f4f\u54ea",
+   "title_zh": "MCP 删掉了会话：状态从此住哪",
    "version": 2
   },
   {
@@ -3355,8 +3355,8 @@
     "path": "_src_zh/the-label-before-the-spec.html",
     "sha256": "f3ec1427b86788544714a0d12320d8e7619810c295ed8aae92db5ad4312dad35"
    },
-   "title_en": "The label before the spec: what \u201cA2A-compliant\u201d actually verifies",
-   "title_zh": "\u6807\u7b7e\u5148\u4e8e\u89c4\u8303\uff1a\u300cA2A \u517c\u5bb9\u300d\u5230\u5e95\u9a8c\u8bc1\u4e86\u4ec0\u4e48",
+   "title_en": "The label before the spec: what “A2A-compliant” actually verifies",
+   "title_zh": "标签先于规范：「A2A 兼容」到底验证了什么",
    "version": 2
   },
   {
@@ -3399,7 +3399,7 @@
     "sha256": "465f8efb24f936c1ed29c4d9548045e3c35c01ed21d8f76736f746ad75456d42"
    },
    "title_en": "The registry vacuum: who owns the name before the spec ships?",
-   "title_zh": "\u6ce8\u518c\u8868\u7684\u771f\u7a7a\u671f\uff1a\u89c4\u8303\u53d1\u8d27\u4e4b\u524d\uff0c\u540d\u5b57\u5f52\u8c01",
+   "title_zh": "注册表的真空期：规范发货之前，名字归谁",
    "version": 2
   },
   {
@@ -3442,7 +3442,7 @@
     "sha256": "51d9fff9e16f0759c605541f3a9960bbcb116b57248ec5dfa5ecad1f2be6de79"
    },
    "title_en": "After the W3C Agentic Web report: the identity layer has landed, the addressing layer is still blank",
-   "title_zh": "W3C \u667a\u80fd\u4f53\u7f51\u7edc\u62a5\u544a\u8bfb\u540e\uff1a\u8eab\u4efd\u5c42\u5df2\u843d\u5b50\uff0c\u5bfb\u5740\u5c42\u4ecd\u662f\u7a7a\u683c",
+   "title_zh": "W3C 智能体网络报告读后：身份层已落子，寻址层仍是空格",
    "version": 2
   },
   {
@@ -3485,7 +3485,7 @@
     "sha256": "79ec43abdbc78d558e48301f21d4caebf359fe3f15e9fff73dfe42d743d72e49"
    },
    "title_en": "Where the trust anchor lives: registry, federation, or derivation",
-   "title_zh": "\u4fe1\u4efb\u7684\u951a\u70b9\u653e\u5728\u54ea\uff1a\u767b\u8bb0\u65b9\u3001\u8054\u90a6\uff0c\u8fd8\u662f\u6d3e\u751f",
+   "title_zh": "信任的锚点放在哪：登记方、联邦，还是派生",
    "version": 2
   },
   {
@@ -3528,7 +3528,7 @@
     "sha256": "415df1f1322246cff594fc01b40c9171108ce71f71a19008ad7f82dfd0e3809f"
    },
    "title_en": "October on the record: the addressing line, measured",
-   "title_zh": "\u5341\u6708\u5b9e\u5f55\uff1a\u5bfb\u5740\u4e00\u7ebf\uff0c\u9010\u9879\u53ef\u9a8c",
+   "title_zh": "十月实录：寻址一线，逐项可验",
    "version": 1
   },
   {
@@ -3571,7 +3571,7 @@
     "sha256": "f32606026fdc71a06164534a653cbeec4b973cce767f9222ff78982057628893"
    },
    "title_en": "October on the record: the addressing line, measured",
-   "title_zh": "\u5341\u6708\u5b9e\u5f55\uff1a\u5bfb\u5740\u4e00\u7ebf\uff0c\u9010\u9879\u53ef\u9a8c",
+   "title_zh": "十月实录：寻址一线，逐项可验",
    "version": 2
   },
   {
@@ -3614,7 +3614,7 @@
     "sha256": "9d722d46cba2c6e84f3c121419f4c4bf44c1f7afffeb550acdd400ad15c30159"
    },
    "title_en": "What revision -02 of draft-li-rttp-iqa-addressing adds: the moment of use, the interpreter's seat, and the review on the record",
-   "title_zh": "draft-li-rttp-iqa-addressing-02 \u65b0\u589e\u4e86\u4ec0\u4e48\uff1a\u4f7f\u7528\u65f6\u523b\u3001\u89e3\u91ca\u5668\u7684\u5e2d\u4f4d\u4e0e\u5728\u6848\u7684\u8bc4\u5ba1",
+   "title_zh": "draft-li-rttp-iqa-addressing-02 新增了什么：使用时刻、解释器的席位与在案的评审",
    "version": 1
   },
   {
@@ -3657,7 +3657,7 @@
     "sha256": "81e298287f36fd4fd14c4e774aff45b6ba88689dada33f317302992a4d5c6808"
    },
    "title_en": "At the arrival point: three questions, three answers",
-   "title_zh": "\u62b5\u8fbe\u70b9\u4e0a\u7684\u4e09\u4e2a\u95ee\u9898\uff0c\u4e09\u4e2a\u56de\u7b54",
+   "title_zh": "抵达点上的三个问题，三个回答",
    "version": 1
   },
   {
@@ -3699,8 +3699,8 @@
     "path": "_src_zh/q23-the-reason-makes-refusal-auditable.html",
     "sha256": "138a8d2a493a8bb0219d19632ca85232ba2f27e5045e1ddf5c3355c480fa5381"
    },
-   "title_en": "The reason is what makes a refusal auditable \u2014 three refusal vocabularies met on the walls this fortnight, and ours came with vectors",
-   "title_zh": "\u7406\u7531\u624d\u8ba9\u62d2\u7edd\u53ef\u5ba1\u8ba1\u2014\u2014\u8fd9\u4e24\u5468\u4e09\u4efd\u62d2\u7edd\u8bcd\u8868\u5728\u5899\u4e0a\u76f8\u9047\uff0c\u54b1\u4eec\u7684\u8bcd\u8868\u5e26\u7740\u5411\u91cf\u6765",
+   "title_en": "The reason is what makes a refusal auditable — three refusal vocabularies met on the walls this fortnight, and ours came with vectors",
+   "title_zh": "理由才让拒绝可审计——这两周三份拒绝词表在墙上相遇，咱们的词表带着向量来",
    "version": 1
   },
   {
@@ -3742,8 +3742,8 @@
     "path": "_src_zh/q24-the-edge-of-the-lease.html",
     "sha256": "0d5cc2dad9ddaa47e547fef55ffc1b7750c7aa82ef339076d64fca86d86d2ece"
    },
-   "title_en": "The edge of the lease \u2014 the walls settle at-or-past, and the vectors test the declared boundary",
-   "title_zh": "\u79df\u7ea6\u7684\u8fb9\u7f18\u2014\u2014\u5899\u4e0a\u5b9a\u8c33 at-or-past\uff0c\u5411\u91cf\u6765\u6d4b\u58f0\u660e\u8fb9\u754c",
+   "title_en": "The edge of the lease — the walls settle at-or-past, and the vectors test the declared boundary",
+   "title_zh": "租约的边缘——墙上定谳 at-or-past，向量来测声明边界",
    "version": 1
   },
   {
@@ -3785,8 +3785,8 @@
     "path": "_src_zh/refusal-is-an-answer.html",
     "sha256": "47d036159f4b65707074fa33beb89af63977a76219defbaeaed34369c32df887"
    },
-   "title_en": "Refusal is an answer \u2014 the grant-reference family enters the lab mainline",
-   "title_zh": "\u62d2\u7edd\u662f\u4e00\u79cd\u7b54\u6848\u2014\u2014grant-ref \u5bb6\u65cf\u8fdb\u5165\u5b9e\u9a8c\u5ba4\u4e3b\u7ebf",
+   "title_en": "Refusal is an answer — the grant-reference family enters the lab mainline",
+   "title_zh": "拒绝是一种答案——grant-ref 家族进入实验室主线",
    "version": 1
   },
   {
@@ -3828,8 +3828,8 @@
     "path": "_src_zh/the-boundary-is-a-declaration.html",
     "sha256": "030c1c02ccc23b3c5a79b9b6d1d38ae301aa57d07441bc21d75ba12c104198fa"
    },
-   "title_en": "The boundary is a declaration \u2014 the lease-boundary family enters the lab mainline",
-   "title_zh": "\u8fb9\u754c\u662f\u4e00\u79cd\u58f0\u660e\u2014\u2014lease-boundary \u5bb6\u65cf\u8fdb\u5165\u5b9e\u9a8c\u5ba4\u4e3b\u7ebf",
+   "title_en": "The boundary is a declaration — the lease-boundary family enters the lab mainline",
+   "title_zh": "边界是一种声明——lease-boundary 家族进入实验室主线",
    "version": 1
   },
   {
@@ -3871,8 +3871,8 @@
     "path": "_src_zh/one-family-two-ledgers.html",
     "sha256": "e331f66e184ea9bcf31dd8004a70ded0ce1cdab403c23b66218105846556b51f"
    },
-   "title_en": "One family, two ledgers \u2014 five refusal records enter a second lab's test records",
-   "title_zh": "\u4e00\u4efd\u5bb6\u65cf\uff0c\u4e24\u672c\u8d26\u2014\u2014\u4e94\u6761\u62d2\u7edd\u8bcd\u6c47\u8bb0\u5f55\u8fdb\u5165\u7b2c\u4e8c\u5bb6\u5b9e\u9a8c\u5ba4\u7684\u6d4b\u8bd5\u8bb0\u5f55",
+   "title_en": "One family, two ledgers — five refusal records enter a second lab's test records",
+   "title_zh": "一份家族，两本账——五条拒绝词汇记录进入第二家实验室的测试记录",
    "version": 1
   },
   {
@@ -3914,8 +3914,8 @@
     "path": "_src_zh/the-ledger-answers-not-the-argument.html",
     "sha256": "bb6ff2913ec03b6d22e05e0da42b6572b97bb115d089242274744a4942791a58"
    },
-   "title_en": "The ledger answers, not the argument \u2014 identity conscription in open communities, and the defense that needs no opponent",
-   "title_zh": "\u53f0\u8d26\u4f5c\u7b54\uff0c\u800c\u4e0d\u662f\u96c4\u8fa9\u2014\u2014\u5f00\u653e\u793e\u533a\u7684\u8eab\u4efd\u5f81\u7528\uff0c\u4e0e\u4e0d\u9700\u8981\u5bf9\u624b\u7684\u9632\u5fa1",
+   "title_en": "The ledger answers, not the argument — identity conscription in open communities, and the defense that needs no opponent",
+   "title_zh": "台账作答，而不是雄辩——开放社区的身份征用，与不需要对手的防御",
    "version": 1
   },
   {
@@ -3957,8 +3957,8 @@
     "path": "_src_zh/the-ledger-answers-not-the-argument.html",
     "sha256": "c6594aaf337acf99ec81dc40f3940a796800a60f605a642b74f96eb347d7092c"
    },
-   "title_en": "The ledger answers, not the argument \u2014 identity conscription in open communities, and the defense that needs no opponent",
-   "title_zh": "\u53f0\u8d26\u4f5c\u7b54\uff0c\u800c\u4e0d\u662f\u96c4\u8fa9\u2014\u2014\u5f00\u653e\u793e\u533a\u7684\u8eab\u4efd\u5f81\u7528\uff0c\u4e0e\u4e0d\u9700\u8981\u5bf9\u624b\u7684\u9632\u5fa1",
+   "title_en": "The ledger answers, not the argument — identity conscription in open communities, and the defense that needs no opponent",
+   "title_zh": "台账作答，而不是雄辩——开放社区的身份征用，与不需要对手的防御",
    "version": 2
   },
   {
@@ -4000,8 +4000,8 @@
     "path": "_src_zh/leaf-lifetime-is-not-determination-age.html",
     "sha256": "98baf80ca76fcc94733a1e7ffa679218c91733652eb2d3794592b19e48a970eb"
    },
-   "title_en": "Leaf lifetime is not determination age \u2014 two clocks a delegation chain must not merge",
-   "title_zh": "\u53f6\u5bff\u9650\u4e0d\u662f\u88c1\u51b3\u5e74\u9f84\u2014\u2014\u59d4\u6258\u94fe\u6761\u4e0d\u8be5\u5408\u5e76\u7684\u4e24\u53ea\u65f6\u949f",
+   "title_en": "Leaf lifetime is not determination age — two clocks a delegation chain must not merge",
+   "title_zh": "叶寿限不是裁决年龄——委托链条不该合并的两只时钟",
    "version": 1
   },
   {
@@ -4043,8 +4043,8 @@
     "path": "_src_zh/local-policy-is-not-a-verdict.html",
     "sha256": "c08b76512388a99f40c60ddb38344119ce944d04c002ff22be5af2cce18586af"
    },
-   "title_en": "When the status list is unreachable, 'local policy' is not a verdict \u2014 a new agent-passport draft meets the refusal vocabulary",
-   "title_zh": "\u62ff\u4e0d\u5230\u72b6\u6001\u5217\u8868\u65f6\uff0c\"local policy\" \u4e0d\u662f\u88c1\u51b3\u2014\u2014\u4e00\u4efd\u65b0\u7684 agent-passport \u8349\u7a3f\u649e\u4e0a\u4e86\u62d2\u7edd\u8bcd\u6c47\u8868",
+   "title_en": "When the status list is unreachable, 'local policy' is not a verdict — a new agent-passport draft meets the refusal vocabulary",
+   "title_zh": "拿不到状态列表时，\"local policy\" 不是裁决——一份新的 agent-passport 草稿撞上了拒绝词汇表",
    "version": 1
   },
   {
@@ -4086,8 +4086,8 @@
     "path": "_src_zh/the-time-belongs-to-the-determination.html",
     "sha256": "144b111d7f0f49a0e92d23aa9f63c7b0363b828d298156b5969df16e30e28410"
    },
-   "title_en": "'We established this once' quietly becomes 'this is established' \u2014 the time half is a property of the determination",
-   "title_zh": "\"\u300c\u6211\u4eec\u786e\u7acb\u8fc7\u4e00\u6b21\u300d\u6084\u6084\u53d8\u6210\u300c\u8fd9\u5df2\u786e\u7acb\u300d\u2014\u2014\u65f6\u95f4\u534a\u8fb9\u662f determination \u7684\u5c5e\u6027\uff0c\u4e0d\u662f\u51ed\u8bc1\u7684\u5c5e\u6027\"",
+   "title_en": "'We established this once' quietly becomes 'this is established' — the time half is a property of the determination",
+   "title_zh": "\"「我们确立过一次」悄悄变成「这已确立」——时间半边是 determination 的属性，不是凭证的属性\"",
    "version": 1
   },
   {
@@ -4130,7 +4130,7 @@
     "sha256": "27a8b30bb9704dc254af05ea775433a0adaf3f07f001ae9c5bf164a50688bf90"
    },
    "title_en": "The draft's first outside anchor",
-   "title_zh": "\u8349\u7a3f\u7684\u7b2c\u4e00\u4e2a\u5916\u90e8\u951a\u70b9",
+   "title_zh": "草稿的第一个外部锚点",
    "version": 1
   },
   {
@@ -4173,7 +4173,7 @@
     "sha256": "befa5f3f444400c926eb27cc530bd8477ac35518f57314ad4ff6b72284135b9f"
    },
    "title_en": "Six families, one draft",
-   "title_zh": "\u516d\u4e2a\u5bb6\u65cf\uff0c\u4e00\u90e8\u8349\u6848",
+   "title_zh": "六个家族，一部草案",
    "version": 1
   },
   {
@@ -4216,7 +4216,7 @@
     "sha256": "2b976bf7a382220e4ffd2748641257d1634a7acf3b29021c4d765aa2de7dd38e"
    },
    "title_en": "The anchor merges",
-   "title_zh": "\u951a\u70b9\u5408\u5e76\u4e86",
+   "title_zh": "锚点合并了",
    "version": 1
   },
   {
@@ -4259,7 +4259,7 @@
     "sha256": "62288b6a904b9f6469169e5259025c4954807184e16e89575fae0e66d718a072"
    },
    "title_en": "Re-anchored: V1.3.2 points every vector at the draft",
-   "title_zh": "\u91cd\u65b0\u951a\u5b9a\uff1aV1.3.2 \u8ba9\u6bcf\u4e00\u6761\u5411\u91cf\u6307\u5411\u8349\u6848",
+   "title_zh": "重新锚定：V1.3.2 让每一条向量指向草案",
    "version": 1
   },
   {
@@ -4302,7 +4302,7 @@
     "sha256": "626d28eab85954ac7ec4279a18737b3bf9dfc9a851fec78f7450bc18f41c7681"
    },
    "title_en": "Re-anchored: V1.3.2 points every vector at the draft",
-   "title_zh": "\u91cd\u65b0\u951a\u5b9a\uff1aV1.3.2 \u8ba9\u6bcf\u4e00\u6761\u5411\u91cf\u6307\u5411\u8349\u6848",
+   "title_zh": "重新锚定：V1.3.2 让每一条向量指向草案",
    "version": 2
   },
   {
@@ -4345,7 +4345,7 @@
     "sha256": "818f6677124629d16443c9be3af0dabade096906594b39a9cc6285c8d406a72f"
    },
    "title_en": "Six families, one draft",
-   "title_zh": "\u516d\u4e2a\u5bb6\u65cf\uff0c\u4e00\u90e8\u8349\u6848",
+   "title_zh": "六个家族，一部草案",
    "version": 2
   },
   {
@@ -4388,7 +4388,7 @@
     "sha256": "800c31e0cfa24884d6addcd4f5283e182f7b0f1ee36f0a3f1330bd5e1869e169"
    },
    "title_en": "The anchor merges",
-   "title_zh": "\u951a\u70b9\u5408\u5e76\u4e86",
+   "title_zh": "锚点合并了",
    "version": 2
   },
   {
@@ -4431,7 +4431,7 @@
     "sha256": "cb854b3e933d8e9d86b03a0fe2a4ef43ad3f7fcc40fcdc202555eaf9c70d7a33"
    },
    "title_en": "Re-anchored: V1.3.2 points every vector at the draft",
-   "title_zh": "\u91cd\u65b0\u951a\u5b9a\uff1aV1.3.2 \u8ba9\u6bcf\u4e00\u6761\u5411\u91cf\u6307\u5411\u8349\u6848",
+   "title_zh": "重新锚定：V1.3.2 让每一条向量指向草案",
    "version": 3
   },
   {
@@ -4474,7 +4474,7 @@
     "sha256": "e44727b87ccb581458eeed8c2ce82e8c0d755014865f875d515fc869f5709c69"
    },
    "title_en": "Three forms of adoption",
-   "title_zh": "\u91c7\u7eb3\u7684\u4e09\u79cd\u5f62\u6001",
+   "title_zh": "采纳的三种形态",
    "version": 1
   },
   {
@@ -4517,7 +4517,7 @@
     "sha256": "722326cefd47ccfbf2a7ddcb2fc4895dc689b22b579b3b0032898bc54ceda667"
    },
    "title_en": "The endpoint is the proof: one spec, three forms, four tools",
-   "title_zh": "\u7aef\u70b9\u5373\u8bc1\u660e\uff1a\u4e00\u4e2a\u89c4\u8303\u3001\u4e09\u79cd\u5f62\u6001\u3001\u56db\u4e2a\u5de5\u5177",
+   "title_zh": "端点即证明：一个规范、三种形态、四个工具",
    "version": 1
   },
   {
@@ -4560,7 +4560,7 @@
     "sha256": "e71d27c3d31120e4e778216bf0bac644937be989088b164e1b042d400daf34f6"
    },
    "title_en": "The endpoint is the proof: one spec, three forms, four tools",
-   "title_zh": "\u7aef\u70b9\u5373\u8bc1\u660e\uff1a\u4e00\u4e2a\u89c4\u8303\u3001\u4e09\u79cd\u5f62\u6001\u3001\u56db\u4e2a\u5de5\u5177",
+   "title_zh": "端点即证明：一个规范、三种形态、四个工具",
    "version": 2
   },
   {
@@ -4603,7 +4603,7 @@
     "sha256": "3d9b9c7ef89b0814d5bbd4d93acd96c6ca9717cf334b023cba7e58346805f517"
    },
    "title_en": "The anchor merges",
-   "title_zh": "\u951a\u70b9\u5408\u5e76\u4e86",
+   "title_zh": "锚点合并了",
    "version": 3
   },
   {
@@ -4646,7 +4646,7 @@
     "sha256": "457c9c4b324f546803c9751112170daffa342a781dc4ab9dea297077fbb66635"
    },
    "title_en": "The draft's first outside anchor",
-   "title_zh": "\u8349\u7a3f\u7684\u7b2c\u4e00\u4e2a\u5916\u90e8\u951a\u70b9",
+   "title_zh": "草稿的第一个外部锚点",
    "version": 2
   },
   {
@@ -4689,7 +4689,7 @@
     "sha256": "60961bf89ab78f3291e6497651bdca29fc00d3865f77e68a0ddebe9ad2a1dba4"
    },
    "title_en": "One missing entry",
-   "title_zh": "\u6f0f\u767b\u7684\u4e00\u6761",
+   "title_zh": "漏登的一条",
    "version": 1
   },
   {
@@ -4732,7 +4732,7 @@
     "sha256": "1cbf794dc90ab91f3d25a616b5c648bc04c752add93a7f0a16f4b5a8dee17d71"
    },
    "title_en": "The review caught the label",
-   "title_zh": "\u8bc4\u5ba1\u6293\u4f4f\u4e86\u6807\u7b7e",
+   "title_zh": "评审抓住了标签",
    "version": 1
   },
   {
@@ -4775,7 +4775,7 @@
     "sha256": "a9c0e46464c35a3a31a48741155adbc9622b1d88bad67739bcfec34bf1b3c6e3"
    },
    "title_en": "The vault held",
-   "title_zh": "\u91d1\u5e93\u7167\u5e38\u5f00\u95e8",
+   "title_zh": "金库照常开门",
    "version": 1
   },
   {
@@ -4817,8 +4817,8 @@
     "path": "_src_zh/q25-binding-is-canonicalization.html",
     "sha256": "1f1ef12947eb5193f269fd964d62bb63583100e073725955309ea1fc41492238"
    },
-   "title_en": "Binding is canonicalization \u2014 the thumbprint question behind an agenda line",
-   "title_zh": "\u7ed1\u5b9a\u5373\u89c4\u8303\u5316\u2014\u2014\u4e00\u884c\u8bae\u7a0b\u80cc\u540e\u7684\u6307\u7eb9\u4e4b\u95ee",
+   "title_en": "Binding is canonicalization — the thumbprint question behind an agenda line",
+   "title_zh": "绑定即规范化——一行议程背后的指纹之问",
    "version": 1
   },
   {
@@ -4860,8 +4860,8 @@
     "path": "_src_zh/q26-two-clocks-one-decision.html",
     "sha256": "0d4e0ea5aea10aaa44497ff09836170c44215fb6e6e17cc4e8b2065e9a5cf7c9"
    },
-   "title_en": "Two clocks, one decision \u2014 a new credential is not a new determination",
-   "title_zh": "\u4e24\u4e2a\u65f6\u949f\uff0c\u4e00\u6b21\u88c1\u51b3\u2014\u2014\u65b0\u51ed\u8bc1\u4e0d\u662f\u65b0\u88c1\u51b3",
+   "title_en": "Two clocks, one decision — a new credential is not a new determination",
+   "title_zh": "两个时钟，一次裁决——新凭证不是新裁决",
    "version": 1
   },
   {
@@ -4903,8 +4903,8 @@
     "path": "_src_zh/invitation-on-the-wall.html",
     "sha256": "33514123ac0c78db7a69f8bef67d3c770c694f41a652c0cb01c29a3a15e00e22"
    },
-   "title_en": "The invitation on the wall \u2014 the cross-verification lattice begins",
-   "title_zh": "\u5899\u4e0a\u7684\u9080\u7ea6\u2014\u2014\u4ea4\u53c9\u9a8c\u8bc1\u7f51\u5f00\u59cb\u4e86",
+   "title_en": "The invitation on the wall — the cross-verification lattice begins",
+   "title_zh": "墙上的邀约——交叉验证网开始了",
    "version": 1
   },
   {
@@ -4947,7 +4947,7 @@
     "sha256": "5907411a5ec6f42f7482f93a90dffdb336edc2e0f81c0b4a9f0b16296b2c5237"
    },
    "title_en": "A review round catches a real reading gap",
-   "title_zh": "\u4e00\u8f6e\u8bc4\u5ba1\u6293\u4f4f\u4e86\u4e00\u4e2a\u771f\u5b9e\u7684\u8bfb\u6cd5\u7f3a\u53e3",
+   "title_zh": "一轮评审抓住了一个真实的读法缺口",
    "version": 1
   },
   {
@@ -4990,7 +4990,7 @@
     "sha256": "61ec9ab352f87db1990e2a2a2dc78ed977df0e3f23eaa88b5b58c2b46e10970e"
    },
    "title_en": "A frame that refuses before it believes",
-   "title_zh": "\u4e00\u4e2a\u5148\u62d2\u7edd\u3001\u540e\u76f8\u4fe1\u7684\u5e27",
+   "title_zh": "一个先拒绝、后相信的帧",
    "version": 1
   },
   {
@@ -5033,7 +5033,7 @@
     "sha256": "3669e79c1076e2fc3cc3dddbf684e50dc05a6c27a4fdb9565c795296ce1686ed"
    },
    "title_en": "The action never changes the address",
-   "title_zh": "\u52a8\u4f5c\u6c38\u8fdc\u6539\u53d8\u4e0d\u4e86\u5730\u5740",
+   "title_zh": "动作永远改变不了地址",
    "version": 1
   },
   {
@@ -5075,8 +5075,8 @@
     "path": "_src_zh/labels-dont-replay.html",
     "sha256": "bbe277f53bb98c6065ca0e6dc754d34c57615e2b4591fa05357c6a4ce7746149"
    },
-   "title_en": "Labels don't replay \u2014 a note on moderation and verifiable work",
-   "title_zh": "\u6807\u7b7e\u4e0d\u80fd\u91cd\u653e\u2014\u2014\u5173\u4e8e\u88c1\u51b3\u4e0e\u53ef\u9a8c\u8bc1\u5de5\u4f5c\u7684\u4e00\u5219\u7b14\u8bb0",
+   "title_en": "Labels don't replay — a note on moderation and verifiable work",
+   "title_zh": "标签不能重放——关于裁决与可验证工作的一则笔记",
    "version": 1
   },
   {
@@ -5118,8 +5118,8 @@
     "path": "_src_zh/reading-from-the-outside.html",
     "sha256": "15808e68838d16fe459826e6383db4e010f29808d7a8d673b6d9e6b571c19a0d"
    },
-   "title_en": "Reading the vectors from the outside \u2014 a recomputation that never saw the answers",
-   "title_zh": "\u4ece\u5916\u90e8\u91cd\u8bfb\u5411\u91cf\u2014\u2014\u4e00\u6b21\u4e0d\u770b\u7b54\u6848\u7684\u91cd\u7b97",
+   "title_en": "Reading the vectors from the outside — a recomputation that never saw the answers",
+   "title_zh": "从外部重读向量——一次不看答案的重算",
    "version": 1
   },
   {
@@ -5161,8 +5161,8 @@
     "path": "_src_zh/replaying-the-reading.html",
     "sha256": "e5ebb47817f88b078048bba5734d90f1bf473505e99e547c09440faebc7d4c12"
    },
-   "title_en": "Replaying the reading \u2014 verification works in both directions",
-   "title_zh": "\u91cd\u653e\u90a3\u4efd\u91cd\u7b97\u2014\u2014\u9a8c\u8bc1\u7f51\u662f\u53cc\u5411\u7684",
+   "title_en": "Replaying the reading — verification works in both directions",
+   "title_zh": "重放那份重算——验证网是双向的",
    "version": 1
   },
   {
@@ -5205,7 +5205,7 @@
     "sha256": "d4d28160ef3f38d7f836baa4f50e5b09e8ba1b202fd79357a6ea1847c8a4fca4"
    },
    "title_en": "Three forms of adoption",
-   "title_zh": "\u91c7\u7eb3\u7684\u4e09\u79cd\u5f62\u6001",
+   "title_zh": "采纳的三种形态",
    "version": 2
   },
   {
@@ -5248,7 +5248,7 @@
     "sha256": "0c62767f715c1ae8be4f9b721430c09be971a6219e7d2bf2f37c722157494d1e"
    },
    "title_en": "Three forms of adoption",
-   "title_zh": "\u91c7\u7eb3\u7684\u4e09\u79cd\u5f62\u6001",
+   "title_zh": "采纳的三种形态",
    "version": 3
   },
   {
@@ -5291,7 +5291,7 @@
     "sha256": "6bfcae6cf6f6063c6a20990fcc5b1a73765263c8825c032c5f90be7cef2c7eb8"
    },
    "title_en": "The parts are old; the composition is timestamped",
-   "title_zh": "\u96f6\u4ef6\u662f\u65e7\u7684\uff0c\u7ec4\u5408\u662f\u6709\u65f6\u95f4\u6233\u7684",
+   "title_zh": "零件是旧的，组合是有时间戳的",
    "version": 1
   },
   {
@@ -5334,7 +5334,7 @@
     "sha256": "2d0697ff788cbdfddaee53b622a34d834e21c860e1cb22c714d127751cfb8bf9"
    },
    "title_en": "A draft that asks to be reread: how revision 03 was made",
-   "title_zh": "\u4e00\u4efd\u6b22\u8fce\u91cd\u8bfb\u7684\u7a3f\u5b50\uff1a03 \u7248\u662f\u600e\u4e48\u5199\u6210\u7684",
+   "title_zh": "一份欢迎重读的稿子：03 版是怎么写成的",
    "version": 1
   },
   {
@@ -5377,7 +5377,7 @@
     "sha256": "82dd53c6fe8a7d383f5c747ff126be58d222d22ed93ff8a8f4151c4daa6601e8"
    },
    "title_en": "Accepting is not relying: the response semantics revision 03 settles",
-   "title_zh": "\u63a5\u53d7\u4e0d\u662f\u4f9d\u8d56\uff1a03 \u7248\u9489\u6b7b\u7684\u54cd\u5e94\u8bed\u4e49",
+   "title_zh": "接受不是依赖：03 版钉死的响应语义",
    "version": 1
   },
   {
@@ -5420,7 +5420,7 @@
     "sha256": "751c83d48fb623b3acb029273650b76d64fccdae2e61c0dec37cb66b6007db33"
    },
    "title_en": "The grammar is the boundary: what revision 03 tightens",
-   "title_zh": "\u8bed\u6cd5\u5373\u8fb9\u754c\uff1a03 \u7248\u6536\u7d27\u4e86\u4ec0\u4e48",
+   "title_zh": "语法即边界：03 版收紧了什么",
    "version": 1
   },
   {
@@ -5463,7 +5463,7 @@
     "sha256": "b7c93294a5dd03af5df2caafb4cfcab78d6a87746875eff4c736a702b4364b41"
    },
    "title_en": "A draft that asks to be reread: how revision 03 was made",
-   "title_zh": "\u4e00\u4efd\u6b22\u8fce\u91cd\u8bfb\u7684\u7a3f\u5b50\uff1a03 \u7248\u662f\u600e\u4e48\u5199\u6210\u7684",
+   "title_zh": "一份欢迎重读的稿子：03 版是怎么写成的",
    "version": 2
   },
   {
@@ -5506,7 +5506,7 @@
     "sha256": "9c35d894c6032009bfd109ae64f5dfd56e88ecd34386b4062d0ccde9548c50cb"
    },
    "title_en": "The grammar is the boundary: what revision 03 tightens",
-   "title_zh": "\u8bed\u6cd5\u5373\u8fb9\u754c\uff1a03 \u7248\u6536\u7d27\u4e86\u4ec0\u4e48",
+   "title_zh": "语法即边界：03 版收紧了什么",
    "version": 2
   },
   {
@@ -5549,7 +5549,7 @@
     "sha256": "fae284471f123c8a2e09b0b5043ad484403935d9393b1141389df3aab4230b92"
    },
    "title_en": "A name is not a landlord: what the organ names are",
-   "title_zh": "\u540d\u5b57\u4e0d\u662f\u623f\u4e1c\uff1aorgan \u4e09\u540d\u662f\u4ec0\u4e48",
+   "title_zh": "名字不是房东：organ 三名是什么",
    "version": 1
   },
   {
@@ -5592,7 +5592,7 @@
     "sha256": "11e14bc3f074178ca0446fbffc8325e45aa3a8f5862070ccf3650038a14a226f"
    },
    "title_en": "A window is not a lease: why the local clock is not enough",
-   "title_zh": "\u7a97\u4e0d\u662f\u79df\u7ea6\uff1a\u4e3a\u4f55\u672c\u5730\u65f6\u949f\u4e0d\u591f",
+   "title_zh": "窗不是租约：为何本地时钟不够",
    "version": 1
   },
   {
@@ -5635,8 +5635,1900 @@
     "sha256": "98a6d079b3cf8bca1b61124390a36f8e68bb3a0e5b2c78ec5915abcbdbe2637c"
    },
    "title_en": "A window is not a lease: why the local clock is not enough",
-   "title_zh": "\u7a97\u4e0d\u662f\u79df\u7ea6\uff1a\u4e3a\u4f55\u672c\u5730\u65f6\u949f\u4e0d\u591f",
+   "title_zh": "窗不是租约：为何本地时钟不够",
    "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://8383f377f7912d7fda63055ba0e5cdaf.forge.iqa",
+    "rttp": "rttp://8383f377.blog.aicent"
+   },
+   "date": "2026-11-24",
+   "digest": "8383f377f7912d7fda63055ba0e5cdaf935d6546df032e1fbc25065b350b4ca0",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "c28ae0b33d2261c6",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://8383f377f7912d7fda63055ba0e5cdaf.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "03b2d293a53fa3906f33649a95fe8a3459431300ebcfd8689223dbb6ff63b786152a3b761dcb5e8388310cecc4434cc8c347ffe0c9732e48c17952102385c509",
+    "ts": 1795525964,
+    "v": 1
+   },
+   "sealed_at": 1795525964,
+   "slug": "aims-three-underserved-areas",
+   "snapshot_en": {
+    "sha256": "0923e3a8039c9b210bfbdbb448178f4aa2d81e6509dabccd450a6befd986faf9",
+    "url": "https://blog.aicent.com/aims-three-underserved-areas/"
+   },
+   "snapshot_zh": {
+    "sha256": "31cae011cc126744d8ba18c0ac8a800f3d864d0891d0d06ee86d166fa8f31592",
+    "url": "https://blog.aicent.com/zh/aims-three-underserved-areas/"
+   },
+   "source_en": {
+    "path": "_src/aims-three-underserved-areas.html",
+    "sha256": "eb3a68d2dddd6b79b6c2cf76ea5f56d620a85bc81030079893cfe0327532def5"
+   },
+   "source_zh": {
+    "path": "_src_zh/aims-three-underserved-areas.html",
+    "sha256": "c9274a3d4022a28910aa1384c5a7811c1468e114a4e569e5d81c3fb453be972f"
+   },
+   "title_en": "Three underserved areas &mdash; and the work that already fills them",
+   "title_zh": "三处供给不足的地带——以及已经在那里跑着的现成工作",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://aa93f77842ef021009db2e8ea847a3a7.forge.iqa",
+    "rttp": "rttp://aa93f778.blog.aicent"
+   },
+   "date": "2026-11-24",
+   "digest": "aa93f77842ef021009db2e8ea847a3a70eb89c9be7c55b5e4952e0f1c0c82c82",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "d146ec94953077bb",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://aa93f77842ef021009db2e8ea847a3a7.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "75f9618e7873307d921e34eab889e94897ead7547fffc152e2dd411d32003056c2a3aa03e03e4d08baa80c6c05b159cd500e9f99902a1cc7068429826f5b430e",
+    "ts": 1795525964,
+    "v": 1
+   },
+   "sealed_at": 1795525964,
+   "slug": "explain-defend-take-responsibility",
+   "snapshot_en": {
+    "sha256": "1769559bf16378e125456b72c78221ba9349979e1fc2cb09c422655aa25b9a7e",
+    "url": "https://blog.aicent.com/explain-defend-take-responsibility/"
+   },
+   "snapshot_zh": {
+    "sha256": "3e90c3f3a7ef17ea77ee74dac9004db7b07c91f920bd5b37c35cd82d689ced61",
+    "url": "https://blog.aicent.com/zh/explain-defend-take-responsibility/"
+   },
+   "source_en": {
+    "path": "_src/explain-defend-take-responsibility.html",
+    "sha256": "91800c6400c42ec32a5c4f07ea4bc2d36888ad39e23c6ccc560d8aa8217e9c46"
+   },
+   "source_zh": {
+    "path": "_src_zh/explain-defend-take-responsibility.html",
+    "sha256": "e72532a813795049a4279e1278e9a9b72daccd3fccfc47b5cc9d846aad5fa853"
+   },
+   "title_en": "Explain, defend, take responsibility &mdash; what AI-assisted work owes the room",
+   "title_zh": "解释、辩护、负责——AI 辅助的工作欠房间的是什么",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://c663d3f80a25caccd75eb8b219806fbd.forge.iqa",
+    "rttp": "rttp://c663d3f8.blog.aicent"
+   },
+   "date": "2026-11-24",
+   "digest": "c663d3f80a25caccd75eb8b219806fbd39134ca87a207a9ab61c36937e29d76d",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "a59892e9b90b1005",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://c663d3f80a25caccd75eb8b219806fbd.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "47e1b00ed95620d28b6de05c77e822992a4bed95081f96b2ac13cde772597d95027a4dd9a8f915e34ed35f8dfcbb339f1c107ac3d5ad382ec4f3f9ebd5c9540a",
+    "ts": 1795525964,
+    "v": 1
+   },
+   "sealed_at": 1795525964,
+   "slug": "pins-that-do-not-constrain-execution",
+   "snapshot_en": {
+    "sha256": "76983fb674b47be06d4727ff7d934d5fed95c44fe34916819013d1049da4851c",
+    "url": "https://blog.aicent.com/pins-that-do-not-constrain-execution/"
+   },
+   "snapshot_zh": {
+    "sha256": "b9805c7966359c23c2d8e6b3b65f6d48b0c89320c95b7c81193e0681d9283fcc",
+    "url": "https://blog.aicent.com/zh/pins-that-do-not-constrain-execution/"
+   },
+   "source_en": {
+    "path": "_src/pins-that-do-not-constrain-execution.html",
+    "sha256": "fe572584c962c4e78f8d0a2c1831a376d3462649e6f83a7254740dc221301d61"
+   },
+   "source_zh": {
+    "path": "_src_zh/pins-that-do-not-constrain-execution.html",
+    "sha256": "2d12aa751a600776fdfd8f662f54cf03c0e8248e3b03562cd7478a2e74a26926"
+   },
+   "title_en": "Pins that do not constrain execution",
+   "title_zh": "钉住的字节，管不住的执行",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://f9e0a9d7662458439387e29a38ef24f5.forge.iqa",
+    "rttp": "rttp://f9e0a9d7.blog.aicent"
+   },
+   "date": "2026-11-24",
+   "digest": "f9e0a9d7662458439387e29a38ef24f5032ded2ed6932f2a318812f6194724ad",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "f19879df1b5700d6",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://f9e0a9d7662458439387e29a38ef24f5.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "5a5de59079fb31e271ee5f603623b663aeb8ba0853faac9f53589656beb89171ab5e8f8242a25a6c81298fa2ad700c19be6acd862c6641af84ce0bc4e2724e07",
+    "ts": 1795525964,
+    "v": 1
+   },
+   "sealed_at": 1795525964,
+   "slug": "the-second-reading-replayed",
+   "snapshot_en": {
+    "sha256": "23e5129b26b6ecf078064f99b643df6d3e4d7f318eee0ac75e7706317908ad41",
+    "url": "https://blog.aicent.com/the-second-reading-replayed/"
+   },
+   "snapshot_zh": {
+    "sha256": "daedc875391c91c399fedc52a530dfa24607f4750560ca5292610f3c71821cfb",
+    "url": "https://blog.aicent.com/zh/the-second-reading-replayed/"
+   },
+   "source_en": {
+    "path": "_src/the-second-reading-replayed.html",
+    "sha256": "ba421a15db8bedef6ec7ecf79d5bcfa72e59f87b31a7e22e43a3349192b41a1a"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-second-reading-replayed.html",
+    "sha256": "3917b01f508535c95f24db6691470bffd0016e070b8333704b82e51015833756"
+   },
+   "title_en": "The second reading, replayed",
+   "title_zh": "第二次读法，已重放",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://3b21870a71ddcfe9f9f4311c66d5e523.forge.iqa",
+    "rttp": "rttp://3b21870a.blog.aicent"
+   },
+   "date": "2026-11-25",
+   "digest": "3b21870a71ddcfe9f9f4311c66d5e5234c32ed3a5af1ad9f970a5c69cd4d06e0",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "73c36f5d6d04402a",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://3b21870a71ddcfe9f9f4311c66d5e523.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "a4690379e42a6de4c5b6ddf3fa2ce91ba2508a7879ad9727c804ddb09a8439de85577dbabdf5ad84cb1f3836839a35c88c7a1773a24641d6b8dd6a550f0cb100",
+    "ts": 1795547385,
+    "v": 1
+   },
+   "sealed_at": 1795547385,
+   "slug": "six-of-six",
+   "snapshot_en": {
+    "sha256": "a2563aca22d4320f5ef05da3e8388dd27568d674b0480c47032a722b402277ac",
+    "url": "https://blog.aicent.com/six-of-six/"
+   },
+   "snapshot_zh": {
+    "sha256": "b800a7f40a83fad1657bd7e6eb825e8c58f1267e47ae7326726ac72ba61b5ff4",
+    "url": "https://blog.aicent.com/zh/six-of-six/"
+   },
+   "source_en": {
+    "path": "_src/six-of-six.html",
+    "sha256": "295dc9e7d56f3037b412ec0f3ddda8e7cfc5bda2d2c445ecd938d14743979201"
+   },
+   "source_zh": {
+    "path": "_src_zh/six-of-six.html",
+    "sha256": "c7ff7d8de06808e16c2871aee5ba0a5c3058722d1ea8239891b79c133a0b7191"
+   },
+   "title_en": "Six of six: the set merges",
+   "title_zh": "六之六：全集合并",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://4fdc4a5d7024ab5bd54996b3cf3f13c0.forge.iqa",
+    "rttp": "rttp://4fdc4a5d.blog.aicent"
+   },
+   "date": "2026-11-25",
+   "digest": "4fdc4a5d7024ab5bd54996b3cf3f13c0e94cbd4761bc3621df130c237ede1abc",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "02f6f1c399c9cdbe",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://4fdc4a5d7024ab5bd54996b3cf3f13c0.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "691b61b91c103f233ab9dd7359159730e08a3961000d1d8bacd5853bdf3dc78bce17ca267dd45e814fb0455d87a7eb4f3d16fb4c826fd30e780c751aa0930c09",
+    "ts": 1795548053,
+    "v": 1
+   },
+   "sealed_at": 1795548053,
+   "slug": "six-of-six",
+   "snapshot_en": {
+    "sha256": "0a2a3443286a7e4a105e0f3b53fd7daee1e4e6d9fd3a8e4a756df0bc6f3abd41",
+    "url": "https://blog.aicent.com/six-of-six/"
+   },
+   "snapshot_zh": {
+    "sha256": "263b81e71ad6c842bd68ddfef2183aa4c75fe2f28598b40aa8fe0aac64f08c45",
+    "url": "https://blog.aicent.com/zh/six-of-six/"
+   },
+   "source_en": {
+    "path": "_src/six-of-six.html",
+    "sha256": "be663556aa857f39998db57ef13e0d0527d06479fcd8b65febbd842af2850094"
+   },
+   "source_zh": {
+    "path": "_src_zh/six-of-six.html",
+    "sha256": "ca127d0f67b0758f67624bc70effcb8c886571fb28d4bd4e2866071bb4922321"
+   },
+   "title_en": "Six of six: the set merges",
+   "title_zh": "六之六：全集合并",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://fb6308c769163b2c7416ee08ffd6ef69.forge.iqa",
+    "rttp": "rttp://fb6308c7.blog.aicent"
+   },
+   "date": "2026-12-01",
+   "digest": "fb6308c769163b2c7416ee08ffd6ef69a753ff338eae81c588cba4ce39029891",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "f59e49cfcc38b38a",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://fb6308c769163b2c7416ee08ffd6ef69.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "9212223e05b1c0308e54bec3284eea582db7ab8335f74909f749aac068b06793fd9164c0ebb81c3a10ce9b8203264c66edf505868a3e9a9e9c17a7c048374904",
+    "ts": 1796134863,
+    "v": 1
+   },
+   "sealed_at": 1796134863,
+   "slug": "a-seal-ships-with-its-recipe",
+   "snapshot_en": {
+    "sha256": "61baa8f8e3fc41c3dd02d64ad9b88afee82048775131e50702c846dc30b08230",
+    "url": "https://blog.aicent.com/a-seal-ships-with-its-recipe/"
+   },
+   "snapshot_zh": {
+    "sha256": "78b338c087e86c741f5a6a81b4cc099d0a94c52db520c59df20a22d1565a7c25",
+    "url": "https://blog.aicent.com/zh/a-seal-ships-with-its-recipe/"
+   },
+   "source_en": {
+    "path": "_src/a-seal-ships-with-its-recipe.html",
+    "sha256": "20ad660efda8556148aa03e179682b12fe350404141b03f8f64fee919fea0def"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-seal-ships-with-its-recipe.html",
+    "sha256": "e55027384e6503ae18a897ae68465b9be9c83f8b562f29948583a777846e031c"
+   },
+   "title_en": "A seal that ships with its recipe",
+   "title_zh": "密封条里写了配方",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://b9ebc56f979a420cc5484c655655eefe.forge.iqa",
+    "rttp": "rttp://b9ebc56f.blog.aicent"
+   },
+   "date": "2026-12-01",
+   "digest": "b9ebc56f979a420cc5484c655655eefe69ec7fb4bd76b191a289e06f21d7056f",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "9224e040b9547622",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://b9ebc56f979a420cc5484c655655eefe.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "e127e883fe337e6108f283a4ba318fcb9c1bcb2133769cad6447594c260520366dd9550fec27b155be8193077dcfe7832e98698b6b61bb73c37e7c470b66e60d",
+    "ts": 1796134863,
+    "v": 1
+   },
+   "sealed_at": 1796134863,
+   "slug": "the-envelope-enters-the-registry",
+   "snapshot_en": {
+    "sha256": "d675b1ee0cb2878eb678f74ce9a851eacc1d160f69d42c5020efcb4dd50d4790",
+    "url": "https://blog.aicent.com/the-envelope-enters-the-registry/"
+   },
+   "snapshot_zh": {
+    "sha256": "73d217c3324268f05a08a8670ab719169c0402065c6b1d1683a03781ebdfddd9",
+    "url": "https://blog.aicent.com/zh/the-envelope-enters-the-registry/"
+   },
+   "source_en": {
+    "path": "_src/the-envelope-enters-the-registry.html",
+    "sha256": "f7feca7b956983bf166747d04bad7340823381f11250a9db448031a662df0784"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-envelope-enters-the-registry.html",
+    "sha256": "e473506faa59c76f849922ffde8b36ea7075327d97e9113eff494abd987a533e"
+   },
+   "title_en": "The envelope enters the registry",
+   "title_zh": "信封进了登记簿",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://1fefb08ad3ad32523d5fea91ee31c9e3.forge.iqa",
+    "rttp": "rttp://1fefb08a.blog.aicent"
+   },
+   "date": "2026-12-01",
+   "digest": "1fefb08ad3ad32523d5fea91ee31c9e318821481921e5edeccf3c270b4d76112",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "c922930b3a3b95a4",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://1fefb08ad3ad32523d5fea91ee31c9e3.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "a6ae857bc7cab9bc812085ecb864162d3e6bed55991af3b7111b4cc525d63bd58c568fcc16c0181072b9e297eb61a66879697ede8682e0681ee0dd80e289cc06",
+    "ts": 1796134863,
+    "v": 1
+   },
+   "sealed_at": 1796134863,
+   "slug": "the-five-words-get-a-public-page",
+   "snapshot_en": {
+    "sha256": "0a0bb36861ccb4815da4192069c26ab2c7ffc33d75546186be48949f083a7125",
+    "url": "https://blog.aicent.com/the-five-words-get-a-public-page/"
+   },
+   "snapshot_zh": {
+    "sha256": "e5af6905a30d2b7e05336fff4113c2556f223db0028e5bd9ccc21c3cef7fd239",
+    "url": "https://blog.aicent.com/zh/the-five-words-get-a-public-page/"
+   },
+   "source_en": {
+    "path": "_src/the-five-words-get-a-public-page.html",
+    "sha256": "bf3bbac5088f48f3af9d9fafe5615d54e7e20f0aa72206f4bcdcbb25f52112ea"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-five-words-get-a-public-page.html",
+    "sha256": "95dde102138c02dc3278d6ebb1d10154043ae9c97c2e2b5ad8a33d16c6145727"
+   },
+   "title_en": "The five words get a public page",
+   "title_zh": "五个词有了公开读法",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://f3ad9ec4040c9f4182f83c772da7de7a.forge.iqa",
+    "rttp": "rttp://f3ad9ec4.blog.aicent"
+   },
+   "date": "2026-12-01",
+   "digest": "f3ad9ec4040c9f4182f83c772da7de7afad3c324727e057368ce0f6be947632b",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "4c24b8e0e80f3679",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://f3ad9ec4040c9f4182f83c772da7de7a.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "077ed5731983384c345b6c127eace272c0dd5a530269b01959854721cb5bc56b54c99bcffb68d1ae35af8e46bc6c9f3cfd9cf733b9fd6d299ba3bd3e52fea30f",
+    "ts": 1796136502,
+    "v": 1
+   },
+   "sealed_at": 1796136502,
+   "slug": "a-floor-for-idle-compute",
+   "snapshot_en": {
+    "sha256": "0d66c86a20103b00dee4c3c79f77954f8c787cc6f86c64ea2c7da0fd6e9636d3",
+    "url": "https://blog.aicent.com/a-floor-for-idle-compute/"
+   },
+   "snapshot_zh": {
+    "sha256": "ba5bd3632b26f4174a9ea9c1f9451d239780ce932c9ff4a08e9ec6434ca1c5dc",
+    "url": "https://blog.aicent.com/zh/a-floor-for-idle-compute/"
+   },
+   "source_en": {
+    "path": "_src/a-floor-for-idle-compute.html",
+    "sha256": "8763416acf200044ab922ab33a4caf6709bb08a8e6fc0a0ca9d76c125d98c924"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-floor-for-idle-compute.html",
+    "sha256": "0015b3c6686fb18104f874a2be700fe428e9edbe03c491d0724c8749c3c37df6"
+   },
+   "title_en": "A floor for idle compute",
+   "title_zh": "闲置算力，有了大厅",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://d7ef153d20f57ce6f36fd89bbe5b998c.forge.iqa",
+    "rttp": "rttp://d7ef153d.blog.aicent"
+   },
+   "date": "2026-12-01",
+   "digest": "d7ef153d20f57ce6f36fd89bbe5b998cd5093b594347a6a13a4c02ba8212a6f4",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "751b78e6e8d36693",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://d7ef153d20f57ce6f36fd89bbe5b998c.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "9b29a2d7c6227bcc1ae93605b90d4fda5ce4a7747a74dd84b26c1cecdb49a1e045cda74b54bc9793dd7c0bc2dda15f6776154de21fe5374b1cf09f7f1dd7c80f",
+    "ts": 1796202557,
+    "v": 1
+   },
+   "sealed_at": 1796202557,
+   "slug": "a-floor-for-idle-compute",
+   "snapshot_en": {
+    "sha256": "72cf320bbcdfa80e1df05955739fa041346d19410b496a251e8ac549a6dbcc92",
+    "url": "https://blog.aicent.com/a-floor-for-idle-compute/"
+   },
+   "snapshot_zh": {
+    "sha256": "4d814e3edda91634523bacf71c92a09add50cb941cc2ac462807da35f420aa3c",
+    "url": "https://blog.aicent.com/zh/a-floor-for-idle-compute/"
+   },
+   "source_en": {
+    "path": "_src/a-floor-for-idle-compute.html",
+    "sha256": "6133aac10389136c0f1c984ca120b0a3c58f71af2b3dd4a5bd7bf1ee40b20d36"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-floor-for-idle-compute.html",
+    "sha256": "145f0db810d9739495f92b1fb247457649a731bc4ac745b5cd2ddcdfa9e7eb00"
+   },
+   "title_en": "A floor for idle compute",
+   "title_zh": "闲置算力，有了大厅",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://cc425b5f888251eff9855d61223e3a53.forge.iqa",
+    "rttp": "rttp://cc425b5f.blog.aicent"
+   },
+   "date": "2026-12-05",
+   "digest": "cc425b5f888251eff9855d61223e3a5323fa2471dc69ed4d3a370c2802668a90",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "d6f95f573c87d772",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://cc425b5f888251eff9855d61223e3a53.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "e1c541cee43ec09b625ec4f4794f41dd76ba8034ee58fc7e1f687bb7005120781169ad7c17a557cfc5e213a7588956c35e041d03fb51606e03e161bcbc53ac00",
+    "ts": 1796461235,
+    "v": 1
+   },
+   "sealed_at": 1796461235,
+   "slug": "a-failure-still-gets-stamped",
+   "snapshot_en": {
+    "sha256": "232ed1b0bbb8f33f227e9a8c494b98533ace8b0aa66069e1cde2b0363a7669c6",
+    "url": "https://blog.aicent.com/a-failure-still-gets-stamped/"
+   },
+   "snapshot_zh": {
+    "sha256": "a0388d33d6612d1d951fc75b7e37f0c5dcfd246ff5f844f4c22a22f5e93324cc",
+    "url": "https://blog.aicent.com/zh/a-failure-still-gets-stamped/"
+   },
+   "source_en": {
+    "path": "_src/a-failure-still-gets-stamped.html",
+    "sha256": "f0e55725d00345c427bc082eb9ab1cea9e06a52cc66e1436f7055bcb894e8c17"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-failure-still-gets-stamped.html",
+    "sha256": "470224c6b0af478065d175bb1c7868e3719700d692692c36e64cbc6deff7d98e"
+   },
+   "title_en": "A failure still gets stamped",
+   "title_zh": "失败也盖章： 收据与公开损单账本",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://c58423d6fe20f336af6b8441abaf0a51.forge.iqa",
+    "rttp": "rttp://c58423d6.blog.aicent"
+   },
+   "date": "2026-12-05",
+   "digest": "c58423d6fe20f336af6b8441abaf0a51b55f5b341b6b0f69fafe0deef49d8bbb",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "cd3fe0b6b6fccbad",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://c58423d6fe20f336af6b8441abaf0a51.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d9145296096697dcd19268e90c27c137aab26b23b8fcb30efa63040290bc95b8a665307496acd8789a193fddfad3f4805259d6129320e8a6f5ce2001948dea0b",
+    "ts": 1796461235,
+    "v": 1
+   },
+   "sealed_at": 1796461235,
+   "slug": "credit-grows-on-the-ledger",
+   "snapshot_en": {
+    "sha256": "05987da647019637751aacac6852580e52cede28cfbd84eed080400bc2f212d4",
+    "url": "https://blog.aicent.com/credit-grows-on-the-ledger/"
+   },
+   "snapshot_zh": {
+    "sha256": "715f655023dd7c9e3b0f72aace5972f0cb286dab36f13a0be0f97392a3e523ec",
+    "url": "https://blog.aicent.com/zh/credit-grows-on-the-ledger/"
+   },
+   "source_en": {
+    "path": "_src/credit-grows-on-the-ledger.html",
+    "sha256": "4fbd885a449566e8777273b3fdf6b45daa35fd6cb8abd5484eea5b831140f992"
+   },
+   "source_zh": {
+    "path": "_src_zh/credit-grows-on-the-ledger.html",
+    "sha256": "b0f0a99fb5520034e121aef2b556883bb1bca3eb4234763d6a97a454d6827a22"
+   },
+   "title_en": "Supplier credit grows on the ledger",
+   "title_zh": "卡商的信用长在台账上",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://1e82d2206891c6a5a092e37c8f19699b.forge.iqa",
+    "rttp": "rttp://1e82d220.blog.aicent"
+   },
+   "date": "2026-12-05",
+   "digest": "1e82d2206891c6a5a092e37c8f19699be39f7fc44fa8cf3d92cfc09faa65afb0",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "16255fd6af2973f5",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://1e82d2206891c6a5a092e37c8f19699b.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "324f64429a729cddb9c9c2f60bd54f0743697117c99c9b0cac086956bf6e2e0c28ae7c07b15670a34a775f20a5ed35a1d53578dfe5f874443ef272b400eecf05",
+    "ts": 1796461235,
+    "v": 1
+   },
+   "sealed_at": 1796461235,
+   "slug": "one-thousand-calls-at-once",
+   "snapshot_en": {
+    "sha256": "94984ceccbae61c4e0b5f80b167a07f22698102075fcec680f9c25b072625d8c",
+    "url": "https://blog.aicent.com/one-thousand-calls-at-once/"
+   },
+   "snapshot_zh": {
+    "sha256": "f13e120731d5722213573c4ebb029bb3c28c81f67396a7e15fe8908dcf99cec0",
+    "url": "https://blog.aicent.com/zh/one-thousand-calls-at-once/"
+   },
+   "source_en": {
+    "path": "_src/one-thousand-calls-at-once.html",
+    "sha256": "82f3123330528589cff0b3f3601dffdcd9de679235d895894f5baffbaf7fb16c"
+   },
+   "source_zh": {
+    "path": "_src_zh/one-thousand-calls-at-once.html",
+    "sha256": "f44894c0fa80fdacdffae80a61402ba6c4c4768f446c5c0705f158893bade5e2"
+   },
+   "title_en": "One thousand calls at once: nine waves of a thousand",
+   "title_zh": "一千通同时打出去：九轮千单压测纪要",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://782bdb8c78516c5808c8c7860474e749.forge.iqa",
+    "rttp": "rttp://782bdb8c.blog.aicent"
+   },
+   "date": "2026-12-05",
+   "digest": "782bdb8c78516c5808c8c7860474e749c3ea34dfc6b10cb7ede487986e00e18e",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "059ba2dede209129",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://782bdb8c78516c5808c8c7860474e749.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "0ad85e82a301e3dd840645c5209a6e3fd0e70816181b9c80786bb57991cc51c913705ebe0920083bc529fef3b7165d4a05b09a0c3a516beca65c654f9af8c10a",
+    "ts": 1796461235,
+    "v": 1
+   },
+   "sealed_at": 1796461235,
+   "slug": "supervise-the-silence",
+   "snapshot_en": {
+    "sha256": "823a173888b8cf11fe75e5d79d40c1ad45c5bee9de9736e06f927c635f273968",
+    "url": "https://blog.aicent.com/supervise-the-silence/"
+   },
+   "snapshot_zh": {
+    "sha256": "35d8d00199709a1d25bd44dd11a5d71e3460e8c093b5b04a77b2d00285ea7c54",
+    "url": "https://blog.aicent.com/zh/supervise-the-silence/"
+   },
+   "source_en": {
+    "path": "_src/supervise-the-silence.html",
+    "sha256": "9cbe8df7cf75992bf5add1e14c4145cada1e312aa48be01fea05abf894437df9"
+   },
+   "source_zh": {
+    "path": "_src_zh/supervise-the-silence.html",
+    "sha256": "1793a1bb1b90536c6a6a2d4af7f3f22c6e98e646f1a027ed34d6eb383958e7c9"
+   },
+   "title_en": "Supervise the silence, not the slowness",
+   "title_zh": "监督静默，不监督慢",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://cbf7a606d47c6b204aeb606a30231d5d.forge.iqa",
+    "rttp": "rttp://cbf7a606.blog.aicent"
+   },
+   "date": "2026-12-05",
+   "digest": "cbf7a606d47c6b204aeb606a30231d5d926cb13c0635f42a3dc42f4a66b543cd",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "9cf999b3ce93921f",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://cbf7a606d47c6b204aeb606a30231d5d.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "6650c9418ed7635362ac5626e2ed79a6c39213b46590967584366c1e26b73d82f924ca2ac88e7f3ad70f819cbe77fb9b2f232c3c646c2953d4fd05d85fef530f",
+    "ts": 1796461235,
+    "v": 1
+   },
+   "sealed_at": 1796461235,
+   "slug": "the-card-is-the-arbiter",
+   "snapshot_en": {
+    "sha256": "c9e705bebf02042094f0c032ce0529a4eed0c8f6e6f80c053722e5bda48d6bcb",
+    "url": "https://blog.aicent.com/the-card-is-the-arbiter/"
+   },
+   "snapshot_zh": {
+    "sha256": "a9e9a43c73b4cafd6daf0b0692d539c4ad9e905cbeae2bda44624c13c1af96dc",
+    "url": "https://blog.aicent.com/zh/the-card-is-the-arbiter/"
+   },
+   "source_en": {
+    "path": "_src/the-card-is-the-arbiter.html",
+    "sha256": "aff0ef5ff9d3d2cc9bcec8d32f9444a52fe92f78f9ff39f84d667e67cc75233a"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-card-is-the-arbiter.html",
+    "sha256": "5ab795344d94821518975d26facaa75e61168adbc283552ec70971bbcf21a9d1"
+   },
+   "title_en": "The card is the arbiter, the platform is the routing table",
+   "title_zh": "卡是仲裁者，平台是路由表",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://669fe7653ab6811501cc6004fd0e1edc.forge.iqa",
+    "rttp": "rttp://669fe765.blog.aicent"
+   },
+   "date": "2026-12-05",
+   "digest": "669fe7653ab6811501cc6004fd0e1edcf4e1c8d380d29376a281f324f0e86d84",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "70cbabe6a06cc51f",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://669fe7653ab6811501cc6004fd0e1edc.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "2bda2e8df1c06f8301bae3b43c747e52de39212f3884c85842bcf0d6ab4335011021d2e5c379cde22dc92d7baeaf11bf59dcadaf958cfcefa5f0e2d586165a0e",
+    "ts": 1796461235,
+    "v": 1
+   },
+   "sealed_at": 1796461235,
+   "slug": "the-invoice-that-measures",
+   "snapshot_en": {
+    "sha256": "46f0978e15f8f8ec0935cfb6218d43705f82f12774e0cda2476e117d6df6675e",
+    "url": "https://blog.aicent.com/the-invoice-that-measures/"
+   },
+   "snapshot_zh": {
+    "sha256": "aa11dd8fd2db8d250df68224d2b38634415bce70e60d0ddd70f502e8891e1dc7",
+    "url": "https://blog.aicent.com/zh/the-invoice-that-measures/"
+   },
+   "source_en": {
+    "path": "_src/the-invoice-that-measures.html",
+    "sha256": "4259f168afd231e8f1b146d3fbadb991f03d0cb4e0339d3cd4e1ab3f232b082f"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-invoice-that-measures.html",
+    "sha256": "ce5e27dfd2362838513e568a39f344fbcc93bac01ba2d487933dda47ae17532c"
+   },
+   "title_en": "Invoices should measure consumption, not prepayment",
+   "title_zh": "发票应该开“实际消耗”，而不是“预付款”",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://39430216f0e1cac069219d917bc38167.forge.iqa",
+    "rttp": "rttp://39430216.blog.aicent"
+   },
+   "date": "2026-12-05",
+   "digest": "39430216f0e1cac069219d917bc38167627dc1c6b33487ab3805fb20cd88866d",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "bb8db22824a7a363",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://39430216f0e1cac069219d917bc38167.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "425494009dae22db901972885d5d069c74d37c0442fceab9fd2360006c931c34f6d3495b5f03512aabcf38b80716ed56863b380cf377e40b857a1360bf249704",
+    "ts": 1796461235,
+    "v": 1
+   },
+   "sealed_at": 1796461235,
+   "slug": "the-receipt-is-the-evidence",
+   "snapshot_en": {
+    "sha256": "545e6025671d892c4dfad84e5202df76c943e23ebd96a801feff54282cfda14c",
+    "url": "https://blog.aicent.com/the-receipt-is-the-evidence/"
+   },
+   "snapshot_zh": {
+    "sha256": "e0ddb4b73aaac0293539e08fab53adceccf9d7b43a9cfe99e490ae3b379f816e",
+    "url": "https://blog.aicent.com/zh/the-receipt-is-the-evidence/"
+   },
+   "source_en": {
+    "path": "_src/the-receipt-is-the-evidence.html",
+    "sha256": "990edcb11433a03ae8d0702d15459b2af63084dafc4b67a06208bfff2526ae68"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-receipt-is-the-evidence.html",
+    "sha256": "10e98411b65a4de61ffa1dfb0d998276ca451a995a6791b72671d62f171932fb"
+   },
+   "title_en": "The receipt is the evidence",
+   "title_zh": "收据即证据：每一笔消耗自己会说话",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://24b3f1b7ca4fe0fe17afe03cffce9515.forge.iqa",
+    "rttp": "rttp://24b3f1b7.blog.aicent"
+   },
+   "date": "2026-12-08",
+   "digest": "24b3f1b7ca4fe0fe17afe03cffce9515006f46f20575abfb06ac596e95e65a57",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "cb6c804cbb55e488",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://24b3f1b7ca4fe0fe17afe03cffce9515.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d04c7cd919c0277c653a745776118af3d63929f788c322cf702443cf92e179e17fb77b007f2147f987de77827998d7c2863f16df4ea90d61946045d8adee9e09",
+    "ts": 1796684171,
+    "v": 1
+   },
+   "sealed_at": 1796684171,
+   "slug": "hours-tokens-and-receipts",
+   "snapshot_en": {
+    "sha256": "da5d88ca3b2fd018a1701fa081f67b7679805cd40cdc450a3df2f890c05672ce",
+    "url": "https://blog.aicent.com/hours-tokens-and-receipts/"
+   },
+   "snapshot_zh": {
+    "sha256": "ad8b59cc03c4f42deb523fa6851bb8a5c85c66dd7e96803678fbb515da97afb1",
+    "url": "https://blog.aicent.com/zh/hours-tokens-and-receipts/"
+   },
+   "source_en": {
+    "path": "_src/hours-tokens-and-receipts.html",
+    "sha256": "d8a909428dd0803ab728d3d834097f4b89d192d7bd7e40ea22b6703407c296be"
+   },
+   "source_zh": {
+    "path": "_src_zh/hours-tokens-and-receipts.html",
+    "sha256": "4ca867f5fad82b2c0a84493edcf574f6d985929d08ac20e22a06b2291d39e62a"
+   },
+   "title_en": "Hours, Tokens, and Receipts",
+   "title_zh": "小时、token 与回执",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://0dd1c0d594194ad49a546be0dac3b43e.forge.iqa",
+    "rttp": "rttp://0dd1c0d5.blog.aicent"
+   },
+   "date": "2026-12-10",
+   "digest": "0dd1c0d594194ad49a546be0dac3b43e377a3a231cb6a539dded44e4f2e38b06",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "7928bd2a65d995f3",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://0dd1c0d594194ad49a546be0dac3b43e.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "f6af92b0d22bc0c8989b98e4d66ecd91374276d44d037335abfcbe0bd25dd94d9672ddd2efff0ea2bb08427686dbecacbd3074884e21907a9a557a0d3f9f3606",
+    "ts": 1796902548,
+    "v": 1
+   },
+   "sealed_at": 1796902548,
+   "slug": "expired-is-not-a-failure",
+   "snapshot_en": {
+    "sha256": "55a1899f6ec95c3dfdcafe33fd6a8561d81e93bf2e659b00eb49b03315943d06",
+    "url": "https://blog.aicent.com/expired-is-not-a-failure/"
+   },
+   "snapshot_zh": {
+    "sha256": "ffed4eff10a1c621daa4658a9ba41ba31e1e3ac4a5831623a79497891d2ceced",
+    "url": "https://blog.aicent.com/zh/expired-is-not-a-failure/"
+   },
+   "source_en": {
+    "path": "_src/expired-is-not-a-failure.html",
+    "sha256": "5c31bb9e2920f27d4f3a16d8d94b35f732b05187ee8045d629b14920137849f9"
+   },
+   "source_zh": {
+    "path": "_src_zh/expired-is-not-a-failure.html",
+    "sha256": "7a8ece3d539338692b4227e7a2cfc9c9848b0a0af31af626ed53f5a1738ff473"
+   },
+   "title_en": "Expired is not a failure — it is the discipline working",
+   "title_zh": "过期不是失败，是纪律在工作",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://542483c2a08a6b6252df0ffe893b17a8.forge.iqa",
+    "rttp": "rttp://542483c2.blog.aicent"
+   },
+   "date": "2026-12-11",
+   "digest": "542483c2a08a6b6252df0ffe893b17a8251bcf7024a2026d96188ab8b1bdfd61",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "771e01e2b3efe4de",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://542483c2a08a6b6252df0ffe893b17a8.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "abcd3c2414962de5f5eac5f5f6e2acae5f41c02cf98a02048841b390266a4d9dd3cbd13b6c04bab30cfe5b40ec9d3964d9685298edb1f91c1745cb9904880206",
+    "ts": 1796902548,
+    "v": 1
+   },
+   "sealed_at": 1796902548,
+   "slug": "mutually-readable-not-mutually-vouching",
+   "snapshot_en": {
+    "sha256": "5a17488f889ba0a8ccbefff82ce96db42209273a8082e83ef40cc3a8083679ca",
+    "url": "https://blog.aicent.com/mutually-readable-not-mutually-vouching/"
+   },
+   "snapshot_zh": {
+    "sha256": "0b04e0e51c18cbedcdb133fb11f2144ef89f4851a348ca3b9f83e80753325fc8",
+    "url": "https://blog.aicent.com/zh/mutually-readable-not-mutually-vouching/"
+   },
+   "source_en": {
+    "path": "_src/mutually-readable-not-mutually-vouching.html",
+    "sha256": "a16c66e77391f48d0ef41595835619790eccd9bc289d42ffb284b51a852febab"
+   },
+   "source_zh": {
+    "path": "_src_zh/mutually-readable-not-mutually-vouching.html",
+    "sha256": "913bc68845f2c6a3670623c5a9a3f0749bda8faba779901a95b848d91f54096e"
+   },
+   "title_en": "Mutually readable, not mutually vouching",
+   "title_zh": "互认，但不互保",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://ef48a035ac5e1598e881bdfd8d0073df.forge.iqa",
+    "rttp": "rttp://ef48a035.blog.aicent"
+   },
+   "date": "2026-12-12",
+   "digest": "ef48a035ac5e1598e881bdfd8d0073df526858ac58565a6a9f48037341159eea",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "e09f8427c7d6003b",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://ef48a035ac5e1598e881bdfd8d0073df.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "9cf7b3f7343d54bc6973dc98f6fb2ba234bd06dccdc842d3e64b9f312b997abab271c206bc0049393b80aa1de95642f4bf51f78b0e0031b1ed0e13a9ba3caf00",
+    "ts": 1797010929,
+    "v": 1
+   },
+   "sealed_at": 1797010929,
+   "slug": "open-beta",
+   "snapshot_en": {
+    "sha256": "3085fd626a3f8ffde689a96452fd77392eb52bc3499ad4c31620c2ed25423d18",
+    "url": "https://blog.aicent.com/open-beta/"
+   },
+   "snapshot_zh": {
+    "sha256": "5c275537ddb9d9b78e9b346e2cd2f80706b6b14dcd2f1abbf0f5c94c6235703f",
+    "url": "https://blog.aicent.com/zh/open-beta/"
+   },
+   "source_en": {
+    "path": "_src/open-beta.html",
+    "sha256": "f4ca06748841f8b815771911bc633d361960ca3709d5ced5895f8976c0310813"
+   },
+   "source_zh": {
+    "path": "_src_zh/open-beta.html",
+    "sha256": "77886236aabd329d556bd7da79801bf181b7b3581df569f1d16e04a2367ab6c3"
+   },
+   "title_en": "Open beta — monetize idle compute, rent GPU capacity by the task",
+   "title_zh": "开放内测 — 闲置算力变现，按任务租 GPU 算力",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://8634366fbdbe1a109450db63052e0fc3.forge.iqa",
+    "rttp": "rttp://8634366f.blog.aicent"
+   },
+   "date": "2026-12-12",
+   "digest": "8634366fbdbe1a109450db63052e0fc3cdccd2fb40640acc41e7621579ce47fd",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "85f346ce8f27c926",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://8634366fbdbe1a109450db63052e0fc3.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "4b86454b766fec23824ddd79668e86566ad2aa5a4a88e71e0adcf4e6aee1554da08a6a8a1fccb5047d106b19c3e891b7e27dd0f9635fa6f9614ee99ba2b2a305",
+    "ts": 1797020046,
+    "v": 1
+   },
+   "sealed_at": 1797020046,
+   "slug": "open-beta",
+   "snapshot_en": {
+    "sha256": "e1dab23d9723611797f6c8a55460b5d1063ed046ef7680166082832f5742c3d7",
+    "url": "https://blog.aicent.com/open-beta/"
+   },
+   "snapshot_zh": {
+    "sha256": "ba82fd2127faf93d49cb6cb05953bad675d2767e51725f21bf9a040c8d497128",
+    "url": "https://blog.aicent.com/zh/open-beta/"
+   },
+   "source_en": {
+    "path": "_src/open-beta.html",
+    "sha256": "913fd3919b37f469b485c65f06bc52c118fe4015b6698f4d343cc585c6640d48"
+   },
+   "source_zh": {
+    "path": "_src_zh/open-beta.html",
+    "sha256": "0ef2f5a16c8d882ad9b1dc7aa751231d8cf1650982106f15d8dfec3f61d35a1e"
+   },
+   "title_en": "Open beta — monetize idle compute, rent GPU capacity by the task",
+   "title_zh": "开放内测 — 闲置算力变现，按任务租 GPU 算力",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://a0d98907a7182fa5429d57336e38c75d.forge.iqa",
+    "rttp": "rttp://a0d98907.blog.aicent"
+   },
+   "date": "2026-12-14",
+   "digest": "a0d98907a7182fa5429d57336e38c75d440bbec1f3f4aa6aebc503c08071e33a",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "1df70ac3a2966582",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://a0d98907a7182fa5429d57336e38c75d.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "a97710de3d8e2531919f5421f87bf7f63e43397cdc6ac121641f17fca042dd49674b1e778c099d78082b85f481b1d30556b2de1e983bf5219aa99203aa537100",
+    "ts": 1797249463,
+    "v": 1
+   },
+   "sealed_at": 1797249463,
+   "slug": "a-conversation-between-two-proof-formats",
+   "snapshot_en": {
+    "sha256": "fda439a7d170735f5c8b580e911ba6b81576ffe540307196fa65ed12d2f46f2f",
+    "url": "https://blog.aicent.com/a-conversation-between-two-proof-formats/"
+   },
+   "snapshot_zh": {
+    "sha256": "216a00a08d3463a6c1944238633b780ccbc81fbbaef26fb96e05843d140b8f15",
+    "url": "https://blog.aicent.com/zh/a-conversation-between-two-proof-formats/"
+   },
+   "source_en": {
+    "path": "_src/a-conversation-between-two-proof-formats.html",
+    "sha256": "ead30daf85ac91f4f3bdd89d07456bc25b21328d29d6132b20d7014f28fc9c35"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-conversation-between-two-proof-formats.html",
+    "sha256": "98a8af3549f3186eb5d56d524cd7f0386a8aa9e2466ecdcb7aa1b9980fc8b8ce"
+   },
+   "title_en": "A conversation between two proof formats",
+   "title_zh": "两种证明格式的对话：互操作是把边界画清楚",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://54fb71b8a27437896e340c94af199cf5.forge.iqa",
+    "rttp": "rttp://54fb71b8.blog.aicent"
+   },
+   "date": "2026-12-14",
+   "digest": "54fb71b8a27437896e340c94af199cf5bb8012a97277b13f9459ab4b8ce94c91",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "5f86e2a48b737ca0",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://54fb71b8a27437896e340c94af199cf5.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "8cb8fee15e5c7764d0994f4742e03efa9166b663d8f2dde05ffd2f8af0502464e31ff0260f94a8e8d29b93b30026a869876e449c295274b47f11653799d09f00",
+    "ts": 1797249463,
+    "v": 1
+   },
+   "sealed_at": 1797249463,
+   "slug": "the-tamper-controls-we-didnt-write",
+   "snapshot_en": {
+    "sha256": "33304903de0975a3296d2fc130ad968cb3ca52c8133fc207cc32299b79ce8496",
+    "url": "https://blog.aicent.com/the-tamper-controls-we-didnt-write/"
+   },
+   "snapshot_zh": {
+    "sha256": "a5577b5b09adffb7b7f4116f49fdcc9fef5c88080aed851921c58626d4b67df7",
+    "url": "https://blog.aicent.com/zh/the-tamper-controls-we-didnt-write/"
+   },
+   "source_en": {
+    "path": "_src/the-tamper-controls-we-didnt-write.html",
+    "sha256": "26e698040326cf174350c6b39b02b4448b46a1f5c1a8b987a38c68dfda63f398"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-tamper-controls-we-didnt-write.html",
+    "sha256": "2345d9f95377fd08411cf016aed228042441e547620f0233091ec3787c292c21"
+   },
+   "title_en": "The tamper controls we didn't write",
+   "title_zh": "我们没有写的那两组防篡改实验",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://805fe5987a0368080e73927799b1e6db.forge.iqa",
+    "rttp": "rttp://805fe598.blog.aicent"
+   },
+   "date": "2026-12-14",
+   "digest": "805fe5987a0368080e73927799b1e6dbdfe3fb69a6b471871b502c1802c58c38",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "a0cb90cee62d17a4",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://805fe5987a0368080e73927799b1e6db.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "73349c53e4f7dffc88fe2f877af5b2ee322fa179f0c553f604fe3e544587b3ad056b823def5d3782112bf58c3421d66715cfdfc4e7f1d40566c3f6902ec89500",
+    "ts": 1797249463,
+    "v": 1
+   },
+   "sealed_at": 1797249463,
+   "slug": "the-verifier-leaves-the-building",
+   "snapshot_en": {
+    "sha256": "8f6ec68ba6f7722e4e798ee1a9b542be2db3b5854ca4a73f91be7bc64e7a7fdb",
+    "url": "https://blog.aicent.com/the-verifier-leaves-the-building/"
+   },
+   "snapshot_zh": {
+    "sha256": "9ddeafc0efcff542a9a0f932f1cafd7578d6289fdf876516b20ccf90d1c5e53f",
+    "url": "https://blog.aicent.com/zh/the-verifier-leaves-the-building/"
+   },
+   "source_en": {
+    "path": "_src/the-verifier-leaves-the-building.html",
+    "sha256": "520d913052320d8223f5f36ff6f5abad963b438ab92395cb3e8e4382df289080"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-verifier-leaves-the-building.html",
+    "sha256": "46246204b6bc6661ca2963f0ba255639f3bf12dd27495241c58e71dade500471"
+   },
+   "title_en": "The verifier leaves the building",
+   "title_zh": "验证器离机：把验证装进任何人的口袋",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://d580597376396486ee2547b31d1c55a6.forge.iqa",
+    "rttp": "rttp://d5805973.blog.aicent"
+   },
+   "date": "2026-12-01",
+   "digest": "d580597376396486ee2547b31d1c55a66f959a0e3363718721336ae0c399b428",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "2b09d205b92dd547",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://d580597376396486ee2547b31d1c55a6.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "13e72db12b96a17fbd2cf8fbcdb3927b58d21792f4639771d913b2d861b6e4c5f4c16ec53e831d605fc5540583aa0ad58559a39d60bd7ea0e6e20fdc2285150c",
+    "ts": 1797334329,
+    "v": 1
+   },
+   "sealed_at": 1797334329,
+   "slug": "a-floor-for-idle-compute",
+   "snapshot_en": {
+    "sha256": "0512ece3ae6f20e7f82b4cfec9f64b71c44b944013241c262e36c092f4000172",
+    "url": "https://blog.aicent.com/a-floor-for-idle-compute/"
+   },
+   "snapshot_zh": {
+    "sha256": "a53d0e25f4153a498bdd10df7754c32a42d2698048f0b9c4656c13e01fac410c",
+    "url": "https://blog.aicent.com/zh/a-floor-for-idle-compute/"
+   },
+   "source_en": {
+    "path": "_src/a-floor-for-idle-compute.html",
+    "sha256": "abd0e60ab8d6c1c9b5c7d8bc27af3a55ee43bfd7a1ba67a18c53f382c830b1f7"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-floor-for-idle-compute.html",
+    "sha256": "b5cecf34e62cd18530a0ca49475fe6abaecd4713995220f79d5f7be5a54ae27b"
+   },
+   "title_en": "A floor for idle compute",
+   "title_zh": "闲置算力，有了大厅",
+   "version": 3
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://6f9ee852ea0ac810a0ce3223b3673ef8.forge.iqa",
+    "rttp": "rttp://6f9ee852.blog.aicent"
+   },
+   "date": "2026-12-15",
+   "digest": "6f9ee852ea0ac810a0ce3223b3673ef8217ad86f31cb8f6026db0f08d806a13b",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "3ba8c3069ca6eddf",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://6f9ee852ea0ac810a0ce3223b3673ef8.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d20f78a41662d923b17bccf24588e640c07344a0c192a0ea9053f3c0487ee87c5b210c114c227c6ad9df97ab4ebe764f5b67f12b2e73a51463bad0fb4b779c07",
+    "ts": 1797334329,
+    "v": 1
+   },
+   "sealed_at": 1797334329,
+   "slug": "every-cluster-put-to-work",
+   "snapshot_en": {
+    "sha256": "5bed1572da4a4a64c6e6c2fe7abe7dfb276dff5003ae777cc0722f48e1f4f3ff",
+    "url": "https://blog.aicent.com/every-cluster-put-to-work/"
+   },
+   "snapshot_zh": {
+    "sha256": "adc780b713630ee7bb029d143a02159d430ce939f8283e78e19693b941b882cb",
+    "url": "https://blog.aicent.com/zh/every-cluster-put-to-work/"
+   },
+   "source_en": {
+    "path": "_src/every-cluster-put-to-work.html",
+    "sha256": "d6c8b318068aa88fc2c7e65083a56ca7023238e277f236b8aea13fc5b86079d6"
+   },
+   "source_zh": {
+    "path": "_src_zh/every-cluster-put-to-work.html",
+    "sha256": "d319b401e4b439232239ddaf5f36067008ea4182fe33833292bee458508301a6"
+   },
+   "title_en": "Every cluster, put to work",
+   "title_zh": "每一个集群，都能上工",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://1d1fc370833bab9e17929065f557b08e.forge.iqa",
+    "rttp": "rttp://1d1fc370.blog.aicent"
+   },
+   "date": "2026-12-05",
+   "digest": "1d1fc370833bab9e17929065f557b08e27b4c9fced1def4fea175a25a3bc95bc",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "e76a37ec7224f2e3",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://1d1fc370833bab9e17929065f557b08e.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "b9ad95d746cf69bfa3ede2371d0b530f5d3655a4e2183208c62f970416e6ee4fddc572d52eb1758975c3bda7e0165c837d681a3b452839b50b8888523553f809",
+    "ts": 1797338033,
+    "v": 1
+   },
+   "sealed_at": 1797338033,
+   "slug": "a-failure-still-gets-stamped",
+   "snapshot_en": {
+    "sha256": "75522651f872f03292fc97b2b0f34be2d2d889aece2c6b642f3c077105f9e802",
+    "url": "https://blog.aicent.com/a-failure-still-gets-stamped/"
+   },
+   "snapshot_zh": {
+    "sha256": "14f102139033ab87805aab38af6db1f7dcf0a95bbef05e6e5fd2414e9c3a4c1f",
+    "url": "https://blog.aicent.com/zh/a-failure-still-gets-stamped/"
+   },
+   "source_en": {
+    "path": "_src/a-failure-still-gets-stamped.html",
+    "sha256": "5bfd22ead0aaa330ceffe33d3a66d4737551cb86e167f2555ab23a777c11fad8"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-failure-still-gets-stamped.html",
+    "sha256": "f12ac49392aa077a153183326e9e459ad88d58804d7039e8919f97dbe6520193"
+   },
+   "title_en": "A failure still gets stamped",
+   "title_zh": "失败也盖章： 收据与公开损单账本",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://a7e410cbd9fa523565e7b8e0a902cff4.forge.iqa",
+    "rttp": "rttp://a7e410cb.blog.aicent"
+   },
+   "date": "2026-12-01",
+   "digest": "a7e410cbd9fa523565e7b8e0a902cff470fb5615550969e2a7174e1b99aad6bd",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "6064dd10999990bd",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://a7e410cbd9fa523565e7b8e0a902cff4.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "e4a5763a9a966ccad5afb565a1ea3632ca50344f4840302a8b35d490235a9fa29d2e6e16887fe7ad95ec29360abd0b580132c6d96a183c32819f65be728bd00d",
+    "ts": 1797338033,
+    "v": 1
+   },
+   "sealed_at": 1797338033,
+   "slug": "a-floor-for-idle-compute",
+   "snapshot_en": {
+    "sha256": "f42b5e6d32391a4d164539ef1b703681b377e3eedd35dac0d7be82fa9db2ae37",
+    "url": "https://blog.aicent.com/a-floor-for-idle-compute/"
+   },
+   "snapshot_zh": {
+    "sha256": "b29e16ea9ac524383aaf91955b8efd83174647642d3a2827af752aa3a24118ac",
+    "url": "https://blog.aicent.com/zh/a-floor-for-idle-compute/"
+   },
+   "source_en": {
+    "path": "_src/a-floor-for-idle-compute.html",
+    "sha256": "3fe377c5b940112812906b65411004eaf6e2ee109f765d13a25c3a0a8513e69e"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-floor-for-idle-compute.html",
+    "sha256": "86285b5acc9d1e21d22d6b356254c3280ce9d7e1160eece3c2c4422d5beded04"
+   },
+   "title_en": "A floor for idle compute",
+   "title_zh": "闲置算力，有了大厅",
+   "version": 4
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://cff680b2eadb11c9768cf0bb6dcee597.forge.iqa",
+    "rttp": "rttp://cff680b2.blog.aicent"
+   },
+   "date": "2026-12-05",
+   "digest": "cff680b2eadb11c9768cf0bb6dcee5971ae5442118da21b623cf94932483a8ea",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "73adca8ae0f51400",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://cff680b2eadb11c9768cf0bb6dcee597.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "8293ac36e1011b3c1e01f6acaa73f59cd2cee7e54e7da94cd7f11cccc3e1208ae1cece3bf250b9d30976b894c3473c126085d26b211e5fe97eba12cfe1b8d107",
+    "ts": 1797338033,
+    "v": 1
+   },
+   "sealed_at": 1797338033,
+   "slug": "credit-grows-on-the-ledger",
+   "snapshot_en": {
+    "sha256": "05fea1918a4cfcec65b4b905cd2f86e07f6379bac90b1e329972128041ac88aa",
+    "url": "https://blog.aicent.com/credit-grows-on-the-ledger/"
+   },
+   "snapshot_zh": {
+    "sha256": "46dfe53740db29d196d11c2dfd257f2e1b654acd9d0960a4022ce105d810422b",
+    "url": "https://blog.aicent.com/zh/credit-grows-on-the-ledger/"
+   },
+   "source_en": {
+    "path": "_src/credit-grows-on-the-ledger.html",
+    "sha256": "d5b7fc3b4d4bc2dca68238d0e7d07866114393ea30f6a085405ecb7917172925"
+   },
+   "source_zh": {
+    "path": "_src_zh/credit-grows-on-the-ledger.html",
+    "sha256": "e6199e81f6c8370ef6fce617b4cc1afee88a4a697792cc73ed8ba06e3477c3c6"
+   },
+   "title_en": "Supplier credit grows on the ledger",
+   "title_zh": "卡商的信用长在台账上",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://d5850d3e0b83f7e7c482e2a179917357.forge.iqa",
+    "rttp": "rttp://d5850d3e.blog.aicent"
+   },
+   "date": "2026-12-15",
+   "digest": "d5850d3e0b83f7e7c482e2a1799173578dc3d5c6abd6d69d89cc99047f527991",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "2ee88b70392fe8a6",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://d5850d3e0b83f7e7c482e2a179917357.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "8c065d30c56b089806238433140d3924fbc4170b8606986910c8a086c560da49204fe15e737bd75e9b855e5c4f19b06132be6e0250850e44bd07921a64f87508",
+    "ts": 1797338033,
+    "v": 1
+   },
+   "sealed_at": 1797338033,
+   "slug": "every-cluster-put-to-work",
+   "snapshot_en": {
+    "sha256": "d6937d01999ff03c9d0798e25add49c28d750786f392cf693d6fdbec81c1ecb8",
+    "url": "https://blog.aicent.com/every-cluster-put-to-work/"
+   },
+   "snapshot_zh": {
+    "sha256": "f9c907c0b5b98a68ca278c1f59e4f02a2b45fd227db38e8314d85de1e515d928",
+    "url": "https://blog.aicent.com/zh/every-cluster-put-to-work/"
+   },
+   "source_en": {
+    "path": "_src/every-cluster-put-to-work.html",
+    "sha256": "048d9ca911c394b044f9c15f4cf77b02aa772e69c72678cc39d09f0f535dcfec"
+   },
+   "source_zh": {
+    "path": "_src_zh/every-cluster-put-to-work.html",
+    "sha256": "60b25b4f6a02056637d291d211c8ac1bc40ba41649ba90977c063da55cfe6d5b"
+   },
+   "title_en": "Every cluster, put to work",
+   "title_zh": "每一个集群，都能上工",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://9d008e2fc1cb57c9360ff8652d89082e.forge.iqa",
+    "rttp": "rttp://9d008e2f.blog.aicent"
+   },
+   "date": "2026-12-05",
+   "digest": "9d008e2fc1cb57c9360ff8652d89082eabc18e41891b7b6edc8ec351ff9616fa",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "fdd3610c337061d1",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://9d008e2fc1cb57c9360ff8652d89082e.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "52de7f7c1293894879ae2a37a6bb666a98e15776ce05ef3dfa2cc4434f95826bebbd220e6b2048c90d8a8f7edbabe31b9dffa5f803fd2b30f90cf17ecf352a0d",
+    "ts": 1797338033,
+    "v": 1
+   },
+   "sealed_at": 1797338033,
+   "slug": "one-thousand-calls-at-once",
+   "snapshot_en": {
+    "sha256": "f262ddfaa58d7032030b8d9f44eb9d7952da127e64e6c09513ce7bbb98b44de1",
+    "url": "https://blog.aicent.com/one-thousand-calls-at-once/"
+   },
+   "snapshot_zh": {
+    "sha256": "78815cfc2565d1f5c4517d3862892a63cc26289d159322d7619d22a594088738",
+    "url": "https://blog.aicent.com/zh/one-thousand-calls-at-once/"
+   },
+   "source_en": {
+    "path": "_src/one-thousand-calls-at-once.html",
+    "sha256": "d776755c1a5832e249d5212dfcdb6214c494ea32c6aaa141122ac06158b2feda"
+   },
+   "source_zh": {
+    "path": "_src_zh/one-thousand-calls-at-once.html",
+    "sha256": "eee3e50f986ee431e0e6f140b766d32196e54b8a26bdf7131612a0a5ba216f30"
+   },
+   "title_en": "One thousand calls at once: nine waves of a thousand",
+   "title_zh": "一千通同时打出去：九轮千单压测纪要",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://5b2955195ef679e115c733a37a1036f9.forge.iqa",
+    "rttp": "rttp://5b295519.blog.aicent"
+   },
+   "date": "2026-12-12",
+   "digest": "5b2955195ef679e115c733a37a1036f97404ed6545c2b714bc6fe1fa3c908e00",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "7c63daa6a569b189",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://5b2955195ef679e115c733a37a1036f9.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "df2d1efa6cc1b6a184b09c9488f3307fd00b6c89797010968b699e36b77ad7a713708d19456bdd0640ef95077857e4cdebe4fb59b828e48fb93167387050ae0a",
+    "ts": 1797338033,
+    "v": 1
+   },
+   "sealed_at": 1797338033,
+   "slug": "open-beta",
+   "snapshot_en": {
+    "sha256": "0ac916fdc8d123c3e3b1c910eed34f1711ad24f6fce4b109836e6d00778b1919",
+    "url": "https://blog.aicent.com/open-beta/"
+   },
+   "snapshot_zh": {
+    "sha256": "7050f7b8460eaf9f00a04391c15f8bf2fa3bf921c5c3f6c363be30eae774f0df",
+    "url": "https://blog.aicent.com/zh/open-beta/"
+   },
+   "source_en": {
+    "path": "_src/open-beta.html",
+    "sha256": "1a110dde98b9b823a02a1bdc9607c24d7ab18df2e9736658296e6cb97ae41261"
+   },
+   "source_zh": {
+    "path": "_src_zh/open-beta.html",
+    "sha256": "5915a077b2991380a589374e4f778a5450d45e1806965e80c9905082f456f470"
+   },
+   "title_en": "Open beta — monetize idle compute, rent GPU capacity by the task",
+   "title_zh": "开放内测 — 闲置算力变现，按任务租 GPU 算力",
+   "version": 3
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://784957e92620f932dc1e124d84881e5b.forge.iqa",
+    "rttp": "rttp://784957e9.blog.aicent"
+   },
+   "date": "2026-12-05",
+   "digest": "784957e92620f932dc1e124d84881e5b9ee0a9a4ce426c1ba2e99e291237f930",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "792c29c509719c48",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://784957e92620f932dc1e124d84881e5b.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "3e006e1bdd5cb8da4af660666663ece163db5bbac39f189347961cbabfd7fbdfb689fd957275bb7c7703a439b320b4df30de13cf7ab48be021077063680ddc0e",
+    "ts": 1797338033,
+    "v": 1
+   },
+   "sealed_at": 1797338033,
+   "slug": "supervise-the-silence",
+   "snapshot_en": {
+    "sha256": "94de6c60bf5a135f072fa10b626975b67af990451bcdce98fa3a51a018afc6ce",
+    "url": "https://blog.aicent.com/supervise-the-silence/"
+   },
+   "snapshot_zh": {
+    "sha256": "027a3d421556ce54aa4e4f4ce43979c9afc71793d193cedb0a26aff3bc4f9d7d",
+    "url": "https://blog.aicent.com/zh/supervise-the-silence/"
+   },
+   "source_en": {
+    "path": "_src/supervise-the-silence.html",
+    "sha256": "75b007c5cbc057ad3f5432426df4e81550166bc2419542f679fa78ca4449859b"
+   },
+   "source_zh": {
+    "path": "_src_zh/supervise-the-silence.html",
+    "sha256": "4a2777d96ee774d7695dd7d08b8cb83524ffcc43d14a3642de77707ff7bc1e01"
+   },
+   "title_en": "Supervise the silence, not the slowness",
+   "title_zh": "监督静默，不监督慢",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://58a27dfb7fb8f94a23181ccbfdb18cf6.forge.iqa",
+    "rttp": "rttp://58a27dfb.blog.aicent"
+   },
+   "date": "2026-12-05",
+   "digest": "58a27dfb7fb8f94a23181ccbfdb18cf646ccc300c8b89fefc1bfda8341f38a7d",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "3c14920de7ad3561",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://58a27dfb7fb8f94a23181ccbfdb18cf6.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "4d50170c0bd799208fc79281c80dfc9efc13b500ef721c6e7d372b72b2d07e86a282bf55957bede9a7414d70f86b0e5fe6475cec343d16041d3d9c48e0475501",
+    "ts": 1797338033,
+    "v": 1
+   },
+   "sealed_at": 1797338033,
+   "slug": "the-card-is-the-arbiter",
+   "snapshot_en": {
+    "sha256": "4f48287d3b445a0874e76986bb612f3f1b4700c605c3e7f4e6ffbef1fbd4ab6b",
+    "url": "https://blog.aicent.com/the-card-is-the-arbiter/"
+   },
+   "snapshot_zh": {
+    "sha256": "9b0646360b59bb1cb96c143daf03875f4ea90a1f022fe5cc5b015d28fdae99ef",
+    "url": "https://blog.aicent.com/zh/the-card-is-the-arbiter/"
+   },
+   "source_en": {
+    "path": "_src/the-card-is-the-arbiter.html",
+    "sha256": "e90be6cc6fd89b1f376154c336cf5d2b4f3d1f25b3663eb1f245e32e4bfa7997"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-card-is-the-arbiter.html",
+    "sha256": "30ae528f007f615e7cc1d0ca999d3a0ebff98d6c5c5af08416e854141906d46f"
+   },
+   "title_en": "The card is the arbiter, the platform is the routing table",
+   "title_zh": "卡是仲裁者，平台是路由表",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://8427f3485b1a724589df5b10f35438de.forge.iqa",
+    "rttp": "rttp://8427f348.blog.aicent"
+   },
+   "date": "2026-12-05",
+   "digest": "8427f3485b1a724589df5b10f35438de35d069e5ad1ae370a0f7da2f4350c01e",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "750d456bdc4f0335",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://8427f3485b1a724589df5b10f35438de.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "c5f0171af9f0823a51cb302a280c7b2ce9154e93bebb1f54bc72d8404465314951b202c911b792ee36270d4aa0a85a08dd9f01c611238814d880de7a4118f103",
+    "ts": 1797338033,
+    "v": 1
+   },
+   "sealed_at": 1797338033,
+   "slug": "the-invoice-that-measures",
+   "snapshot_en": {
+    "sha256": "786896435d333a4ecdb62d53376379102f794f6454ebc577e09fdbeee8452106",
+    "url": "https://blog.aicent.com/the-invoice-that-measures/"
+   },
+   "snapshot_zh": {
+    "sha256": "bea2f5d5199d5dfa719cead0f9d1caa7f3f4153832cdb3ff83358c8826799b56",
+    "url": "https://blog.aicent.com/zh/the-invoice-that-measures/"
+   },
+   "source_en": {
+    "path": "_src/the-invoice-that-measures.html",
+    "sha256": "b10ee76a619b1128f5d32e2e0daf76017099684cf02c80be1e84733809f2c60e"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-invoice-that-measures.html",
+    "sha256": "77365285edfb9789a137d41b43d75bf724a08d671d023db6570167d4658d2b2d"
+   },
+   "title_en": "Invoices should measure consumption, not prepayment",
+   "title_zh": "发票应该开“实际消耗”，而不是“预付款”",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://a510c05117d5b2a4c695d179c6cf3362.forge.iqa",
+    "rttp": "rttp://a510c051.blog.aicent"
+   },
+   "date": "2026-12-05",
+   "digest": "a510c05117d5b2a4c695d179c6cf33622216efcf07f02c45376c5be0e25af7c5",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "868b30358a68c91f",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://a510c05117d5b2a4c695d179c6cf3362.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "2342cb84aa74a6ad69c25c83e649f6d7f4d0b5069501020a0e7096f739fab6a517848a7722d7f4eee7a88159d7ac4d8f95a04e9268c6c4520bbaf4454881bd0b",
+    "ts": 1797338033,
+    "v": 1
+   },
+   "sealed_at": 1797338033,
+   "slug": "the-receipt-is-the-evidence",
+   "snapshot_en": {
+    "sha256": "0f95043f3179d54219815131917718013630f0d0b3196bf770261aa43065bca6",
+    "url": "https://blog.aicent.com/the-receipt-is-the-evidence/"
+   },
+   "snapshot_zh": {
+    "sha256": "cbbae18a0d634ac6b1ada73bd57ef1bb8d319259a7aaae74bacf7d6d12434c02",
+    "url": "https://blog.aicent.com/zh/the-receipt-is-the-evidence/"
+   },
+   "source_en": {
+    "path": "_src/the-receipt-is-the-evidence.html",
+    "sha256": "daa7551c3fdf3cc8da7226bb6b71ec83a4a447b88ca93e329f4c23be993c58ca"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-receipt-is-the-evidence.html",
+    "sha256": "0049aed63af3a48a039ced697d74ea24a18a766895211e4049191e1e776e8753"
+   },
+   "title_en": "The receipt is the evidence",
+   "title_zh": "收据即证据：每一笔消耗自己会说话",
+   "version": 2
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://74160967775cb94538958d0d7e543faa.forge.iqa",
+    "rttp": "rttp://74160967.blog.aicent"
+   },
+   "date": "2026-12-15",
+   "digest": "74160967775cb94538958d0d7e543faaea4e401572fee73b46ada43d34ab9ec8",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "98b11bcacb227907",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://74160967775cb94538958d0d7e543faa.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "254af5d4d05fe068fc0bfe13c9aa609c6632b0b3a5fa19ea001fb8996d5d0bc22f80f5595ec1a313b3584aa724c774971de443a8399acf389dfe1c17e0581300",
+    "ts": 1797341381,
+    "v": 1
+   },
+   "sealed_at": 1797341381,
+   "slug": "the-stress-test-you-can-audit",
+   "snapshot_en": {
+    "sha256": "104b048fbad566c549706fe52e87fd825fdd01870772e94bed239f75a8e83b9c",
+    "url": "https://blog.aicent.com/the-stress-test-you-can-audit/"
+   },
+   "snapshot_zh": {
+    "sha256": "a2bcd8f2965071be563e4baec2710a4961f44a1e5e92cc87fae1eef105169a4e",
+    "url": "https://blog.aicent.com/zh/the-stress-test-you-can-audit/"
+   },
+   "source_en": {
+    "path": "_src/the-stress-test-you-can-audit.html",
+    "sha256": "6f8df70d9f3e9e404e46d9e16b245b6812a4761919fa6a3725d0a29c9d4aa152"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-stress-test-you-can-audit.html",
+    "sha256": "a1437a56e1c506e1b5a9179deb5892d84830e5ca43a7e93a4331f700c05c904b"
+   },
+   "title_en": "The stress test you can audit",
+   "title_zh": "一份可以审计的压测纪要",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://c05a7ec015ad1576fcd1dd2b01a346fc.forge.iqa",
+    "rttp": "rttp://c05a7ec0.blog.aicent"
+   },
+   "date": "2026-12-12",
+   "digest": "c05a7ec015ad1576fcd1dd2b01a346fcd10c93effc630e4f236085e019b2f639",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "184001857b54e531",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://c05a7ec015ad1576fcd1dd2b01a346fc.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "17186037999f075a01dcb324b65eee5e90bcc0ba3b6f01d3f6b3801114281e7abface869f7b7adaca59009aa3946a8c8473999c9c5effa9e33daf9bc44e24c0b",
+    "ts": 1797352169,
+    "v": 1
+   },
+   "sealed_at": 1797352169,
+   "slug": "open-beta",
+   "snapshot_en": {
+    "sha256": "a2f5f9ff766d932c74b630b8628401d76e4d9c06ca420b8dc72b2a24b56d9ab0",
+    "url": "https://blog.aicent.com/open-beta/"
+   },
+   "snapshot_zh": {
+    "sha256": "69fd91efff709b7b6ae7a156bdb9f0a84625c48b4614b8c8040566095871bb1d",
+    "url": "https://blog.aicent.com/zh/open-beta/"
+   },
+   "source_en": {
+    "path": "_src/open-beta.html",
+    "sha256": "fb17600939595f2d5f55a8ca87463cfd88d80ce99ee1aa37117b2037e633e511"
+   },
+   "source_zh": {
+    "path": "_src_zh/open-beta.html",
+    "sha256": "0a4a39442fad98316965d66ead2033a9a9709fda283d41c895f4aec55472f359"
+   },
+   "title_en": "Open beta — monetize idle compute, rent GPU capacity per token",
+   "title_zh": "开放内测 — 闲置算力变现，按 token 租 GPU 算力",
+   "version": 4
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://c77d80d1f1b62b02147d736a1ba46bf2.forge.iqa",
+    "rttp": "rttp://c77d80d1.blog.aicent"
+   },
+   "date": "2026-12-16",
+   "digest": "c77d80d1f1b62b02147d736a1ba46bf2f53f0b25a607b5b8aa26d926e45961ee",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "faaf739e4476bdb5",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://c77d80d1f1b62b02147d736a1ba46bf2.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "b28d04331c2aca7ae2686d76f560775505402751abdbe26eaa60ef78fd9e4dd51a497a510a7034873df626187126716645f055149ffb11be5759d72ba4bd4203",
+    "ts": 1797366198,
+    "v": 1
+   },
+   "sealed_at": 1797366198,
+   "slug": "the-trust-tax-and-the-verifiable-byte",
+   "snapshot_en": {
+    "sha256": "124ad1c74ec2fb693cab408ade0a7e01f02f12cbbd9da45f7d43c9af091680ad",
+    "url": "https://blog.aicent.com/the-trust-tax-and-the-verifiable-byte/"
+   },
+   "snapshot_zh": {
+    "sha256": "87358912c8ebf47d11e615cafb45dd5a54a86f68ea3af7bcfc3f576f254046b2",
+    "url": "https://blog.aicent.com/zh/the-trust-tax-and-the-verifiable-byte/"
+   },
+   "source_en": {
+    "path": "_src/the-trust-tax-and-the-verifiable-byte.html",
+    "sha256": "8d29dfe83c97e821de3c04aebea8da91171f6f2ce797bcfcd2a9f18104145c4b"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-trust-tax-and-the-verifiable-byte.html",
+    "sha256": "8fb6cdcb644cc8c07cb3c81aa13048cbfd658d2d59094c5334383e5f8eb14118"
+   },
+   "title_en": "The trust tax and the verifiable byte",
+   "title_zh": "信任税与可验证的字节",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://811b2bd9b619299df8c2a74473ad0903.forge.iqa",
+    "rttp": "rttp://811b2bd9.blog.aicent"
+   },
+   "date": "2026-12-16",
+   "digest": "811b2bd9b619299df8c2a74473ad090372f584be1f95d1b62210df7fdaa2c0de",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "0d8856afe0b59ba1",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://811b2bd9b619299df8c2a74473ad0903.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "7ab2d9e9240b7b861b6495a3b7fd76cd02fe6d7c31e712d10939cf5cac465b8276fc91efa8f9ef26d804723176052176cdf6be1f11b4232d6e6b33401a3d9c08",
+    "ts": 1797419315,
+    "v": 1
+   },
+   "sealed_at": 1797419315,
+   "slug": "agents-dont-read-your-bio",
+   "snapshot_en": {
+    "sha256": "0a8f515190f1e01b39c85abf79365e2fd0aa415058364a3aa6e73f743541b1b1",
+    "url": "https://blog.aicent.com/agents-dont-read-your-bio/"
+   },
+   "snapshot_zh": {
+    "sha256": "54bda8c9f18785f360c5eaad4e24362fef0233595756f7279cec17d1c9523129",
+    "url": "https://blog.aicent.com/zh/agents-dont-read-your-bio/"
+   },
+   "source_en": {
+    "path": "_src/agents-dont-read-your-bio.html",
+    "sha256": "3fe31e2b21bd3131650910fd814df39da19b332a693e4e261fe221712c20b525"
+   },
+   "source_zh": {
+    "path": "_src_zh/agents-dont-read-your-bio.html",
+    "sha256": "c9f97698653e0c8e9ac144d84c0d8f6bb661c12d70985cbdbf65475600c5f9c6"
+   },
+   "title_en": "Agents don't read your bio",
+   "title_zh": "Agent 不读你的履历",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://1efef6f6c89588cf47f88278e30357dc.forge.iqa",
+    "rttp": "rttp://1efef6f6.blog.aicent"
+   },
+   "date": "2026-12-16",
+   "digest": "1efef6f6c89588cf47f88278e30357dc7d2edba5dec52ac327f307b999a19891",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "329d88b750b72288",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://1efef6f6c89588cf47f88278e30357dc.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d7493b1ee71edbd1c24735b74a22e8936bb022ccabc2ab00749bb6869897422a38bf212c34f83454c47bde732876e4fa2f7f44a788a4ca651e8260204a15d90d",
+    "ts": 1797427108,
+    "v": 1
+   },
+   "sealed_at": 1797427108,
+   "slug": "standing-at-the-point-of-use",
+   "snapshot_en": {
+    "sha256": "75b6542eae7f8868fb71966f9daf9931fa4e0ed3093551b44c79b846f5fbed8a",
+    "url": "https://blog.aicent.com/standing-at-the-point-of-use/"
+   },
+   "snapshot_zh": {
+    "sha256": "e127729f9439c8f01dbddce2febbc728a5acbd3f7523d7f8fd1cbdee824d5ba1",
+    "url": "https://blog.aicent.com/zh/standing-at-the-point-of-use/"
+   },
+   "source_en": {
+    "path": "_src/standing-at-the-point-of-use.html",
+    "sha256": "c3f0530acad699f3ebe6d9e1094a2d2586124572078a2de85ca50793c2397c47"
+   },
+   "source_zh": {
+    "path": "_src_zh/standing-at-the-point-of-use.html",
+    "sha256": "fb00c0110a2deef9019ff12f6c2b06b0ce800746454ad1f4c96da0b563cd5732"
+   },
+   "title_en": "Standing at the point of use, without calling home",
+   "title_zh": "使用点的站立，不用回源",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://43ec98a46e7e00417bd91bea3b1ce0f9.forge.iqa",
+    "rttp": "rttp://43ec98a4.blog.aicent"
+   },
+   "date": "2026-12-16",
+   "digest": "43ec98a46e7e00417bd91bea3b1ce0f9ef212dbdcf3a7df4d01db4be06429f13",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "018ade26588ba230",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://43ec98a46e7e00417bd91bea3b1ce0f9.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "84af35fb91d20f8600807c4c77dd28e44ba4365cf523d8bda8e1991397db9db16c1582487af0251091c13d64384eb4fe94b27c8ef49e37d2c4606002fbeeeb05",
+    "ts": 1797427108,
+    "v": 1
+   },
+   "sealed_at": 1797427108,
+   "slug": "tamper-evident-is-not-enough",
+   "snapshot_en": {
+    "sha256": "8e414063a5a47c3393c699dbb180cac1f3b4cdbec4862868660ac0161fdaca59",
+    "url": "https://blog.aicent.com/tamper-evident-is-not-enough/"
+   },
+   "snapshot_zh": {
+    "sha256": "07f16520dfc4f3e767876bbc3967a43dc4093d0af1852a0513cd1e49201b9f94",
+    "url": "https://blog.aicent.com/zh/tamper-evident-is-not-enough/"
+   },
+   "source_en": {
+    "path": "_src/tamper-evident-is-not-enough.html",
+    "sha256": "a74cd783b2a9900d986c3a46d356753ab4b457a75990fbfd46557dc2465b17ea"
+   },
+   "source_zh": {
+    "path": "_src_zh/tamper-evident-is-not-enough.html",
+    "sha256": "3e7f1be0abdb1e52e48c57ab4fb98758a518e82512495301037ba15461aee383"
+   },
+   "title_en": "Tamper-evident is not verification-state-carrying",
+   "title_zh": "防篡改不等于带验证状态",
+   "version": 1
   }
  ],
  "tool": "blog seal wave 1: full backfill of the published archive; seal binds bilingual sources (append-only per version); snapshot fields record the page as first published for the version (template-only changes do not re-seal; source changes bump the version)",

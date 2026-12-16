@@ -1923,9 +1923,9 @@
    "registry": "iqa.org",
    "rttp_address": "rttp://7e7dfedb.site.iqa",
    "sha256": "7e7dfedb1e93ce65ba5bbcb48634c2d776e9a4ca106bc54b203c94fbf68d33fe",
-   "size": 35662,
-   "tarball_sha256": "0d59c8f510c226165e9ae8252bb4b0d7b5b4f906f91481eff5cb39fa4bf5e18e",
-   "tarball_size": 10684,
+   "size": 36604,
+   "tarball_sha256": "d03eae1e5f20a0cb94af8e865c5f2dbdba941a0b23dc118532f93cb1fb7d1dab",
+   "tarball_size": 11010,
    "url": "https://iqa.org/seal/lra-runner-site-20261104a.tar.gz",
    "version": "2026-11-04-conformance-seal"
   },
@@ -1951,9 +1951,9 @@
    "registry": "iqa.org",
    "rttp_address": "rttp://c9d5c70d.site.iqa",
    "sha256": "c9d5c70d25b6df00882b17129f297453c12ff3b8cae5f689be56d6d69cbea663",
-   "size": 40836,
-   "tarball_sha256": "0a3111e4ae4e4f3c3867c464156e6e5e420072dea37f82c55f5fc427107d544c",
-   "tarball_size": 11757,
+   "size": 41788,
+   "tarball_sha256": "8a56603f49e21824b0926e079b18b2b6e9967e92c02f1be524e7f2995bf00d5b",
+   "tarball_size": 12090,
    "url": "https://iqa.org/seal/lra-runner-rev3-site-20261104a.tar.gz",
    "version": "2026-11-04-conformance-seal"
   },
@@ -3959,10 +3959,10 @@
    "reseal_reason": "core page promoted to site homepage; previous myth homepage retired (owner order 2026-11-13)",
    "rttp_address": "rttp://3ea93160.site.iqa",
    "sha256": "3ea93160e2c374ef95456d8351a03f96ade2eed24c7fce12c4c09f85c57ee3f7",
-   "size": 24281,
+   "size": 25194,
    "supersedes": "2026-10-30-myth-reseal",
-   "tarball_sha256": "3e1e25e3dc92d4de2b45f6a3909a4f0d76ccc924fe06f1124965cf7351c9099d",
-   "tarball_size": 413924,
+   "tarball_sha256": "670ae692ce9ea351cc72908579aaac36d210ed95ffa7118fb7bb33bfffb58a61",
+   "tarball_size": 8306,
    "url": "https://maxcap.com/seal/maxcap-site-20261113a.tar.gz",
    "version": "2026-11-13-home-core-seal"
   },
@@ -3989,10 +3989,10 @@
    "reseal_reason": "hosting page promoted to site homepage; previous myth homepage retired (owner order 2026-11-13)",
    "rttp_address": "rttp://fc8038a4.site.iqa",
    "sha256": "fc8038a49faefaec13d6e7314ac187dfc21e409c1aed09d4ef1d79252d6d726d",
-   "size": 19137,
+   "size": 20046,
    "supersedes": "2026-10-30-myth-seal",
-   "tarball_sha256": "62e2ce25b87fceec20e0d9335e1320927701f20d4e5f6e87dee0d1683dbf7eb8",
-   "tarball_size": 412533,
+   "tarball_sha256": "404fdc0cd1a5055cd9018864d7a0e49d0c7241ce4e49b37a85caefb55b742017",
+   "tarball_size": 7043,
    "url": "https://cmtn.com/seal/cmtn-site-20261113a.tar.gz",
    "version": "2026-11-13-home-hosting-seal"
   },
@@ -4019,10 +4019,10 @@
    "reseal_reason": "footer commercial link retargeted maxcap.com/core -> maxcap.com (owner order) + sealline forced single line on desktop (memory 53930091)",
    "rttp_address": "rttp://2e7ead9d.site.iqa",
    "sha256": "2e7ead9dc4797a20b9e923644779b0db9a9ce62a3ce5beff75810fa9f03d7b45",
-   "size": 12696,
+   "size": 13611,
    "supersedes": "2026-11-13-site-seal",
-   "tarball_sha256": "1387b88d1cf6e9fd0f7f9ec2cfb1adec431f746790a98c6bee074e6920ccecba",
-   "tarball_size": 4767,
+   "tarball_sha256": "fca076e71fedd8b88a02554e7ced39c8c744f9bf22e3c230df0ffc4b501ae49b",
+   "tarball_size": 5106,
    "url": "https://mcp.iqa.org/seal/mcp-site-20261113b.tar.gz",
    "version": "2026-11-13-footer-link-seal"
   },
@@ -4753,10 +4753,10 @@
    "reseal_reason": "reseal (append-only): lab review of PR #225 round four adopted -- Results decomposition corrected to 20 DERIVE + 4 WIRE_TIME_GATE, rerun instructions write to a different file and compare explicitly (cmp), committed record preserved; recorded outputs byte-identical 09a21ffee731122f (repo 3c09dc5, CI three jobs green); sixth sealed-run artifact icam-runner-20261116a.tar.gz appended",
    "rttp_address": "rttp://531c77a2.site.iqa",
    "sha256": "531c77a20d70a47c4a20f4da4b3f911fca0dae46b05298d75072d9696c27ead4",
-   "size": 52416,
+   "size": 53360,
    "supersedes": "2026-11-15-icam-pin-boundary-page",
-   "tarball_sha256": "8d612a98d6d1ad439bc7d8a33b527736995cace535a13bfc0b38f3a67d6f58a9",
-   "tarball_size": 14079,
+   "tarball_sha256": "8f3d2c0bf3f13ff54b871ebb244865750c23358d5cd514dff3400966283afef7",
+   "tarball_size": 14421,
    "url": "https://iqa.org/seal/icam-runner-site-20261116a.tar.gz",
    "version": "2026-11-16-icam-rerun-record-page"
   },
@@ -5077,10 +5077,10 @@
    "reseal_reason": "direction correction (append-only): one Results sentence had the line-ending attribution reversed -- the record (sparysh-reading-aicent-grant-ref-20186f3) was produced on Linux and its outputs are LF-native; the CRLF was written by the replay host on Windows through the record's checker opening its outputs in text mode. Correction identified by the record's author in the post-replay follow-up and verified on our side (recorded files carry zero CRLF). The same correction is applied to the replay record's README.md and run-report.md in its repository and PR. Display-only repair in the same pass: the generation-b seal line carried a doubled scheme prefix (iqa://iqa://...) from the previous value swap; the canonical form iqa://<p32>.forge.iqa is restored. No recorded number changed.",
    "rttp_address": "rttp://16bc13e0.site.iqa",
    "sha256": "16bc13e0c39c4bb21ea3fe0700a48231c4d6357001b78f6a40fd040998cd0323",
-   "size": 37032,
+   "size": 38002,
    "supersedes": "2026-11-18-replay-reseal-b",
-   "tarball_sha256": "a301caa44231ed44aa47583794decac0da2dfa741829bd7990e082300cb68a35",
-   "tarball_size": 11238,
+   "tarball_sha256": "d9d3bd2099bbfefc47c7917027125001bbfdfb9759450b0e46549be0a95f89b5",
+   "tarball_size": 11566,
    "url": "https://iqa.org/seal/grant-ref-replay-sparysh-site-20261118c.tar.gz",
    "version": "2026-11-18-replay-reseal-c"
   },
@@ -5189,9 +5189,2060 @@
    "size": 110125,
    "url": "https://iqa.org/downloads/files/draft-li-rttp-iqa-addressing-03.tar.gz",
    "version": "2026-11-21-d03"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "0394c2b0b9e4256f",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://bd41b558c222b6134dec929c6933399b.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "0b15c9891766d30f230781d958b5fb8d16b58b7a1bc4b5f7cae4ac09fbd0cc3fa1d668cad2f0be5fbb348e81976d506811635cfd8dfa787e9cc7acfe2d9fba00",
+    "ts": 1795449703,
+    "v": 1
+   },
+   "filename": "brief-site-20261123a.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "three public-record entries added at the top: lab PR #238 lease-boundary external reading merged into mainline (2026-11-23), refusal-vocabulary registry confirms revision -03 (2026-11-23), azuli sealed-records vault reaches full ledger coverage (2026-11-22)",
+   "rttp_address": "rttp://bd41b558.site.iqa",
+   "sha256": "bd41b558c222b6134dec929c6933399b70451d53fd1cb9673ab6dc6a114bf3ca",
+   "size": 138648,
+   "supersedes": "2026-11-21a-brief-draft-03-posted",
+   "tarball_sha256": "d5cecfe5f66ce12f6f31573b8bfd6fbbe954e63ae48827a6dee5caaee96b5261",
+   "tarball_size": 34164,
+   "url": "https://iqa.org/seal/brief-site-20261123a.tar.gz",
+   "version": "2026-11-23a-brief-records-nov-21-23"
+  },
+  {
+   "artifact_kind": "sealed-run",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "f482b71f02e131b1",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://d286892febd54b501aad9e6e69e7957b.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "fdcbe210da8a053f7fdf2402216c11eaff59233bd77802f6721b4c88e611ddf9eca6ec04db27df48d8e9c3297b474be914db75de4ff5ce71fb5c933fd6ec4c0b",
+    "ts": 1795452081,
+    "v": 1
+   },
+   "filename": "lease-boundary-replay-sparysh-20261124a.tar.gz",
+   "organ_label": "conformance:lease-boundary-replay-sparysh@2026-11-24-lease-boundary-replay-sparysh",
+   "package": "conformance/lease-boundary-replay-sparysh",
+   "registry": "iqa.org",
+   "rttp_address": "rttp://d286892f.conformance.iqa",
+   "sha256": "d286892febd54b501aad9e6e69e7957b96ebb17f55326ee78aacbd18eb0e5fb6",
+   "size": 60210,
+   "url": "https://iqa.org/conformance/files/lease-boundary-replay-sparysh-20261124a.tar.gz",
+   "version": "2026-11-24-lease-boundary-replay-sparysh"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "ae87f378d6e29cee",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://0ff06e926cf4588f65002abf33dd71f6.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "6f13dc2bcdbacfdcb094a7ab50643410e508dd49d457b0f5960dee0dab5a83835001acd7b014f6a332c5f88aeed19cd16792e45679e5d2dccebdf07f644f2100",
+    "ts": 1795452750,
+    "v": 1
+   },
+   "filename": "lease-boundary-replay-sparysh-site-20261124b.tar.gz",
+   "package": "site/lease-boundary-replay-sparysh",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "first publication: complete 18-section report page for the pipeline replay of the merged lease-boundary external reading record (PR #238)",
+   "rttp_address": "rttp://0ff06e92.site.iqa",
+   "sha256": "0ff06e926cf4588f65002abf33dd71f619c081282946496faa575c6843c144f4",
+   "size": 43428,
+   "tarball_sha256": "454a0bc1ac772493fe237e855e4cbc2297bc0d714892baf948a1d11eb14fd22b",
+   "tarball_size": 12993,
+   "url": "https://iqa.org/seal/lease-boundary-replay-sparysh-site-20261124b.tar.gz",
+   "version": "2026-11-24-lease-boundary-replay-sparysh-page"
+  },
+  {
+   "artifact_kind": "sealed-run",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "069ef3759fdce533",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://6e8d16e1081956f71579fae596fe486f.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "786207a81a661974c83cf5e56690d011036f5194747ba10acb41a54feb9c22ada770b55f7ef730b33ef9d8fde0e69114e1b0ce235409093e69e283d3c991c903",
+    "ts": 1795455901,
+    "v": 1
+   },
+   "filename": "lease-boundary-replay-sparysh-20261124b.tar.gz",
+   "organ_label": "conformance:lease-boundary-replay-sparysh@2026-11-24-lease-boundary-replay-sparysh-digest-suffix-fix",
+   "package": "conformance/lease-boundary-replay-sparysh",
+   "registry": "iqa.org",
+   "rttp_address": "rttp://6e8d16e1.conformance.iqa",
+   "sha256": "6e8d16e1081956f71579fae596fe486fcb68b7d5e4be80ede5d495d41d7f4631",
+   "size": 60169,
+   "supersedes": "2026-11-24-lease-boundary-replay-sparysh",
+   "url": "https://iqa.org/conformance/files/lease-boundary-replay-sparysh-20261124b.tar.gz",
+   "version": "2026-11-24-lease-boundary-replay-sparysh-digest-suffix-fix"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "d9dcf4f90785db36",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://8b0f919c0a96a7c2e0e7f0ee60f691e0.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "9f4dc60eadf4ae3dd9855b6095f0455ad51b9620c5b3e5fe1e3ce4469927dc99b74d9fdf9e5776cea6804350d3d58d4d38033481fb41d05ec0beb93d6c95be09",
+    "ts": 1795456203,
+    "v": 1
+   },
+   "filename": "lease-boundary-replay-sparysh-site-20261124c.tar.gz",
+   "package": "site/lease-boundary-replay-sparysh",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "generation b: one abbreviated digest suffix corrected in PROVENANCE.md; the artifact was re-cut (20261124b) and the page re-sealed for the new artifact digest and dual addresses",
+   "rttp_address": "rttp://8b0f919c.site.iqa",
+   "sha256": "8b0f919c0a96a7c2e0e7f0ee60f691e07a0bb2a12851caa7a0f2cb3097b4c1b1",
+   "size": 43749,
+   "supersedes": "2026-11-24-lease-boundary-replay-sparysh-page",
+   "tarball_sha256": "6a010a02c42c8db4601f852bdfd1bba3425dca52fce8dd59c5b567e02acb88c3",
+   "tarball_size": 13109,
+   "url": "https://iqa.org/seal/lease-boundary-replay-sparysh-site-20261124c.tar.gz",
+   "version": "2026-11-24-lease-boundary-replay-sparysh-page-digest-suffix-fix"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "0d3a86b14b6f4f8a",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://45034620bbf3d26b094aef309ad92af0.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "529de54d58148ab61f300f0e0edd34951a64a60b0436a92fff8e64d99827c47ec354a5f0fc021bd75008a6cbe5a0e4bbdacadf9f84259a98ee59a68ee1c64602",
+    "ts": 1795467274,
+    "v": 1
+   },
+   "filename": "iqa-URI-site-20261124a.tar.gz",
+   "package": "site/iqa-URI",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "the organ bullet in the grammar section gains the revision-03 sentence of the combined draft quoted verbatim (roles of the addressing model, not operators) with an in-bullet interpretation and a provenance note on the source line",
+   "rttp_address": "rttp://45034620.site.iqa",
+   "sha256": "45034620bbf3d26b094aef309ad92af06dade10164016739fb1e086d5ac2739e",
+   "size": 62530,
+   "supersedes": "2026-11-09-wp-v07",
+   "tarball_sha256": "563c4d4ecb4d90b3cc82c2f908a1c7beb7cc43dc5bea3be979ce378f33adbf26",
+   "tarball_size": 18060,
+   "url": "https://iqa.org/seal/iqa-URI-site-20261124a.tar.gz",
+   "version": "2026-11-24-uri-organ-roles-rev03"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "1563ed7c6ff1f2c4",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://4d44bb16ffb662feb372258a2cbc35f1.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "58624a7f7613891d15853e72859bd8c6e5d9a7cccf300048cb44c4f12a7972da6463f965c6603d2e66850c6a77f265934ea4ad2d4ae5bb4cd217d14db4ba5700",
+    "ts": 1795468750,
+    "v": 1
+   },
+   "filename": "iqa-URI-site-20261124b.tar.gz",
+   "package": "site/iqa-URI",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "the citable-standing block cited the combined draft by bare name (always-latest) while carrying the revision-00 posting date; the date is removed so the citation matches its unversioned form (the version-anchored date in the version-and-stability section is retained)",
+   "rttp_address": "rttp://4d44bb16.site.iqa",
+   "sha256": "4d44bb16ffb662feb372258a2cbc35f11c11421d6a3bb6a2f469b07694c3e260",
+   "size": 62504,
+   "supersedes": "2026-11-24-uri-organ-roles-rev03",
+   "tarball_sha256": "300e02bbfa6c39187a6e4f11137661930158c9c4ead1689428f9a55466ef394a",
+   "tarball_size": 18058,
+   "url": "https://iqa.org/seal/iqa-URI-site-20261124b.tar.gz",
+   "version": "2026-11-24-uri-bare-name-date-strip"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "8e61f6033a85b232",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://782f38615cfb9f0e48d6ad37c1d5965c.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "43fc5cd7a4c4aa554a759a84a5a6df976869f623281fa34adcc17304a0bc17120b7d125cb7d44088fd93e123e72a5d91cf9e003d748cd17fc5ab572a944cb105",
+    "ts": 1795506819,
+    "v": 1
+   },
+   "filename": "lease-boundary-replay-sparysh-site-20261124d.tar.gz",
+   "package": "site/lease-boundary-replay-sparysh",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "the replay record itself is now merged into the lab mainline (PR #247, 2026-11-23T22:37:58Z, merge commit fcc74460fc2bc19728e30093e7f03df073cf672a, directory interop/rttp-iqa-lease-boundary-replay-sparysh-0e0064b); the report page records the filing in run metadata and the revision history - page-only display update, no sealed byte changed",
+   "rttp_address": "rttp://782f3861.site.iqa",
+   "sha256": "782f38615cfb9f0e48d6ad37c1d5965cb0b466b58fb2f1c037f61a14ef56ff15",
+   "size": 44836,
+   "supersedes": "2026-11-24-lease-boundary-replay-sparysh-page-digest-suffix-fix",
+   "tarball_sha256": "683f185a711f7dc0bf849cd9cdf04a6d559abcb296ec7f0f7cbb105cf57f5b0d",
+   "tarball_size": 13325,
+   "url": "https://iqa.org/seal/lease-boundary-replay-sparysh-site-20261124d.tar.gz",
+   "version": "2026-11-24-lease-boundary-replay-sparysh-page-lab-merged"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "e428464ddbe448e2",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://beb303ae1229d1dae7ebb4ed9d9162fb.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "b4efd9c0d3bbac1dddf1a5d7a6d6a2e24a106976b74c9b31fec0daad63657cd06e3d535f94e2336d8aa41f795e11a5c051c648a3ed5c7eb8a11e40da79d0f906",
+    "ts": 1795507523,
+    "v": 1
+   },
+   "filename": "lease-boundary-replay-sparysh-site-20261124e.tar.gz",
+   "package": "site/lease-boundary-replay-sparysh",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "owner correction: in both the run-metadata Lab filing row and the revision-history note the merged directory was plain code text with only the PR link; the directory is now hyperlinked to the merged lab mainline (tree/main) while the PR link is retained (add-only)",
+   "rttp_address": "rttp://beb303ae.site.iqa",
+   "sha256": "beb303ae1229d1dae7ebb4ed9d9162fb59dd395e36188e4b01caa5053cc461da",
+   "size": 45132,
+   "supersedes": "2026-11-24-lease-boundary-replay-sparysh-page-lab-merged",
+   "tarball_sha256": "b3f511a797fb8edc830dc4f5239fd1580e15c8b6ec9ee5d452aea6d20e7c3fb0",
+   "tarball_size": 13335,
+   "url": "https://iqa.org/seal/lease-boundary-replay-sparysh-site-20261124e.tar.gz",
+   "version": "2026-11-24-lease-boundary-replay-sparysh-page-lab-tree-link"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "bcbfdd7895a59cfd",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://60ff9650a0bc321a0fb09e1035176fc1.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "ff59983f32410cd169ef38d9ba626c82447bcd3e1ae9b0c1b547cb483dcfff15561aa4ac16d3984481f925cb99ca87bae27ab92d6fd124a41bbdcaa7621d530b",
+    "ts": 1795508122,
+    "v": 1
+   },
+   "filename": "lease-boundary-replay-sparysh-site-20261124f.tar.gz",
+   "package": "site/lease-boundary-replay-sparysh",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "owner-confirmed visual defect: anchors whose text is wrapped in <code> render as code chips (the code rule carries the same color but a chip background), indistinguishable from non-linked code; the two merged-mainline tree links and the canonical repository copy link are stripped of the code wrapper so they render as visible links like the PR #247 link beside them (hrefs unchanged)",
+   "rttp_address": "rttp://60ff9650.site.iqa",
+   "sha256": "60ff9650a0bc321a0fb09e1035176fc1108131f441dcb7b6de44bde7bb4bb335",
+   "size": 45093,
+   "supersedes": "2026-11-24-lease-boundary-replay-sparysh-page-lab-tree-link",
+   "tarball_sha256": "1412dfa4ecf5fb7034878b9715b46a22139373d108a98e9757547d3f4a0fe06d",
+   "tarball_size": 13330,
+   "url": "https://iqa.org/seal/lease-boundary-replay-sparysh-site-20261124f.tar.gz",
+   "version": "2026-11-24-lease-boundary-replay-sparysh-page-lab-links-visible"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "2062dca7ce5b1872",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://e7a10004cd7a056ac8dc8358e85527ed.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "fbc7d2c53f67dea8c4084fd154102d506d0de7d1cfa1c5379f3903d04f915b6dde23ab6e086a171674db24ef28d21ed90238fd22adb02ac44493c34a6ecd1407",
+    "ts": 1795511394,
+    "v": 1
+   },
+   "filename": "lease-boundary-replay-sparysh-site-20261124g.tar.gz",
+   "package": "site/lease-boundary-replay-sparysh",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "the follow-up comment on merged PR #247 promised the RESULTS.md wording clarification as an annotation on this page; an inline annotation is added at the conflated sentence (the five no-verdict-change variants and the record's four-rule rules_no_case_depends_on list are not the same set - R11 is absent because inverting R11 changes B07) plus an append-only revision-history note; page-only display update, no sealed byte changed",
+   "rttp_address": "rttp://e7a10004.site.iqa",
+   "sha256": "e7a10004cd7a056ac8dc8358e85527ed10a236468a901eff8bbd41ce717d309f",
+   "size": 46817,
+   "supersedes": "2026-11-24-lease-boundary-replay-sparysh-page-lab-links-visible",
+   "tarball_sha256": "fb82bba0be1697ecc1334791eac0f6fc354af99275bbb32330fb6bd3d3c634da",
+   "tarball_size": 13844,
+   "url": "https://iqa.org/seal/lease-boundary-replay-sparysh-site-20261124g.tar.gz",
+   "version": "2026-11-24-lease-boundary-replay-sparysh-page-r11-annotation"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "c8915eea8496a678",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://27280099493d549ff2fa7de927c98294.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "0f5fef396826b1ee2e0ca599cbe52484f9c82f734152d731261a42c16a81985206ec694a2a3030f5bee7ee1a309c81608fc3a352802c3e7be4de85506c880d03",
+    "ts": 1795543516,
+    "v": 1
+   },
+   "filename": "brief-site-20261125a.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "one public-record entry added at the top: aicent-uri-grammar merges into the lab mainline as lab PR #223 (merged 2026-11-24T17:52:56Z), completing the six-family set; plus the B-39 brief-side appends: tree/main/candidates direct links added after the PR links of the pulse-header, uri-grammar and route-shard rows (only-add, PR links kept)",
+   "rttp_address": "rttp://27280099.site.iqa",
+   "sha256": "27280099493d549ff2fa7de927c98294b1e138912785a31ce7564210f3d4d205",
+   "size": 141838,
+   "supersedes": "2026-11-23a-brief-records-nov-21-23",
+   "tarball_sha256": "225f39b1af7b0ccb1d0e6135b37e648e2f0743dca4418e68881a6a620685c30b",
+   "tarball_size": 34675,
+   "url": "https://iqa.org/seal/brief-site-20261125a.tar.gz",
+   "version": "2026-11-25a-brief-record-pr-223-247-merged-b39"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "49c39dde5af8ca6f",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://116b37b8dccb5c9c23fee25f5e25f417.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "e7de81e7a2793bc093114c592087b50e956e5876870d8da5c9f33acfcb5159cb0ac4761ea0567c34c9a29f2e0173322a2ac64401e56d4a3cf30a4a8f84050d03",
+    "ts": 1795544177,
+    "v": 1
+   },
+   "filename": "aicent-grant-ref-site-20261125a.tar.gz",
+   "package": "site/aicent-grant-ref",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "B-39 batch, only-add: merged-mainline tree link appended after the lab PR link in the subtitle and in the canonical-source paragraph (PR links kept = review history)",
+   "rttp_address": "rttp://116b37b8.site.iqa",
+   "sha256": "116b37b8dccb5c9c23fee25f5e25f417ea176e3cc2723ddb0a1d2cd8d2ca1d97",
+   "size": 33471,
+   "supersedes": "2026-11-18-replay-interlink",
+   "tarball_sha256": "81d98718b6913dd09b4d1a17319b8b44bef74ef44b3c29ba0b6355506bd7cb62",
+   "tarball_size": 9475,
+   "url": "https://iqa.org/seal/aicent-grant-ref-site-20261125a.tar.gz",
+   "version": "2026-11-25a-b39-mainline-links"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "645d40728b8f69d0",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://883ff4b21c85c9ecd24d9ec860860bbc.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "e3a8eaa21f6ecd25644ae3192f97ad9b6663f3347b264f4fdd1dcc3de8d778fa00bc2aff8ab93173886cda7b2f1de0b2afd62850ecfffcd7d2c8df520e1d4105",
+    "ts": 1795544269,
+    "v": 1
+   },
+   "filename": "aicent-lease-boundary-site-20261125a.tar.gz",
+   "package": "site/aicent-lease-boundary",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "B-39 batch, only-add: merged-mainline tree link appended after the lab PR link in the subtitle and in the canonical-source paragraph (PR links kept = review history)",
+   "rttp_address": "rttp://883ff4b2.site.iqa",
+   "sha256": "883ff4b21c85c9ecd24d9ec860860bbc961d0fe574004e1e916fa80b2235ccf2",
+   "size": 29157,
+   "supersedes": "2026-11-15-title-fix",
+   "tarball_sha256": "32aba020c1d5dc6b20fe758739bf2602308713c8090b6168b3cd97a5610bd020",
+   "tarball_size": 9045,
+   "url": "https://iqa.org/seal/aicent-lease-boundary-site-20261125a.tar.gz",
+   "version": "2026-11-25a-b39-mainline-links"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "bb911eafbd2ce77b",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://050aff33c428a29653bff80459ebf07d.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "8b2f57132f30f8b405d3fa6829b20a1a21161540c393260369a70066084ff6e63ce5d28683d2ffb556ccc09e0ece6d6e723e638176322524581f2182130d7b01",
+    "ts": 1795544361,
+    "v": 1
+   },
+   "filename": "aicent-ae128-fail-closed-site-20261125a.tar.gz",
+   "package": "site/aicent-ae128-fail-closed",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "B-39 batch, only-add: merged-mainline tree link appended after the lab PR link in the subtitle and in the canonical-source paragraph (PR links kept = review history)",
+   "rttp_address": "rttp://050aff33.site.iqa",
+   "sha256": "050aff33c428a29653bff80459ebf07df123d7cd550cf26ca68f4e61a39a2c30",
+   "size": 31777,
+   "supersedes": "2026-11-15b-ae128-title-fix",
+   "tarball_sha256": "2a9b9229e41ed0452506b70d4a15bfd3121acfba77054b9a72352a3af5caa35c",
+   "tarball_size": 9167,
+   "url": "https://iqa.org/seal/aicent-ae128-fail-closed-site-20261125a.tar.gz",
+   "version": "2026-11-25a-b39-mainline-links"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "9e88ebd5ecaa17b2",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://6f91912a84d2e77085922debcd5e3dc5.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d3761599b6945b9f70557d3400be58ea6707bbbeec91e79a07b7d9207f9d2dc697a2d83473db4d7c90808a44318d4f1801907511d67e71e5c7fee4c226cb2b07",
+    "ts": 1795544453,
+    "v": 1
+   },
+   "filename": "aicent-pulse-header-site-20261125a.tar.gz",
+   "package": "site/aicent-pulse-header",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "B-39 batch, only-add: merged-mainline tree link appended after the lab PR link in the subtitle and in the canonical-source paragraph (PR links kept = review history)",
+   "rttp_address": "rttp://6f91912a.site.iqa",
+   "sha256": "6f91912a84d2e77085922debcd5e3dc5dd94c13bd02a63ac4c1613063db5d22e",
+   "size": 31873,
+   "supersedes": "2026-11-18-pulse-header-merged-mainline",
+   "tarball_sha256": "c1e4dbfd53990ee2a33fac8bc4a7fcc25375e43780ce690c50cc050d5714aa3a",
+   "tarball_size": 9205,
+   "url": "https://iqa.org/seal/aicent-pulse-header-site-20261125a.tar.gz",
+   "version": "2026-11-25a-b39-mainline-links"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "c926c82f5e43e131",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://a3f564e9411d7c5725d2cc520194fae8.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "9dc2887acb7bfbb38403249b2f7574017e0450c4f79fa6b3b78c03021d66063aca8a31f178d2e741f3d9715a8733ec53170e0c2cc61d187f2aa51ac3fb9a5e03",
+    "ts": 1795544545,
+    "v": 1
+   },
+   "filename": "aicent-route-shard-site-20261125a.tar.gz",
+   "package": "site/aicent-route-shard",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "B-39 batch, only-add: merged-mainline tree link appended after the lab PR link in the subtitle and in the canonical-source paragraph (PR links kept = review history)",
+   "rttp_address": "rttp://a3f564e9.site.iqa",
+   "sha256": "a3f564e9411d7c5725d2cc520194fae84784c2f5dda70626210ea3a15107b453",
+   "size": 28695,
+   "supersedes": "2026-11-18-route-shard-merged-mainline",
+   "tarball_sha256": "7f247b156b8bbf073af1155e5d1336ec01fb81f72963f0e88e8a001bcd2f2b0e",
+   "tarball_size": 9011,
+   "url": "https://iqa.org/seal/aicent-route-shard-site-20261125a.tar.gz",
+   "version": "2026-11-25a-b39-mainline-links"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "1753092f69394d3b",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://f904736758d78a8a265f235b9526965b.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "8cb4e46c88b61f0d49c3f7ace1b00b89fc9a64b53d3664ea2d4fa6286b8147962f56ff1807570ea657a323cdbed9154119f43203c0b2ee61b5f6347ee3dcba04",
+    "ts": 1795544680,
+    "v": 1
+   },
+   "filename": "aicent-uri-grammar-site-20261125a.tar.gz",
+   "package": "site/aicent-uri-grammar",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "B-39 batch, only-add: merged-mainline tree link appended after the lab PR link in the subtitle and in the canonical-source paragraph (PR links kept = review history); under review corrected to merged (PR #223 merged 2026-11-24T17:52:56Z)",
+   "rttp_address": "rttp://f9047367.site.iqa",
+   "sha256": "f904736758d78a8a265f235b9526965b0f9e0267f8fd64c581630e3ed00ddeb3",
+   "size": 32831,
+   "supersedes": "2026-11-17-uri223-dual-reading",
+   "tarball_sha256": "6776d9b340dd2e481f797edbd09677b71b596ff90ba9b22f13b79bdea6787685",
+   "tarball_size": 9395,
+   "url": "https://iqa.org/seal/aicent-uri-grammar-site-20261125a.tar.gz",
+   "version": "2026-11-25a-b39-mainline-links"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "5903dda3a217e8d3",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://4a6d7ed0b7cc7a436e3c4c50fdc4fab9.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "f19057acfcbc3b69985536cd8338d9959874fc2e6380461f7d3f16dbe5040289b9ea592104e1246dd299a74cd86bdf952869d90b705f80712bd08b0f6c9db800",
+    "ts": 1795551218,
+    "v": 1
+   },
+   "filename": "whitepaper-site-20261125a.tar.gz",
+   "package": "site/whitepaper",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "revision 03 alignment wave: HMAC verification keyed with the Organ's key material per I-D 7.2 (subject-key wording corrected in 3.3 and Appendix B); zero-parser verification gains the key; consent sentence replaced by the fail-closed rule per I-D 4.5.3 scope; 2.2 name reading replaced by the revision-03 four-letter anchor quoted with in-paper section pointers; roles-not-operators absorbed in 3.4 and Appendix B; evidence row updated to -03 (44 pp., 2026-11-21); Ch.2 source note unpinned; /URI/ pointers rewritten as frozen-snapshot vs living-text two-sentence form; flags row MUST be 0x0000 per I-D 7.2; roadmap first-external-seal milestone claimed with its definition (icam-temporal-derivation merged 2026-11-08, blind recomputations 25/25 grant-ref 2026-11-17 and 14/15 lease-boundary 2026-11-23); version bump v0.7 to v0.8",
+   "rttp_address": "rttp://4a6d7ed0.site.iqa",
+   "sha256": "4a6d7ed0b7cc7a436e3c4c50fdc4fab9062d12420b8916bc171e5bfbf70652ca",
+   "size": 96328,
+   "supersedes": "2026-11-09-v132-release",
+   "tarball_sha256": "460596cb371f0872ef00a858ccb9b470c8c3c176c8d05cad497b3d1d36ccd39e",
+   "tarball_size": 32992,
+   "url": "https://iqa.org/seal/whitepaper-site-20261125a.tar.gz",
+   "version": "2026-11-25-whitepaper-v08"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "9e0581cb2ef32e0b",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://7dbc25b44a92d131e201d99265c088a8.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "8e97ab623a5ce30f8476c21a4a67e23be3e0981e4295ac835461e4cf095fe5628b834b93833a91c1abcb89c31f03109e1e3904741bf7b2f9dbb88b9917e7c60a",
+    "ts": 1795553940,
+    "v": 1
+   },
+   "filename": "brief-site-20261125b.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "footer unify wave: whitepaper footer label version-stripped (working draft v0.7 removed) and moved directly below the Packages line site-wide -- footer becomes maintenance-free across future whitepaper revisions, zero normative text changes",
+   "rttp_address": "rttp://7dbc25b4.site.iqa",
+   "sha256": "7dbc25b44a92d131e201d99265c088a8987c195c80ac144a1bf28ae79b2bb418",
+   "size": 141817,
+   "supersedes": "2026-11-25a-brief-record-pr-223-247-merged-b39",
+   "tarball_sha256": "b81fdf5b85f23492be1b50d85cd0e15e4d2e890f0cdc6f5883ead081a87b4f77",
+   "tarball_size": 34673,
+   "url": "https://iqa.org/seal/brief-site-20261125b.tar.gz",
+   "version": "2026-11-25b-footer-unify"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "136e11cb16d07fee",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://24f2d371ad83ed58ce3f90e09815bb4e.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "16c66852af3f94924d39d323afe7eaaed5f1f8f6c3cdd076312811f385ade98ee7fdbca623992482ef95ebdd66d8ca274e21066d56aadf5dcb2fdd48138f770a",
+    "ts": 1795554043,
+    "v": 1
+   },
+   "filename": "iqa-URI-site-20261125a.tar.gz",
+   "package": "site/iqa-URI",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "footer unify wave: whitepaper footer label version-stripped (working draft v0.7 removed) and moved directly below the Packages line site-wide -- footer becomes maintenance-free across future whitepaper revisions, zero normative text changes",
+   "rttp_address": "rttp://24f2d371.site.iqa",
+   "sha256": "24f2d371ad83ed58ce3f90e09815bb4e056a4727377493a976a7a0d7b110cb69",
+   "size": 63387,
+   "supersedes": "2026-11-24-uri-bare-name-date-strip",
+   "tarball_sha256": "4a7f3610fde24f83d06cba8de27dad93683e221f8f47c24cc85c9b412b3161e9",
+   "tarball_size": 18377,
+   "url": "https://iqa.org/seal/iqa-URI-site-20261125a.tar.gz",
+   "version": "2026-11-25-footer-unify"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "0ee48ee11e1ffdc4",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://e10faec92f96ee0a67d85d594078670c.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "3a95e3451adf3f95247545464300752e24207a58a0394c64e1ed0fe0ca7becd8a17a88ae0ad8bbc868b5594a57d58362a3761d6b50533bb409075a130df7440a",
+    "ts": 1795554144,
+    "v": 1
+   },
+   "filename": "rttp-URI-site-20261125a.tar.gz",
+   "package": "site/rttp-URI",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "footer unify wave: whitepaper footer label version-stripped (working draft v0.7 removed) and moved directly below the Packages line site-wide -- footer becomes maintenance-free across future whitepaper revisions, zero normative text changes",
+   "rttp_address": "rttp://e10faec9.site.iqa",
+   "sha256": "e10faec92f96ee0a67d85d594078670c3aba5bb5212233986765023002f9ad1a",
+   "size": 68708,
+   "supersedes": "2026-11-09-wp-v07",
+   "tarball_sha256": "5c693d0454b4a55c7b552f45e646d1bfea84de12c32ca52a8987ba56afe4f0eb",
+   "tarball_size": 17518,
+   "url": "https://iqa.org/seal/rttp-URI-site-20261125a.tar.gz",
+   "version": "2026-11-25-footer-unify"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "f1cb5ecb06d979af",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://4b8ef0344fe9fc8b1c70d3ba196d9a11.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "9387d1f277eaafa3d5ba56a8c7098f3b59727a4206f72d8d2d399b21ab828d3c51edf5661e87157a8705af6349c853a0a6628980e3d5af7afcfbe82e0588f80e",
+    "ts": 1795596738,
+    "v": 1
+   },
+   "filename": "factsheet-site-20261125a.tar.gz",
+   "package": "site/factsheet",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "factsheet refresh: external evidence ledger redesigned as a per-record table with live-verified statuses (six vector families, five run/replay records, three third-party anchors, probityai chain incl. registry entry and rev-03 confirmation), draft row updated to revision -03, iqa-mcp 1.0.3 + hosted endpoint mcp.iqa.org, azuli brand site and vault dual links, organ seals 67, facts-verified date 2026-11-25",
+   "rttp_address": "rttp://4b8ef034.site.iqa",
+   "sha256": "4b8ef0344fe9fc8b1c70d3ba196d9a112987be3712cece4cc1b99da0e4d67e15",
+   "size": 42361,
+   "supersedes": "2026-11-09-v132-release",
+   "tarball_sha256": "6cd6c4b4fbf98e27bfe2f98c0c5ebf2e688c4110d785e46ab2bc88a86eeb02b9",
+   "tarball_size": 12378,
+   "url": "https://iqa.org/seal/factsheet-site-20261125a.tar.gz",
+   "version": "2026-11-25-factsheet-refresh"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "c1dbc3d17964d643",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://e9b251fbb1c1e77fe902f1c0cfcb66d1.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "0edf94eebe0b438858741081188d558e5e6fe383f03a88a3698e3298291de92a2def98f0b6ab5ca7b37b3d239be8a2b277e65f854b536debc88b04b6b3083204",
+    "ts": 1795599315,
+    "v": 1
+   },
+   "filename": "brief-site-20261125c.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "full seal-verification specification added to section 4: the page-digest recipe (full-string SEAL markers, inclusive removal, verbatim bytes outside the block, no whitespace or newline normalization), the self-reference rationale for excluding the display block, the partial-match failure mode (visible mismatch, never a false pass), and cross-checks via the /seal/ tarball and the dual-site bundle",
+   "rttp_address": "rttp://e9b251fb.site.iqa",
+   "sha256": "e9b251fbb1c1e77fe902f1c0cfcb66d13536e544cd8af44d8dc6d48021fbc4d1",
+   "size": 144950,
+   "supersedes": "2026-11-25b-footer-unify",
+   "tarball_sha256": "858255748248056f164fe9041d0757fb0943f1ee4e305814c1ac8fe141e5b126",
+   "tarball_size": 35560,
+   "url": "https://iqa.org/seal/brief-site-20261125c.tar.gz",
+   "version": "2026-11-25c-brief-seal-verify-spec"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "6ae632117736cdd2",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://2f09067005b2092f06304e65b586503b.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "c8befc3781e83e8814e526b35ffb4b6273118e32ba2f7ea323d242dcfd40ce1a0d3ac9f1eb2138889b1ac59f1a2ebb31cd220b5ba070129db1ac02205617b609",
+    "ts": 1795700520,
+    "v": 1
+   },
+   "filename": "aicent-site-20261126a.tar.gz",
+   "package": "site/aicent",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "compute-floor wave: business layer added as new section IV (The Compute Floor) with nav tab to /compute/ and frozen-band exception line; myth/protocol sections untouched",
+   "rttp_address": "rttp://2f090670.site.iqa",
+   "sha256": "2f09067005b2092f06304e65b586503bfb3c09708fcbfbb5599550d374852787",
+   "size": 46167,
+   "supersedes": "2026-10-29-myth-seal",
+   "tarball_sha256": "b3d2a419a2e19e0dc0cf7b37fc47baad328fee0f89b65397394657eb4169a9ae",
+   "tarball_size": 12112,
+   "url": "https://iqa.org/seal/aicent-site-20261126a.tar.gz",
+   "version": "2026-11-26-compute-floor"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "a38e81a315243f2a",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://7bd02112196f9ca52ef82ab06236e585.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "7fd907d2f18b0b12b571f07e3c15391b9aecce794a7a8f293e23191a5dcc99465d152c28b09a7bfdcad466a5891887d48223f45e22781abc3796b5ed531fcc0f",
+    "ts": 1795700723,
+    "v": 1
+   },
+   "filename": "aicent-compute-site-20261126a.tar.gz",
+   "package": "site/aicent-compute",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "first seal: pure business page for the compute floor (suppliers/buyers/how-it-works/contact), zero protocol wording by owner ruling",
+   "rttp_address": "rttp://7bd02112.site.iqa",
+   "sha256": "7bd02112196f9ca52ef82ab06236e585ae147b9f809f3528dbbd6c91d3ca28e7",
+   "size": 15504,
+   "tarball_sha256": "5fb3d6e03bbca6f4ae34f3870481c05548bd391f19fe6ddf76ec3f10dff5ec01",
+   "tarball_size": 5593,
+   "url": "https://iqa.org/seal/aicent-compute-site-20261126a.tar.gz",
+   "version": "2026-11-26-compute-first-seal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "64f33d816ae5e9e0",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://c10271910fc975bcc2dd7506ee11f6df.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "2d6083192188a1c23fe1e34fdb01df17b9f058df93442ad108506c8dbc5e0471929de4196f57afe4a3a0070eecba74740962119b816b87a091b7740b8a449509",
+    "ts": 1795732619,
+    "v": 1
+   },
+   "filename": "aicent-compute-site-20261127a.tar.gz",
+   "package": "site/aicent-compute",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "live-platform sync: nav Platform/Blog entries, live-in-internal-test status at compute.aicent.com, three compute classes with hardware floors",
+   "rttp_address": "rttp://c1027191.site.iqa",
+   "sha256": "c10271910fc975bcc2dd7506ee11f6dfd9eeec98addaf5049083707b0b4d64b3",
+   "size": 17045,
+   "supersedes": "2026-11-26-compute-first-seal",
+   "tarball_sha256": "f94e20a5c1865bb41da445ef1502c8f3f4bbfcdfa4c31fef371b1973d832ce5a",
+   "tarball_size": 6040,
+   "url": "https://iqa.org/seal/aicent-compute-site-20261127a.tar.gz",
+   "version": "2026-11-27-compute-live"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "3db655561761b37c",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://40168c0ca5badbb3eb7b5fd945b384f2.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "73057d8567a6c0d255a2fb443ac382ddc65375f5279ecec8f4e38fcc100130bd2ffa0c44ace1c0b7221cabb76f84e3edc3aaf0350b03a1b1dd026c455109a002",
+    "ts": 1795732699,
+    "v": 1
+   },
+   "filename": "aicent-site-20261127a.tar.gz",
+   "package": "site/aicent",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "live-platform sync: nav Platform/Blog entries, Compute Floor status note live with three compute classes, second CTA to compute.aicent.com",
+   "rttp_address": "rttp://40168c0c.site.iqa",
+   "sha256": "40168c0ca5badbb3eb7b5fd945b384f29f369c17f9bf25070207a505a8897d05",
+   "size": 46707,
+   "supersedes": "2026-11-26-compute-floor",
+   "tarball_sha256": "25c1ad9c1383fd4dd3b8196337ce9404f8783d772c75af7a38ef9404a1eb4959",
+   "tarball_size": 12251,
+   "url": "https://iqa.org/seal/aicent-site-20261127a.tar.gz",
+   "version": "2026-11-27-live-platform-nav"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "14702536c381f4da",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://2fb760f2206fcaccae0a16d48487f709.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "9a8f1fdbbd9f2e90c4e20e3670f40c9586cb0569b205f2c38ebdc0db9a23c5fb5fd62d7004758524e8b37e1c1cf61425b27b6f28692858698536549d15a16601",
+    "ts": 1795733510,
+    "v": 1
+   },
+   "filename": "aicent-compute-site-20261127c.tar.gz",
+   "package": "site/aicent-compute",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "figures wave: three-planes SVG added to section 04 (verbatim from the owner-approved local draft), matching trade-loop SVG added under section 01",
+   "rttp_address": "rttp://2fb760f2.site.iqa",
+   "sha256": "2fb760f2206fcaccae0a16d48487f7090d96272de561f982c776f468a75f5522",
+   "size": 27492,
+   "supersedes": "2026-11-27-compute-live",
+   "tarball_sha256": "d9afce98764e5e5c9876a05e20e83b7e7abbfce8b610a7abeae84933fab8892b",
+   "tarball_size": 8079,
+   "url": "https://iqa.org/seal/aicent-compute-site-20261127c.tar.gz",
+   "version": "2026-11-27-compute-figures"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "aec5e0d30d9a1246",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://198918e3eaae8ef17ff89fac05ff0f4c.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d14c8ee3ba17020d207dabc02132829cc4dc30e20bdeaaafc42aad1f37330ce2eed38684f89de741271bc73beef7b4ce0863b75464ea9b3390450449d388e30e",
+    "ts": 1795781121,
+    "v": 1
+   },
+   "filename": "brief-site-20261127a.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "section-4 raw-bytes warning sentence (layer-1 verify-recipe family)",
+   "rttp_address": "rttp://198918e3.site.iqa",
+   "sha256": "198918e3eaae8ef17ff89fac05ff0f4c01d2131224abbd1c38efc5301db82fcf",
+   "size": 146030,
+   "supersedes": "2026-11-25c-brief-seal-verify-spec",
+   "tarball_sha256": "598eb581a4767d830a1b49ca90e9daa2b6da7046ec1765ac2365302ebd6cc453",
+   "tarball_size": 35887,
+   "url": "https://iqa.org/seal/brief-site-20261127a.tar.gz",
+   "version": "2026-11-27-lf-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "e70e85047d39708b",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://66e098bff6d16f628194ab8b05787852.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "4838151ed31a3974a905e55298ccbc87d4bfddd676a442510f325bd63a6f82c726fc3880a67340ddb0a67bc9aa1a85032b356251c9b9eddeec837349f7eef00e",
+    "ts": 1795781365,
+    "v": 1
+   },
+   "filename": "aicent-compute-site-20261127a.tar.gz",
+   "package": "site/aicent-compute",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "layer-2: body bytes re-encoded CRLF to LF so digest normalization can no longer split verifiers; seal display block rebuilt with verify recipe v2",
+   "rttp_address": "rttp://66e098bf.site.iqa",
+   "sha256": "66e098bff6d16f628194ab8b05787852643bff52e74f4fc72cb5685efd3aa806",
+   "size": 27168,
+   "supersedes": "2026-11-27-compute-figures",
+   "tarball_sha256": "d1bd778f9ed4dae31419fce85ebe84ac4c7f7f8b0c691a2bbb146e7049859180",
+   "tarball_size": 8066,
+   "url": "https://iqa.org/seal/aicent-compute-site-20261127a.tar.gz",
+   "version": "2026-11-27-lf-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "3afddf0b65d49fe0",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://9e72314d16898bbc65d2b7842f0fe7c3.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "6894e8115690ba47d674de77b8b74950c1391d686cdf19223e3f63653a2a8335e3d54dc91aadd22c79f023230552132e229694f85e21345757b05c923d571a00",
+    "ts": 1795781507,
+    "v": 1
+   },
+   "filename": "aicent-site-20261127a.tar.gz",
+   "package": "site/aicent",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "layer-2: body bytes re-encoded CRLF to LF so digest normalization can no longer split verifiers; seal display block rebuilt with verify recipe v2",
+   "rttp_address": "rttp://9e72314d.site.iqa",
+   "sha256": "9e72314d16898bbc65d2b7842f0fe7c369ea63d3f68f5ca576cf0540f0b752ce",
+   "size": 46604,
+   "supersedes": "2026-11-27-live-platform-nav",
+   "tarball_sha256": "8cba390ccf613349b89bfa3aca0cf92443f9b0a9e31bb087dace91eb44200bdc",
+   "tarball_size": 12442,
+   "url": "https://iqa.org/seal/aicent-site-20261127a.tar.gz",
+   "version": "2026-11-27-lf-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "50848cabd1da8bfb",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://1ba85392f46601d0e6da967be2264301.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d4ae749458ffad24917f7eac0aa22edae2a8f7c615cfe9244402bf2bf67862c659a364a1597a49d2bfa3847e51d18c533d231c1686b191b20b796e3a2c9e5408",
+    "ts": 1795781675,
+    "v": 1
+   },
+   "filename": "aicent-net-site-20261127a.tar.gz",
+   "package": "site/aicent-net",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "layer-2: body bytes re-encoded CRLF to LF so digest normalization can no longer split verifiers; seal display block rebuilt with verify recipe v2",
+   "rttp_address": "rttp://1ba85392.site.iqa",
+   "sha256": "1ba85392f46601d0e6da967be22643010896dfefc3a447252cdacc867ad6f773",
+   "size": 38625,
+   "supersedes": "2026-10-30-myth-seal",
+   "tarball_sha256": "3b4c2049bb24a594440e56cd67b525e085aedcf62a5309af8210b451b76f992e",
+   "tarball_size": 10859,
+   "url": "https://iqa.org/seal/aicent-net-site-20261127a.tar.gz",
+   "version": "2026-11-27-lf-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "a865fb2784da9eb8",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://18c2490232842745ceb05c5a4ed91b3f.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "3f143301c8474e9d6062450df7fb368181b8f48f46cc6f707168d23ccf76eb8617cd77f39af4f06786bb303176c448cb58fea28411ea3adc3d04a3cb756e500a",
+    "ts": 1795781829,
+    "v": 1
+   },
+   "filename": "epoekie-site-20261127a.tar.gz",
+   "package": "site/epoekie",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "layer-2: body bytes re-encoded CRLF to LF so digest normalization can no longer split verifiers; seal display block rebuilt with verify recipe v2",
+   "rttp_address": "rttp://18c24902.site.iqa",
+   "sha256": "18c2490232842745ceb05c5a4ed91b3f5292bc2fc02cc52cb95dc4f998ad811a",
+   "size": 35925,
+   "supersedes": "2026-10-30-myth-reseal",
+   "tarball_sha256": "e5d9829f2d1951f390ca6c337dcf0bc573c51aeb70930257c364d816a39ab851",
+   "tarball_size": 10422,
+   "url": "https://iqa.org/seal/epoekie-site-20261127a.tar.gz",
+   "version": "2026-11-27-lf-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "671c54bd979d7dc3",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://18f47a3c91df0f2ce465dd3528491cfd.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "1f1c22dc8f44e1d615791bd0668417f660f53f6db84f1ddecf3a553be0058297d64132f1a7301b683047269f756df8058ef5f0276dea6faa2ae811755ce87601",
+    "ts": 1795781973,
+    "v": 1
+   },
+   "filename": "rpki-site-20261127a.tar.gz",
+   "package": "site/rpki",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "layer-2: body bytes re-encoded CRLF to LF so digest normalization can no longer split verifiers; seal display block rebuilt with verify recipe v2",
+   "rttp_address": "rttp://18f47a3c.site.iqa",
+   "sha256": "18f47a3c91df0f2ce465dd3528491cfd7fec070b1dd40fac366a82210d332627",
+   "size": 37489,
+   "supersedes": "2026-10-30-myth-seal",
+   "tarball_sha256": "2bef7d76de6c86279c8862eb925f20875079d4246f682ca0c1c6a8c5b66fb9c3",
+   "tarball_size": 10706,
+   "url": "https://iqa.org/seal/rpki-site-20261127a.tar.gz",
+   "version": "2026-11-27-lf-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "d90bf0fe32f60308",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://c5008f6529490af832c07717e38686b4.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "1d1a6f2fbc636e2b5b60e64eb851f666020a2e6221703da49ee873d15aacc27c7170e37573ca55fe89c98b07dde07089ca7ef65dbac714111b960e405ba17902",
+    "ts": 1795782110,
+    "v": 1
+   },
+   "filename": "zcmk-site-20261127a.tar.gz",
+   "package": "site/zcmk",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "layer-2: body bytes re-encoded CRLF to LF so digest normalization can no longer split verifiers; seal display block rebuilt with verify recipe v2",
+   "rttp_address": "rttp://c5008f65.site.iqa",
+   "sha256": "c5008f6529490af832c07717e38686b4ef735ce4f3c4814acf1a9d4af0b6b2ed",
+   "size": 38329,
+   "supersedes": "2026-10-30-myth-seal",
+   "tarball_sha256": "89764759b4bb36da33d92d621aa796cf6b82d52914f53c59f40d0cd2b8adcc67",
+   "tarball_size": 10800,
+   "url": "https://iqa.org/seal/zcmk-site-20261127a.tar.gz",
+   "version": "2026-11-27-lf-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "5e21f564769eab4d",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://775c3f5183a4e904783191312a402b73.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "2cac1786ce873c6247266cf85e2b955ca39b2e7fc473c9e144f05523b056c5eba9511e0a39198c16f6aabfad2e811303cdad4cce6a488d9e658b5520796b9a06",
+    "ts": 1795782268,
+    "v": 1
+   },
+   "filename": "gtiot-site-20261127a.tar.gz",
+   "package": "site/gtiot",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "layer-2: body bytes re-encoded CRLF to LF so digest normalization can no longer split verifiers; seal display block rebuilt with verify recipe v2",
+   "rttp_address": "rttp://775c3f51.site.iqa",
+   "sha256": "775c3f5183a4e904783191312a402b73b652a8d3291abf33cd41432668260fb3",
+   "size": 38719,
+   "supersedes": "2026-10-30-myth-reseal",
+   "tarball_sha256": "c72a4fd0f82aa0bbb66b7ac5607abeea8aeb2db96c0c60945d10e15da0a9d610",
+   "tarball_size": 10973,
+   "url": "https://iqa.org/seal/gtiot-site-20261127a.tar.gz",
+   "version": "2026-11-27-lf-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "5a195ed24e8d61ae",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://3d5dd2d049670995591c6dfbdea4a445.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "cc0b0548ce9195c69ae7c5331daaad8b86b4dcc09f430911da3d9dce65818c5367053bb3e520e02eaa2220f86f6046d7cb11d34538472ee7cd55fb4d5ac08d07",
+    "ts": 1795782421,
+    "v": 1
+   },
+   "filename": "bewho-site-20261127a.tar.gz",
+   "package": "site/bewho",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "layer-2: body bytes re-encoded CRLF to LF so digest normalization can no longer split verifiers; seal display block rebuilt with verify recipe v2",
+   "rttp_address": "rttp://3d5dd2d0.site.iqa",
+   "sha256": "3d5dd2d049670995591c6dfbdea4a44502ee46214e4b8f5d602469a6f41c1a51",
+   "size": 37651,
+   "supersedes": "2026-10-30-myth-reseal",
+   "tarball_sha256": "bcb8642dbce8c5c579794d3b075cb0ce203f1f1dd309440f000e225a924ab8f2",
+   "tarball_size": 10688,
+   "url": "https://iqa.org/seal/bewho-site-20261127a.tar.gz",
+   "version": "2026-11-27-lf-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "fae0191129406c75",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://9605056e29ac9ec0dc74a5312665768b.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "39b02c23e0f7a2dfad27583f391701a877ca72450afd961bb6c43e37b404a2212cef14972fcfac0f8960ed66583fe2f375d35622879c6ea6c78df5703f10ee08",
+    "ts": 1795782566,
+    "v": 1
+   },
+   "filename": "sascar-site-20261127a.tar.gz",
+   "package": "site/sascar",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "layer-2: body bytes re-encoded CRLF to LF so digest normalization can no longer split verifiers; seal display block rebuilt with verify recipe v2",
+   "rttp_address": "rttp://9605056e.site.iqa",
+   "sha256": "9605056e29ac9ec0dc74a5312665768be528f9fd2fc76119faf7e5620d3cfea5",
+   "size": 37621,
+   "supersedes": "2026-10-30-myth-reseal",
+   "tarball_sha256": "6680cf944a5ba3af9e9244a153211b73836601bb3fa9b922b580fd1c06a5a91f",
+   "tarball_size": 10696,
+   "url": "https://iqa.org/seal/sascar-site-20261127a.tar.gz",
+   "version": "2026-11-27-lf-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "3085c389688350bf",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://6c016c6ed670333488ff167f53615327.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "77e44369da1e8626cd4231a974ddfc98ac4ca8ad8541e67e57f370a5a1e636b563e7d34e6b0addf1107369a3d83db6e77a4b087a5ecad1f37c3901419d316802",
+    "ts": 1795782722,
+    "v": 1
+   },
+   "filename": "itsun-site-20261127a.tar.gz",
+   "package": "site/itsun",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "layer-2: body bytes re-encoded CRLF to LF so digest normalization can no longer split verifiers; seal display block rebuilt with verify recipe v2",
+   "rttp_address": "rttp://6c016c6e.site.iqa",
+   "sha256": "6c016c6ed670333488ff167f53615327ff9f6e88a8d1881dc85a613f69e46d0b",
+   "size": 38788,
+   "supersedes": "2026-10-30-myth-reseal",
+   "tarball_sha256": "ec91a0852e927307930d6641854f8d77b3782c1b0c93f4a22cc3f4c48e3d6a9f",
+   "tarball_size": 11047,
+   "url": "https://iqa.org/seal/itsun-site-20261127a.tar.gz",
+   "version": "2026-11-27-lf-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "0ec59801923411f1",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://11a64c6b87b3b1c9bae559a92cc6dd42.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "eed7fde19030035ce5f7ad2b7afdf577a9df0c5667fce9912f6783f5c82bbcac7d3a24cb70ac45fc8e88a0d09a5d977a29463d9e5c99bac855d85a08be741c00",
+    "ts": 1795782865,
+    "v": 1
+   },
+   "filename": "moloon-site-20261127a.tar.gz",
+   "package": "site/moloon",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "layer-2: body bytes re-encoded CRLF to LF so digest normalization can no longer split verifiers; seal display block rebuilt with verify recipe v2",
+   "rttp_address": "rttp://11a64c6b.site.iqa",
+   "sha256": "11a64c6b87b3b1c9bae559a92cc6dd42b1f23a1ca5da9930b79dc30e6ddfe071",
+   "size": 37828,
+   "supersedes": "2026-10-30-myth-seal",
+   "tarball_sha256": "8590fb33d4d3c842a8b147c44f604765710b2a2d90d8d2fe167e18196df41019",
+   "tarball_size": 10772,
+   "url": "https://iqa.org/seal/moloon-site-20261127a.tar.gz",
+   "version": "2026-11-27-lf-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "fab208725921ba47",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://cfb14b7b5b3eb1f88de862df668acc6d.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "b06585e64c75ee5c5d557d2f65f1d5d8717cce64ae2cade100d028a4d90a31c7121f006c272ceaaa2e7bdb7bf0bacd68a906177b29c3938716e63537d93ec708",
+    "ts": 1795783020,
+    "v": 1
+   },
+   "filename": "dioon-site-20261127a.tar.gz",
+   "package": "site/dioon",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "layer-2: body bytes re-encoded CRLF to LF so digest normalization can no longer split verifiers; seal display block rebuilt with verify recipe v2",
+   "rttp_address": "rttp://cfb14b7b.site.iqa",
+   "sha256": "cfb14b7b5b3eb1f88de862df668acc6d1db0c7a426d29a88ddd9265bac8f11f0",
+   "size": 37561,
+   "supersedes": "2026-10-30-myth-seal",
+   "tarball_sha256": "3cec1e0fbfcc5b47bb6598dc6ea436aa697cf3cecc34a617c420e777e72080ba",
+   "tarball_size": 10854,
+   "url": "https://iqa.org/seal/dioon-site-20261127a.tar.gz",
+   "version": "2026-11-27-lf-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "6370234c324eee49",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://4f5485a04659b29f6d7f8c1b6ab24a71.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "bd1cdb32d11a2f4ffd6b7a547e1102c8d54e8c912c0f7ba367d54d946a16614384aaab312754ef6034c3550747bb921af7dc8aa9a17a94a9beef83443b3add07",
+    "ts": 1795783180,
+    "v": 1
+   },
+   "filename": "picsi-site-20261127a.tar.gz",
+   "package": "site/picsi",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "layer-2: body bytes re-encoded CRLF to LF so digest normalization can no longer split verifiers; seal display block rebuilt with verify recipe v2",
+   "rttp_address": "rttp://4f5485a0.site.iqa",
+   "sha256": "4f5485a04659b29f6d7f8c1b6ab24a7194ce515e906f0b2eeeb5e467769ff1c1",
+   "size": 37808,
+   "supersedes": "2026-10-30-myth-reseal",
+   "tarball_sha256": "86be4af55ff44eacefa40ef776549e22226cd92b32142ff196cc3a03ae2ead98",
+   "tarball_size": 10733,
+   "url": "https://iqa.org/seal/picsi-site-20261127a.tar.gz",
+   "version": "2026-11-27-lf-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "156dac8eb68e34e3",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://ece77828b3e314273126160d0edca616.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "8e20b6ea23b5ce5e0e74c82922bbfc395d2c85589bd82d0edb92b52ea20107b99ec90bf00330a6b2dd4d3c6b6196636f5d3b50d491544b907b0f0b54b07e0e0e",
+    "ts": 1795783331,
+    "v": 1
+   },
+   "filename": "azuli-site-20261127a.tar.gz",
+   "package": "site/azuli",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "layer-2: body bytes re-encoded CRLF to LF so digest normalization can no longer split verifiers; seal display block rebuilt with verify recipe v2",
+   "rttp_address": "rttp://ece77828.site.iqa",
+   "sha256": "ece77828b3e314273126160d0edca616b1686b62321866da3f24e940273820da",
+   "size": 37025,
+   "supersedes": "2026-11-13-families-six",
+   "tarball_sha256": "ac5d95df1332a0a3601741f4ee799b364cbdb43a070317872e058bb80a102173",
+   "tarball_size": 10188,
+   "url": "https://iqa.org/seal/azuli-site-20261127a.tar.gz",
+   "version": "2026-11-27-lf-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "a8ac97971fa36a47",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://9a6e6592891b46f04ae1b7935f1315c6.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d7f3edcd1375540c65cbcd835c038000f6eacb57ca36e7af922872a195078d9abf1eb505b8cd6f79c8df346b80ccfae30c9f25bed8312231abc9b76ecf142d08",
+    "ts": 1795783967,
+    "v": 1
+   },
+   "filename": "aae-runner-site-20261127a.tar.gz",
+   "package": "site/aae-runner",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "layer-2: body bytes re-encoded CRLF to LF so digest normalization can no longer split verifiers; seal display block rebuilt with verify recipe v2",
+   "rttp_address": "rttp://9a6e6592.site.iqa",
+   "sha256": "9a6e6592891b46f04ae1b7935f1315c6858f421453d6c1e2334edb67bb90c732",
+   "size": 47517,
+   "supersedes": "2026-11-04-conformance-seal",
+   "tarball_sha256": "e59f905929afd0af1ef3fd52fb261b9cfbbde926ffb0c42e37d0aae2a73d2ecd",
+   "tarball_size": 13643,
+   "url": "https://iqa.org/seal/aae-runner-site-20261127a.tar.gz",
+   "version": "2026-11-27-lf-reseal"
+  },
+  {
+   "artifact_kind": "reliability-report",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "ee5fb977eeaa17f8",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://374d83c7c8b9fb0f6543e3f7fb132569.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d4f49c51e9eee1cd31552ac412d929c5abdd978301309012290e0a33070a4b0dc6ec8546fb6a1ad63f6ac83775ff691e9c25c978a1d81e096ac22614f5eb6803",
+    "ts": 1795884841,
+    "v": 1
+   },
+   "filename": "reliability-report-001-20261129a.tar.gz",
+   "organ_label": "reliability:reliability-report-001@2026-11-29-reliability-report-001",
+   "package": "reliability/reliability-report-001",
+   "registry": "iqa.org",
+   "rttp_address": "rttp://374d83c7.conformance.iqa",
+   "sha256": "374d83c7c8b9fb0f6543e3f7fb132569d928af70c5df9746aede1cc42f30e0be",
+   "size": 4035,
+   "url": "https://iqa.org/conformance/files/reliability-report-001-20261129a.tar.gz",
+   "version": "2026-11-29-reliability-report-001"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "1ce0128f72eb355f",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://63a574d41f243a326c4af2cddc1b0669.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "68c439a3708b67855b06a8c030532b58edf468869f88e4ef6e1c89e667e226687be09ef322bde920318ac58b1765b23d63ec26e342d7300c667b71098213380d",
+    "ts": 1795884841,
+    "v": 1
+   },
+   "filename": "reliability-report-001-site-20261129a.tar.gz",
+   "package": "site/reliability-report-001",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "first publication: reliability report 001 — third-party offline verification of production receipt 161 (nine fail-closed checks, VERIFIED, zero key material on the verifying host)",
+   "rttp_address": "rttp://63a574d4.site.iqa",
+   "sha256": "63a574d41f243a326c4af2cddc1b06690d6f4f4735810932cfdf883f1f7e99b5",
+   "size": 14778,
+   "tarball_sha256": "4a3c65ed0e926a0215e102491522131ab7e6a9f2858337b7d59ae01050e97548",
+   "tarball_size": 5711,
+   "url": "https://iqa.org/seal/reliability-report-001-site-20261129a.tar.gz",
+   "version": "2026-11-29-reliability-report-001-page"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "60b4696f240bc236",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://5a6e4b27c9b5fca8f8393c612abd9226.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "477dde88c536afb227c10e18b8ac96e0cf58b6b59f96b58b5cb07b3d40457c9ab49ec18c2308ba825f748fb624c8d40efef661e9804f909f438adc742f0cc80e",
+    "ts": 1795947424,
+    "v": 1
+   },
+   "filename": "vocabulary-site-20261129a.tar.gz",
+   "package": "site/vocabulary",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "first publication: public reading aid and provenance record for the closed refusal vocabulary (Section 8.1) — the set verbatim, the dated timeline from the four-questions post through the third-party registrations and reuses, and the conformance vector families",
+   "rttp_address": "rttp://5a6e4b27.site.iqa",
+   "sha256": "5a6e4b27c9b5fca8f8393c612abd9226f3eb2cd9a4e6afb9d343c89e18509f3c",
+   "size": 40648,
+   "tarball_sha256": "77c485e7c857d0d645260454a65c0433a655ea0b75361e56393326b409839de2",
+   "tarball_size": 10821,
+   "url": "https://iqa.org/seal/vocabulary-site-20261129a.tar.gz",
+   "version": "2026-11-29-vocabulary-page"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "26cdad4f356cad31",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://7e999a1172077f605809c734c77aeb27.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "318396dde6a8eb995d558350bf895cc16b1ffd44e43119e628805b40a2194ff60686e86fe4f6d9697d18d1d36c3e11c24960e28d3fb308979c9b5be62e43690f",
+    "ts": 1795947571,
+    "v": 1
+   },
+   "filename": "vocabulary-attribution-site-20261129a.tar.gz",
+   "package": "site/vocabulary-attribution",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "first publication of the named (unlisted) edition of the vocabulary provenance page — full attribution with the eight named counterparts; the public page stays partially anonymized by owner ruling and this edition is archived via Wayback without navigation, sitemap or inbound links",
+   "rttp_address": "rttp://7e999a11.site.iqa",
+   "sha256": "7e999a1172077f605809c734c77aeb275e7b536a511cce07a1d7f71aa7a9cff5",
+   "size": 40789,
+   "tarball_sha256": "31e2e1fa921f4b801b0bff38de5b5d742c2aa606b1407c07ee71c3512a8dd974",
+   "tarball_size": 10896,
+   "url": "https://iqa.org/seal/vocabulary-attribution-site-20261129a.tar.gz",
+   "version": "2026-11-29-vocabulary-attribution-page"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "4c1628d9eacaec1b",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://24338f4dd1cf82bb2f7bc521f1c378fb.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "9817bd322b94152159a92f23c09aebf62815249befee716fb04447000fe1e2140d2f179c0442e5402266788cc8c1d4c440784b9fa74f1dfe45c7f7ea92813302",
+    "ts": 1795947707,
+    "v": 1
+   },
+   "filename": "brief-site-20261129a.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Public record gains the vocabulary reading-aid entry, pinned at the top of the log (2026-11-29): the closed five-value set of draft section 8.1 gets its public page — the set verbatim, the dated provenance timeline, the conformance vector families",
+   "rttp_address": "rttp://24338f4d.site.iqa",
+   "sha256": "24338f4dd1cf82bb2f7bc521f1c378fbd32c7cf08d56bf37b570b3af9d5f4349",
+   "size": 146852,
+   "supersedes": "2026-11-27-lf-reseal",
+   "tarball_sha256": "feef371be60bf4cd61e1f954f3fd33085164cf3f2ed3b7dc34e4739e003f514b",
+   "tarball_size": 36063,
+   "url": "https://iqa.org/seal/brief-site-20261129a.tar.gz",
+   "version": "2026-11-29-brief-vocabulary-entry"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "ac1a16e75bcc4347",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://9f446f224370710bf50e54df02e5b108.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "3f3f72ab388a01dab5ec4c58f1417a10a001ec15549bf7e9e9879c3f4729966aa228e4dc94f56b2e8a6269f1ff7d61266cdf1ff1c75ab69e1b1a4471ccc0d70f",
+    "ts": 1796129316,
+    "v": 1
+   },
+   "filename": "brief-site-20261201a.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Public record gains the AE-128 registry entry, pinned at the top of the log (2026-12-01): the attestation envelope that seals every receipt and artifact on this site is now a registered predicate in the probityai registry - our candidate filing (#585) confirmed by the maintainer on 2026-11-25, merged via PR #756 on 2026-12-01, anchored to revision 03 with the section 8.1 anchor sentence unchanged",
+   "rttp_address": "rttp://9f446f22.site.iqa",
+   "sha256": "9f446f224370710bf50e54df02e5b1084097d5823bc5a9a5042d221b2d91696e",
+   "size": 147780,
+   "supersedes": "2026-11-29-brief-vocabulary-entry",
+   "tarball_sha256": "f70f982dc903fb9b53b4b5622f5e5a2b3548f20715e019ce2e4d18c41f6c91a3",
+   "tarball_size": 36223,
+   "url": "https://iqa.org/seal/brief-site-20261201a.tar.gz",
+   "version": "2026-12-01-brief-ae128-registered"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "ef3c3f5ff22dbedc",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://b69f5dae96075c638c5f284f3638be64.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "57c1ab6e67e67d45819c1caaa4f9b69f432e33265087e32769c8d3cfdc7bc0d47df7f2d5bd6d2715feee4368e253e122d84affbda7a7653906138b126aeac80c",
+    "ts": 1796129494,
+    "v": 1
+   },
+   "filename": "factsheet-site-20261201a.tar.gz",
+   "package": "site/factsheet",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "factsheet refresh: the AE-128 attestation envelope is now a registered predicate (predicate/v1/attestation-envelope, merged 2026-12-01 via PR #756, anchored to revision 03 with the section 8.1 anchor sentence unchanged), the candidate row updated and its evidence link corrected to the probityai repository, a new predicate-registered row added after the #544 precedent, the ledger row and facts-verified dates bumped to 2026-12-01, organ seals 67 -> 68 (live-checked)",
+   "rttp_address": "rttp://b69f5dae.site.iqa",
+   "sha256": "b69f5dae96075c638c5f284f3638be648bb79ddcadee96c3fe9ea495a729597d",
+   "size": 43150,
+   "supersedes": "2026-11-25-factsheet-refresh",
+   "tarball_sha256": "56f6ccd1a0699c382d752678603ec9aa94e5df4be5ab38e621ac9531a80f3b05",
+   "tarball_size": 12485,
+   "url": "https://iqa.org/seal/factsheet-site-20261201a.tar.gz",
+   "version": "2026-12-01-factsheet-ae128-registered"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "2502f0e3c16fdafe",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://7ca210bbb76953ea8df5d302f07c6014.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "a86998c037511f9928824202dd408fcc32d3b8a6d1d23d257066ed417ee87a8df951bf245c3f7148540a08e82369403a9e166e93116c62e898064d379b684704",
+    "ts": 1796132747,
+    "v": 1
+   },
+   "filename": "vocabulary-site-20261201a.tar.gz",
+   "package": "site/vocabulary",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "anonymize the third-party project name in the provenance table: the reuse rows describe the project and its hardening announcement instead of naming it, and the quoted attribution line keeps its ellipsis with the name omitted; links to the public wall posts are unchanged, so every row remains independently checkable",
+   "rttp_address": "rttp://7ca210bb.site.iqa",
+   "sha256": "7ca210bbb76953ea8df5d302f07c601454c12813b1bea2a392696ff8e7650184",
+   "size": 40662,
+   "supersedes": "2026-11-29-vocabulary-page",
+   "tarball_sha256": "9c6623da891e9ec7220bb1261f7819c03a2c3087215dbc05de2997ffc3a31a92",
+   "tarball_size": 10821,
+   "url": "https://iqa.org/seal/vocabulary-site-20261201a.tar.gz",
+   "version": "2026-12-01-vocabulary-anonymous-reuse"
+  },
+  {
+   "artifact_kind": "reliability-report",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "6bde7f6066954a61",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://8b26799f0141153aadff5192a462b053.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "6b095da1cb76f806b27d8a10b07cd7d270cc7833b0c0f60f41d0b391910d967a7aa60e6e7be80366a6b1cbaaae9c2b57b270f99ea59a4e0f12028a800d917504",
+    "ts": 1796202163,
+    "v": 1
+   },
+   "filename": "reliability-report-002-20261202a.tar.gz",
+   "organ_label": "reliability:reliability-report-002@2026-12-02-reliability-report-002",
+   "package": "reliability/reliability-report-002",
+   "registry": "iqa.org",
+   "rttp_address": "rttp://8b26799f.conformance.iqa",
+   "sha256": "8b26799f0141153aadff5192a462b0539954a910bb9a5d41db6bc5385917e2b9",
+   "size": 4548,
+   "url": "https://iqa.org/conformance/files/reliability-report-002-20261202a.tar.gz",
+   "version": "2026-12-02-reliability-report-002"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "c575d3e34a03e4f7",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://d56d6b4aa3b7642b287902d29fa5a1dd.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "09153a4ab1ffc7a7ab97ebbd05707ccdd711e7691b8a670109f97edec1a03dc7f62daaf37b3934a0bc2615328cbac039502ed52c2e27f58783580b8e8df1650b",
+    "ts": 1796202163,
+    "v": 1
+   },
+   "filename": "reliability-report-002-site-20261202a.tar.gz",
+   "package": "site/reliability-report-002",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "first publication: reliability report 002 — current-state acceptance of the 21-field signing domain, signed card AID, identity split, and frozen public loss-ledger snapshot",
+   "rttp_address": "rttp://d56d6b4a.site.iqa",
+   "sha256": "d56d6b4aa3b7642b287902d29fa5a1dd1e0f10de57d62dbce37d466ef7feba07",
+   "size": 16402,
+   "tarball_sha256": "7b227c5274a30f649a5646118c0670a13966acd2021054943666263b435e65bc",
+   "tarball_size": 6250,
+   "url": "https://iqa.org/seal/reliability-report-002-site-20261202a.tar.gz",
+   "version": "2026-12-02-reliability-report-002-page"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "9eadd2db2dd55d10",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://d6bb3f3fbb3994b55a0bbcd4981fcbd1.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "e0b68057df24edde268c54a2d60953cf8b8b205ee5e301f3844df076885247f3b1f9580a7673c0e01dbffa7b2b41d8d60706f5d0c535868b542e768707618d0a",
+    "ts": 1796468944,
+    "v": 1
+   },
+   "filename": "aicent-compute-site-20261205a.tar.gz",
+   "package": "site/aicent-compute",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "owner-approved redesign: docs-style fixed header/footer, hero CTAs, proof/mechanics/terms sections, role-specific login/register and docs entries, Matomo siteId 51, dual-pillar favicon",
+   "rttp_address": "rttp://d6bb3f3f.site.iqa",
+   "sha256": "d6bb3f3fbb3994b55a0bbcd4981fcbd1810dabdd111cd8123d3dd746d2e357fe",
+   "size": 37030,
+   "supersedes": "2026-11-27-lf-reseal",
+   "tarball_sha256": "b5372b54a53254fc1d64b9d6151a047e23f8a8c2038b6afc78074854e4cfe64a",
+   "tarball_size": 10864,
+   "url": "https://iqa.org/seal/aicent-compute-site-20261205a.tar.gz",
+   "version": "2026-12-05-compute-redesign"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "15fed6e2c9ae457f",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://205e34b83b146ee9df9d5c250bd8f621.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "4ccfd3e6b6b9a3e345246d8b8e1448e69629a7072d057382c4546bb52bf50d6bdc919bc45a402e52f909857f114e0ae41384c6e76dd5b57ca15c3941eff1c00d",
+    "ts": 1796469366,
+    "v": 1
+   },
+   "filename": "aicent-compute-site-20261205b.tar.gz",
+   "package": "site/aicent-compute",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "owner-caught leak: LOCAL PREVIEW / NOT DEPLOYED banner was left in the deployed page; remove from live page only, all approved W18 content otherwise unchanged",
+   "rttp_address": "rttp://205e34b8.site.iqa",
+   "sha256": "205e34b83b146ee9df9d5c250bd8f6218167ece55cf14d17873d67d2d01e2f92",
+   "size": 36796,
+   "supersedes": "2026-12-05-compute-redesign",
+   "tarball_sha256": "c8a99b5caa530215443abf0c0932e21e640da1a41a9665f82a784f04a54c8303",
+   "tarball_size": 10785,
+   "url": "https://iqa.org/seal/aicent-compute-site-20261205b.tar.gz",
+   "version": "2026-12-05-compute-no-preview-banner"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "987ca1293dabf76e",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://da57c3f50590edac9011b03f734cce18.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "7becd36f4e0786ecad94c38c38e0d03e5fcce965514e441edef2b54c2f17d1cb7ae46a4ee3fb209cea350ad501286d1365e115cba19b06c3425374376912b307",
+    "ts": 1796642518,
+    "v": 1
+   },
+   "filename": "brief-site-20261207a.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Public record gains five dated rows documenting the dual-pillar protocols' commercial deployment at Aicent Compute Floor: the 2026-12-01 starred start of the commercial project (1 December 2026 as start date), receipt machine-readability and the public offline verification path (12-03), the organ-stamped invoice chain and the full chain closing on a third-party machine (12-04), and production scale at 13,591 distinct requests over 27 November - 7 December 2026 (12-07). Header refreshed to Status as of 7 December 2026; IANA wording normalised from registered to listed as Provisional (CRI 27/28); not-a-product line reframed as a landing case. No invoice link is published: invoice print stays buyer-once and private.",
+   "rttp_address": "rttp://da57c3f5.site.iqa",
+   "sha256": "da57c3f50590edac9011b03f734cce184542bb275e3ba7c9fbc208c4bf78eb29",
+   "size": 153750,
+   "supersedes": "2026-12-01-brief-ae128-registered",
+   "tarball_sha256": "bc85a106f3ce86f125e893d9764fc94e3e078b5812b7256e122a09fc50ebd38b",
+   "tarball_size": 37659,
+   "url": "https://iqa.org/seal/brief-site-20261207a.tar.gz",
+   "version": "2026-12-07-brief-dual-pillar-commercial-landing"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "91af5bcdffdc9bc6",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://ef8721c0391ba66ed586fe1a23d39323.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "3ad7612971bc30facbf0a024b73a0e34a43f05d858a235bc9ba34624e21f4a885bf18fe70de1cdaec80de80f6bc0d72fe272a88515f1f1662bcb2bfe02b4140f",
+    "ts": 1796907491,
+    "v": 1
+   },
+   "filename": "brief-site-20261210a.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Public record gains two dated rows: Paraphern independent self-tests + receipt-interchange mapping v0.2 (issue #1 closed as completed); the frozen sealed-verdict fixture demonstrating expired leases as fail-closed. All prior rows and month tabs untouched.",
+   "rttp_address": "rttp://ef8721c0.site.iqa",
+   "sha256": "ef8721c0391ba66ed586fe1a23d393230b2a66dbfd8e266fbded27b697ee239a",
+   "size": 154842,
+   "supersedes": "2026-12-07-brief-dual-pillar-commercial-landing",
+   "tarball_sha256": "8ea776281cc9813a5fe6fe9da87959d81a27ccccb016276b421c7b9a31cdf8f6",
+   "tarball_size": 37935,
+   "url": "https://iqa.org/seal/brief-site-20261210a.tar.gz",
+   "version": "2026-12-10a-brief-interchange-v02"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "6776374b94b3e65e",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://2a331d5fe11a1c228dd9c5d7dc7d00dd.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "dc193debb12a8eebad1a643c26c0b3e8ece7ccde670b01fc36910b8dd0cbf7b20d7a0cdd8f6e3a7de41be377899a2257c7b04f1ac7fd6d0f9b16018f3953f10d",
+    "ts": 1797011950,
+    "v": 1
+   },
+   "filename": "brief-site-20261212a.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Public record gains one dated row: staged internal beta of the Aicent Compute Floor opens to buyers and card suppliers, with registration / playground / buyer docs / Aicent Compute / sealed open-beta article as evidence. All prior rows and month tabs untouched.",
+   "rttp_address": "rttp://2a331d5f.site.iqa",
+   "sha256": "2a331d5fe11a1c228dd9c5d7dc7d00ddcdfb27f59fa24ae3d1f361b7f5c7829f",
+   "size": 156449,
+   "supersedes": "2026-12-10a-brief-interchange-v02",
+   "tarball_sha256": "6ef30e3d1d15729581748bbc6f364f5214b836b3c5b02c139b1ebbfa3e486883",
+   "tarball_size": 38263,
+   "url": "https://iqa.org/seal/brief-site-20261212a.tar.gz",
+   "version": "2026-12-12a-brief-open-internal-beta"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "722a3112cb59d527",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://0e04627c8d772c9acad535a282fe1bb1.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "cfb39804b0975dc561c9256db6c102dcb97ef6c9f18b93fffe59b28658741fde258cb0079ea2be1dda6f0600777f516a594f11af82849dc6cbf99a20935dfa02",
+    "ts": 1797012684,
+    "v": 1
+   },
+   "filename": "aicent-compute-site-20261212a.tar.gz",
+   "package": "site/aicent-compute",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Terms & scale figures aligned to full production DB 2026-12-12 02:08 CST (139,293 completed / 139,252 stamped / 139,020 ledger / 143,660 distinct requests) with honest conditions: figures include repeated stress waves and are throughput, not independent paying customers; 2026-12-05 figures retained in prior seal record.",
+   "rttp_address": "rttp://0e04627c.site.iqa",
+   "sha256": "0e04627c8d772c9acad535a282fe1bb1c25567d864a4345d646d63f3f66e95eb",
+   "size": 35150,
+   "supersedes": "2026-12-05-compute-no-preview-banner",
+   "tarball_sha256": "2351120777b95a23667df4722844c6f08dbd56c5dc228b84860c17d3c2e1c952",
+   "tarball_size": 10220,
+   "url": "https://iqa.org/seal/aicent-compute-site-20261212a.tar.gz",
+   "version": "2026-12-12-compute-full-volume-honest-conditions"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "da278a09da7550d2",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://7e93a3bd0bc06cdfe2c7865f6ff1c9cb.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "5d56c54c24ac53a0ebc1352a18439da441b46b67399d5ed15fef40ad6cbd1a21d2769c3912c923fd09e46716fc1bf55abb637ba58f301fab02e9961e70c76b07",
+    "ts": 1797020171,
+    "v": 1
+   },
+   "filename": "aicent-compute-site-20261212b.tar.gz",
+   "package": "site/aicent-compute",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Section 05 Proof gains one paragraph linking a redacted real invoice (INV-000002 PDF) as a sample of the settlement spine; access key and organ fingerprint/digest masked. No figures or prior rows changed.",
+   "rttp_address": "rttp://7e93a3bd.site.iqa",
+   "sha256": "7e93a3bd0bc06cdfe2c7865f6ff1c9cb83fa26d341fa4f2f509436ed0fcefd5c",
+   "size": 35710,
+   "supersedes": "2026-12-12-compute-full-volume-honest-conditions",
+   "tarball_sha256": "67959969e7e37c6d8a0c9d6c06e0ae2a0d78de089b6a00b30953c7d8a2a3e0be",
+   "tarball_size": 10452,
+   "url": "https://iqa.org/seal/aicent-compute-site-20261212b.tar.gz",
+   "version": "2026-12-12-compute-redacted-invoice-sample"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "326c616951c68cc6",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://55e9b20280c89fe197bb46bdcc828a63.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "cdedca532a1bccf057bb437ca42587042456e41b5a8b02afabb03c0868d2e8ce746b88866ca897e5f1644460b76a4f4835c16b607244845071d0398286678804",
+    "ts": 1797021144,
+    "v": 1
+   },
+   "filename": "aicent-compute-site-20261212c.tar.gz",
+   "package": "site/aicent-compute",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "IANA status wording aligned to the registry and the rest of the estate: Provisional only; the self-added \"under review\" qualifier removed as redundant and inconsistent. No other content changed.",
+   "rttp_address": "rttp://55e9b202.site.iqa",
+   "sha256": "55e9b20280c89fe197bb46bdcc828a633652e4f3a2fa903dc1315f316fcba0f5",
+   "size": 35688,
+   "supersedes": "2026-12-12-compute-redacted-invoice-sample",
+   "tarball_sha256": "eae11d79ba2bf1124becff138a5cca77e012eb0aff9239003383a351fef074f0",
+   "tarball_size": 10439,
+   "url": "https://iqa.org/seal/aicent-compute-site-20261212c.tar.gz",
+   "version": "2026-12-12-compute-iana-status-provisional-only"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "44c0a15242fa1e7f",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://b727dc8999fc9798af72671d21bccecb.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "44b3154f44f0d6232e7cb51f2868cdcad3ccbbebbc1e05ed7c569bf811b517cd1a5c3af1c76fc7eba7105a60b4b1ec72a606a49d03820d38b8f6726977bdfa09",
+    "ts": 1797021974,
+    "v": 1
+   },
+   "filename": "aicent-compute-site-20261212d.tar.gz",
+   "package": "site/aicent-compute",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Google Search Console site-verification meta added to <head> after <title> (functional third-party tag, owner requested for indexing). No visible content changed.",
+   "rttp_address": "rttp://b727dc89.site.iqa",
+   "sha256": "b727dc8999fc9798af72671d21bccecbdaf24cff7026bcda139d157cb2deaca8",
+   "size": 35783,
+   "supersedes": "2026-12-12-compute-iana-status-provisional-only",
+   "tarball_sha256": "d65c96b5f3512c0c091052ce96c01c7fe00ee3e060faa4919646f2be9fa0b4ef",
+   "tarball_size": 10499,
+   "url": "https://iqa.org/seal/aicent-compute-site-20261212d.tar.gz",
+   "version": "2026-12-12-compute-google-verification-meta"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "be393e501693a6e6",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://a20e26b5d8ccbc108b7af711d8c69d6c.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "e565049c7c30baa541a6e629a3beef2ae4b57938fafdb14a4dae7842a2e7dd0a8341fb8a65d75021220ffeb09e04c7b440c671466e3a30e4f0286ed430849502",
+    "ts": 1797024509,
+    "v": 1
+   },
+   "filename": "aicent-compute-site-20261212e.tar.gz",
+   "package": "site/aicent-compute",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Nav parity with the compute estate: VERIFY added between COMPUTE and PLAYGROUND. No other content changed.",
+   "rttp_address": "rttp://a20e26b5.site.iqa",
+   "sha256": "a20e26b5d8ccbc108b7af711d8c69d6c7a1ac734554274c67f6c8d14bc690a28",
+   "size": 35838,
+   "supersedes": "2026-12-12-compute-google-verification-meta",
+   "tarball_sha256": "4e5d281ba8f325fad554191df0a3d13b98511412247b0913d9b3d97a434a55f5",
+   "tarball_size": 10510,
+   "url": "https://iqa.org/seal/aicent-compute-site-20261212e.tar.gz",
+   "version": "2026-12-12-compute-nav-verify"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "3ce365bc36525515",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://3732cf2963041c483c24e9d69fda067b.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "cd92af67f360b4fa7250c868f24d0424a4a41efbff9f391648ff2995b4a51b8b2b3cc89dcfb310f6e497a483cc5d53c38c650a905f2c7074bb38d20e5cc2de06",
+    "ts": 1797244698,
+    "v": 1
+   },
+   "filename": "brief-site-20261214a.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Public record gains three dated rows: the verification kit published as public repository Aicent-Stack/compute with tagged release v0.1.0 and installers v0.3.0 (two SKUs) plus the verify landing page; Paraphern independent replay of the frozen fixture (22/22, tamper controls, Case C scoped agreement, label suggestion adopted same day); roy-tong issue #2 field-by-field OVO comparison with mapping v0.2 (open). All prior rows and month tabs untouched; auto-date stamp untouched.",
+   "rttp_address": "rttp://3732cf29.site.iqa",
+   "sha256": "3732cf2963041c483c24e9d69fda067b2c36a7bca83d61b60ad51b25a50d5773",
+   "size": 160758,
+   "supersedes": "2026-12-12a-brief-open-internal-beta",
+   "tarball_sha256": "b207a0a1d6512c5a99e7795dc4d863e38789363323c10858be57ebf9f0381474",
+   "tarball_size": 39199,
+   "url": "https://iqa.org/seal/brief-site-20261214a.tar.gz",
+   "version": "2026-12-14a-brief-interchange-engagements"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "2350e9dee61c5f00",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://4f918c585e00013212d9fce057de08de.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "376ca5107020fb45a19babe78c214c955cd6ff1a9c8bd543927f3d833259c80fb70207dc2aeedcb55a7909068076e03f96a1b637638741251eb268ca3926d706",
+    "ts": 1797332899,
+    "v": 1
+   },
+   "filename": "aicent-compute-site-20261215a.tar.gz",
+   "package": "site/aicent-compute",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Owner-approved platform-claim widening: H1 Every cluster, put to work; spectrum subtitle and supply board; supplier paragraph and contact stages line; See-the-proof CTA now targets the verify walkthrough. No numbers or measurement conditions changed.",
+   "rttp_address": "rttp://4f918c58.site.iqa",
+   "sha256": "4f918c585e00013212d9fce057de08de924d46c01be2eda14c8619f2610b3dbb",
+   "size": 36030,
+   "supersedes": "2026-12-12-compute-nav-verify",
+   "tarball_sha256": "ad30c8fbcc637a8288c36d8cf209ee289ba9bfb3d3fd2e5142f540cc4dd15983",
+   "tarball_size": 10541,
+   "url": "https://iqa.org/seal/aicent-compute-site-20261215a.tar.gz",
+   "version": "2026-12-15-compute-wide-narrative"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "canonical_url": "https://compute.aicent.com/",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "a8d55f864cf1213b",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://b9c56f923d56032e36d7eae1601925f8.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "1fd165225a454016a901f1e3059f5eb1481ebf23a363793402c96b125943cfa48023754b146ee7df08fa11e04628fb2f71091e3fdb5ea5564e9fbb1f37fe440d",
+    "ts": 1797337634,
+    "v": 1
+   },
+   "filename": "aicent-compute-site-20261215b.tar.gz",
+   "package": "site/aicent-compute",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "compute.aicent.com/ becomes the canonical home URL: og:url, canonical, site-brand and nav COMPUTE links updated in-digest; seal display verification instructions synced; aicent.com/compute/ now 301s here.",
+   "rttp_address": "rttp://b9c56f92.site.iqa",
+   "sha256": "b9c56f923d56032e36d7eae1601925f8b1c15eaec0255ad3f70f65041e28a291",
+   "size": 36030,
+   "supersedes": "2026-12-15-wide-narrative",
+   "tarball_sha256": "0440bd35907f1b401eb9c8b11615342a044e51fe82afa94a1dc1eaa4fcd8da86",
+   "tarball_size": 10530,
+   "url": "https://iqa.org/seal/aicent-compute-site-20261215b.tar.gz",
+   "version": "2026-12-15-subdomain-home"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "canonical_url": "https://compute.aicent.com/",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "746f8130682307cb",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://5599eef3a0add60956fa5bfee9d773bf.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "c130579ad8cffa1e454b67838b9dff2ff246dfc875ad9ab30bec43f04bb06c0f423d7bef36ff86c975991802d0da407838c16687d8437d7e58226a1c49f93702",
+    "ts": 1797341155,
+    "v": 1
+   },
+   "filename": "aicent-compute-site-20261215c.tar.gz",
+   "package": "site/aicent-compute",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "By-application onboarding made explicit in the Contact section: manual registration review, manual prepaid credits, no self-service activation (owner 2026-12-15: the practice already exists; the page now says it).",
+   "rttp_address": "rttp://5599eef3.site.iqa",
+   "sha256": "5599eef3a0add60956fa5bfee9d773bfce430412856f23974cce757c4777f3ad",
+   "size": 36195,
+   "supersedes": "2026-12-15-subdomain-home",
+   "tarball_sha256": "1f34b1ff4eb17de25b8801a611b3c60fa74434cebac00ee45468414ab1ecdc0b",
+   "tarball_size": 10603,
+   "url": "https://iqa.org/seal/aicent-compute-site-20261215c.tar.gz",
+   "version": "2026-12-15-by-application-explicit"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
- "tool": "dogfood slice 4 + iqa-mcp 0.1.0 wave + conformance archive wave (rev c supersedes rev b: exit-status fix + executed oracle-inputs guard, report numbers unchanged; rev b supersedes rev a; 2026-10-26-rev3 is the revision-3 cut: one runner, two revisions, two recorded outputs) | 2026-10-29 site-freeze wave: epoekie.com (back-seal) + aicent.com (first seal), myth pages frozen; page digest excludes the seal display block; tarball = full deployment unit | 2026-10-29 site-freeze wave: epoekie.com (back-seal) + aicent.com (first seal), myth pages frozen; page digest excludes the seal display block; tarball = full deployment unit | 2026-10-30 site-freeze wave 2: 12 myth recast sites (rpki zcmk gtiot aicent-net bewho cmtn sascar itsun moloon dioon picsi maxcap) frozen on go-live; page digest excludes the seal display block; tarball = deployment unit (index.html + fonts.css + fonts/) | 2026-10-30 myth reseal wave: 7 registered-trademark sites (gtiot itsun sascar picsi maxcap bewho epoekie) re-sealed after applying (R) marking to all visible brand mentions; prior seals retained as history (append-only) | 2026-10-30 site-freeze: iqa.org/brief first seal (3 timeline entries + classification alignment + date roll); page digest excludes the seal display block; sealline v2: both scheme addresses resolve via rttp.com/open/ and iqa.org/open/; tarball = index.html only | 2026-10-31 brief reseal: October-summary entry pinned atop the public record (wall post 0124 + companion 0125 + blog EN/ZH) and first-screen date rolled to 31 October; supersedes 2026-10-30-brief-seal; prior record and tarball remain online (append-only) | 2026-11-01 ISE wave: draft -02 sealed (txt, 40 pages, 97594B) + sealed archive tarball of the three official renderings (100216B) + iqa.org/brief reseal (I-D row rolled to -02, public record entry 2026-11-01, dates rolled to 1 November); supersedes 2026-10-31-brief-reseal; prior record and tarball remain online (append-only) | 2026-11-02 canonical URI freeze: rttp.com/URI and iqa.org/URI sealed after sync to draft-li-rttp-iqa-addressing-02 (S4/5 cross-refs, S4.5.4 no-lookup, S2 standing wording); page digest excludes the seal display block; tarball = index.html | 2026-11-02 footer deroll: 27 scheme pages drop the hard-coded Internet-Draft publish date (revision-proof footer, ID line moved to last); rttp-URI / iqa-URI / brief resealed (append-only, supersedes prior records) | 2026-11-02 not-when align: iqa-URI FAQ sentence gains the -02 clause \"and not when\" (draft-li-rttp-iqa-addressing-02 Section 4.4); demo and site home edited in place (unsealed); page resealed (append-only, supersedes prior record) | 2026-11-02 whitepaper v0.7: aligned with draft-li-rttp-iqa-addressing-02 (-01 refs -> -02, page/date updated, fragile line-number cite dropped, \"and not when\" clause added x2, registry index switched to versionless datatracker series URL); page first-sealed | 2026-11-04 conformance seal wave: lra-runner rev2/rev3 + aae-runner report pages and aicent-grant-ref + aicent-lease-boundary family pages site-freeze sealed (page digest excludes the seal display block; tarball = index.html; RTTP side bundle resynced to identical bytes) | 2026-11-04 full dogfood audit: 80/80 bundle envelopes + 80/80 live artifacts + 87/87 blog envelopes verified; registry itself sealed as this record | 2026-11-04 brief reseal: seven public-record rows (two PR merges, two third-party touchpoints, AAE independent run, full audit) + stamp to 2026-11-04; supersedes site/brief@2026-11-02-footer-deroll (append-only) | 2026-11-05 brief reseal: two public-record rows pinned atop (five records filed on the ProbityAI issue channel #453; PR #215 AAE interop record merged, Mode A) and the first-screen stamp converted to a table-driven auto-date with static fallback; supersedes site/brief@2026-11-04-brief-reseal (append-only) | 2026-11-05b brief reseal: IANA row pinned atop the public record (both CRI 27/28 registry references now cite the -02 draft; no-notice-for-version-bumps policy recorded); supersedes site/brief@2026-11-05-brief-reseal (append-only) | 2026-11-07 lab door seal: azuli.com (the conformance lab public door, lapis blue) frozen on go-live; page digest excludes the seal display block; tarball = deployment unit (index.html + fonts.css + favicon.svg + fonts/) | 2026-11-07 azuli reseal: hero enriched, append-only (b tarball supersedes a) | 2026-11-07 azuli third-party cut: footer family links & member-site claim removed, append-only (c tarball supersedes b) | 2026-11-07 azuli contact line: info@azuli.com added, append-only (d tarball supersedes c) | 2026-11-08 brief reseal: four entries pinned atop the public record (the refusal-reason-priority registry entry; the maintainer review accepting the priority-order claim; the corpus formalized upstream with provenance credit; the first third-party candidate on the lease-boundary family) and first-screen date rolled to 8 November; supersedes 2026-11-05b-brief-reseal; prior record and tarball remain online (append-only) | 2026-11-08 family suite reference: both family pages (aicent-grant-ref, aicent-lease-boundary) note that refusal-priority cases written from each family were merged into the agent-evidence-vectors refusal-reason-priority corpus (PR #483, 33 members, provenance credited); supersedes 2026-11-04-conformance-seal; prior records and tarballs remain online (append-only) | 2026-11-08 icam run: independent (non-author-produced) runner over the icam-temporal-derivation candidate (lab PR #218 head 72a0f72, pre-merge); 24/24 vectors agree, 6/6 independent mutation battery killed, isolated rerun exit 0, byte replay identical | 2026-11-08 icam wave: the lease-boundary family page notes the independent run of its first third-party extension (lab PR #218, pre-merge) and the brief pins the run record; report page at /conformance/icam-runner/; supersedes noted per record; prior tarballs remain online (append-only) | 2026-11-08 azuli public brand: operator disclosure + AZULI.COM copyright, append-only (a 20261108 tarball supersedes contact-line) | 2026-11-08 factsheet first seal: zero content changes, SEAL display block inserted before </body> (strip restores original byte-exact), tarball hosted at iqa.org/seal/ | 2026-11-09 V1.3.2 release wave: six 1.3.2 artifacts sealed (PyPI/npm/crates) + five site pages resealed, append-only with supersedes chains preserved | 2026-11-09 v132-fix: rttp-URI resealed (JS/badge/pane repair), append-only (b tarball supersedes v132-release) | 2026-11-09 wp-v07: iqa-URI/brief/rttp-URI resealed (footer whitepaper label unified to v0.7), append-only | 2026-11-09 fam18: six family pages upgraded to the full recorded-run report format and sealed (family_runner run 125/125 cases agree, 94/94 mutants killed), append-only | 2026-11-09 fam18b: six family pages resealed (append-only, supersedes fam18) after display fixes (mutation-table column width, Organ AID wrapping) and the one-artifact-two-addresses card block added to the page foot | 2026-11-09 fam18b: six family pages resealed (append-only, supersedes fam18) after display fixes (mutation-table column width, Organ AID wrapping) and the one-artifact-two-addresses card block added to the page foot | 2026-11-09 fam18d: six family pages resealed (append-only, supersedes fam18c) after the lab filing wave -- PRs #221-224 opened for the four new families and the two merged families still carried stale \"lab filing pending\" text; sub rows and canonical notes updated to the true lab state, four CANDIDATE.md downloads refreshed to repo 42f2a04 | 2026-11-09 brief-lab-filings: brief resealed (append-only, supersedes wp-v07) after four public-record entries for lab PRs #221-224; downloads and attestations display pages updated with the four family rows in the same wave | 2026-11-09 icam merged-run: complete independent rerun of icam-temporal-derivation against the merged lab mainline (PR #218 merged at 3c36e95) recorded as interop/rttp-iqa-icam-temporal-derivation-3c36e95 in the operator repository -- the 2026-11-08-icam-run record (pre-merge head 72a0f72) is untouched; append-only | 2026-11-09 icam merged-run page: /conformance/icam-runner/ gained the merged-mainline re-run section (append-only) and was resealed; supersedes 2026-11-08-strip-position-fix | 2026-11-09 icam pr-number page: /conformance/icam-runner/ merged-mainline section now cites lab interop PR #225; resealed (supersedes 2026-11-09-icam-merged-run-page) | 2026-11-13 site-freeze wave 3: maxcap/core + cmtn/hosting subpages first seal + mcp.iqa.org hosted-endpoint page first seal; page digest excludes the seal display block; sealline v2 resolver links | 2026-11-13 wave 4: maxcap/core + cmtn/hosting promoted to site homepages (previous myth homepages retired), mcp.iqa.org footer commercial link retargeted to maxcap.com root; sealline forced single line on desktop (display block, digest-excluded) | 2026-11-13 wave4b: sealline centering fix (margin-left !important beats inline margin shorthand); display-only, page digests unchanged, tarballs rebuilt in place | 2026-11-13: brief Public record topped with mcp.iqa.org launch, maintenance-window notice and lab PR #225 | 2026-11-13b: brief precision amendment on restoration timing (b-wave) | 2026-11-13 azuli families-six: FAMILY 03-06 cards + shelf copy Two->Six + sealline nowrap fix, append-only (a 20261113 tarball supersedes public-brand) | 2026-11-14 fam18e: six family pages resealed (append-only, supersedes fam18d) after the PR #221 review wave -- AE-N12/AE-N13 valid-MAC parser-isolated variants added to the ae128 family, recorded run regenerated (127/127 cases, 94/94 mutants, repo 8088cbb, CI replay run 43488086178), CANDIDATE.md runner links repaired on all six families, hub card synced | 2026-11-14 icam #225: scoring-fix re-run -- mutation battery scored per rule (wire-gate killed by exactly TD-W02/TD-W04), run relabeled author-produced Mode B, records regenerated (24/24 agree, 6/6 killed, exit 0), third sealed artifact icam-runner-20261114a.tar.gz, page resealed (supersedes 2026-11-09 waves) | 2026-11-15 icam #225 round two: vendor-pin gate fail-closed before scoring, independence wording aligned with the author-produced Mode B label, records regenerated (run-output.json byte-identical, console adds VENDOR PIN OK 6/6), fourth sealed artifact icam-runner-20261115a.tar.gz, page resealed (supersedes 2026-11-14 waves) | 2026-11-15 icam #225 round three: pin-boundary hardening (unlisted inputs and manifests without vectors.json refused, exit 1 before scoring), records byte-identical, fifth sealed artifact icam-runner-20261115b.tar.gz, page resealed (supersedes 2026-11-15 waves) | 2026-11-15a: brief Public record month-archive tabs (display-layer reseal, entries untouched) | 2026-11-15b: brief Public record four rows (nov 13-15 events) | 2026-11-15: ae128 family page status advanced to merged (PR #221) | 2026-11-15: five family pages title fix (route-shard residue), five reseals append-only | 2026-11-16 icam #225 round four: rerun-record documentation (Results decomposition 20 DERIVE + 4 WIRE_TIME_GATE, explicit rerun byte-comparison to a different file), records byte-identical, sixth sealed artifact icam-runner-20261116a.tar.gz, page resealed (supersedes 2026-11-15 waves) | 2026-11-17: uri-grammar family page re-sealed after the PR #223 dual-reading revision (proposed-tightening, 12 mutants) | 2026-11-18: brief Public record five rows (nov 16-18 events) | 2026-11-18: pulse-header/route-shard family pages merged-mainline status reseals | 2026-11-18b: brief row re-date/order correction (#234 is a 2026-11-17 filing) | 2026-11-18c: brief row classification alignment (#234 merged; author-produced Mode B per lab maintainer) | 2026-11-18 run234: pipeline replay of the merged sparysh-reading-aicent-grant-ref-20186f3 lab record (PR #234) published as grant-ref-replay-sparysh with first seal grant-ref-replay-sparysh-20261118a.tar.gz, page site-frozen, classification per aeoess (author-produced Mode B because Andrii wrote the checker) | 2026-11-18 run234: aicent-grant-ref family page resealed (append-only, supersedes 2026-11-15-title-fix) to link the family's first external reading (lab PR #234, merged) and our pipeline replay record (grant-ref-replay-sparysh) | 2026-11-18 run234 patch: grant-ref-replay-sparysh report page resealed to generation b (append-only, supersedes 2026-11-18-grant-ref-replay-sparysh-page) -- eighteen-block template completed with Oracle checkpoints (honest not-applicable adaptation) and the On independence statement; recorded numbers unchanged | 2026-11-18 run234 patch2: grant-ref-replay-sparysh report page resealed to generation c (append-only, supersedes 2026-11-18-replay-reseal-b) -- CRLF attribution direction corrected in the Results sentence per the record author's follow-up; recorded numbers unchanged | 2026-11-19a: brief Public record +3 entries (#239 replay merged; subscription closed w/ sealed blog ref; #234 row promoted, independent->external) + stamp bump | 2026-11-21a: brief Public record top row + Reviewer brief -03 update | 2026-11-21: draft-03 sealed archive (txt record + tarball, three official renderings)",
+ "tool": "dogfood slice 4 + iqa-mcp 0.1.0 wave + conformance archive wave (rev c supersedes rev b: exit-status fix + executed oracle-inputs guard, report numbers unchanged; rev b supersedes rev a; 2026-10-26-rev3 is the revision-3 cut: one runner, two revisions, two recorded outputs) | 2026-10-29 site-freeze wave: epoekie.com (back-seal) + aicent.com (first seal), myth pages frozen; page digest excludes the seal display block; tarball = full deployment unit | 2026-10-29 site-freeze wave: epoekie.com (back-seal) + aicent.com (first seal), myth pages frozen; page digest excludes the seal display block; tarball = full deployment unit | 2026-10-30 site-freeze wave 2: 12 myth recast sites (rpki zcmk gtiot aicent-net bewho cmtn sascar itsun moloon dioon picsi maxcap) frozen on go-live; page digest excludes the seal display block; tarball = deployment unit (index.html + fonts.css + fonts/) | 2026-10-30 myth reseal wave: 7 registered-trademark sites (gtiot itsun sascar picsi maxcap bewho epoekie) re-sealed after applying (R) marking to all visible brand mentions; prior seals retained as history (append-only) | 2026-10-30 site-freeze: iqa.org/brief first seal (3 timeline entries + classification alignment + date roll); page digest excludes the seal display block; sealline v2: both scheme addresses resolve via rttp.com/open/ and iqa.org/open/; tarball = index.html only | 2026-10-31 brief reseal: October-summary entry pinned atop the public record (wall post 0124 + companion 0125 + blog EN/ZH) and first-screen date rolled to 31 October; supersedes 2026-10-30-brief-seal; prior record and tarball remain online (append-only) | 2026-11-01 ISE wave: draft -02 sealed (txt, 40 pages, 97594B) + sealed archive tarball of the three official renderings (100216B) + iqa.org/brief reseal (I-D row rolled to -02, public record entry 2026-11-01, dates rolled to 1 November); supersedes 2026-10-31-brief-reseal; prior record and tarball remain online (append-only) | 2026-11-02 canonical URI freeze: rttp.com/URI and iqa.org/URI sealed after sync to draft-li-rttp-iqa-addressing-02 (S4/5 cross-refs, S4.5.4 no-lookup, S2 standing wording); page digest excludes the seal display block; tarball = index.html | 2026-11-02 footer deroll: 27 scheme pages drop the hard-coded Internet-Draft publish date (revision-proof footer, ID line moved to last); rttp-URI / iqa-URI / brief resealed (append-only, supersedes prior records) | 2026-11-02 not-when align: iqa-URI FAQ sentence gains the -02 clause \"and not when\" (draft-li-rttp-iqa-addressing-02 Section 4.4); demo and site home edited in place (unsealed); page resealed (append-only, supersedes prior record) | 2026-11-02 whitepaper v0.7: aligned with draft-li-rttp-iqa-addressing-02 (-01 refs -> -02, page/date updated, fragile line-number cite dropped, \"and not when\" clause added x2, registry index switched to versionless datatracker series URL); page first-sealed | 2026-11-04 conformance seal wave: lra-runner rev2/rev3 + aae-runner report pages and aicent-grant-ref + aicent-lease-boundary family pages site-freeze sealed (page digest excludes the seal display block; tarball = index.html; RTTP side bundle resynced to identical bytes) | 2026-11-04 full dogfood audit: 80/80 bundle envelopes + 80/80 live artifacts + 87/87 blog envelopes verified; registry itself sealed as this record | 2026-11-04 brief reseal: seven public-record rows (two PR merges, two third-party touchpoints, AAE independent run, full audit) + stamp to 2026-11-04; supersedes site/brief@2026-11-02-footer-deroll (append-only) | 2026-11-05 brief reseal: two public-record rows pinned atop (five records filed on the ProbityAI issue channel #453; PR #215 AAE interop record merged, Mode A) and the first-screen stamp converted to a table-driven auto-date with static fallback; supersedes site/brief@2026-11-04-brief-reseal (append-only) | 2026-11-05b brief reseal: IANA row pinned atop the public record (both CRI 27/28 registry references now cite the -02 draft; no-notice-for-version-bumps policy recorded); supersedes site/brief@2026-11-05-brief-reseal (append-only) | 2026-11-07 lab door seal: azuli.com (the conformance lab public door, lapis blue) frozen on go-live; page digest excludes the seal display block; tarball = deployment unit (index.html + fonts.css + favicon.svg + fonts/) | 2026-11-07 azuli reseal: hero enriched, append-only (b tarball supersedes a) | 2026-11-07 azuli third-party cut: footer family links & member-site claim removed, append-only (c tarball supersedes b) | 2026-11-07 azuli contact line: info@azuli.com added, append-only (d tarball supersedes c) | 2026-11-08 brief reseal: four entries pinned atop the public record (the refusal-reason-priority registry entry; the maintainer review accepting the priority-order claim; the corpus formalized upstream with provenance credit; the first third-party candidate on the lease-boundary family) and first-screen date rolled to 8 November; supersedes 2026-11-05b-brief-reseal; prior record and tarball remain online (append-only) | 2026-11-08 family suite reference: both family pages (aicent-grant-ref, aicent-lease-boundary) note that refusal-priority cases written from each family were merged into the agent-evidence-vectors refusal-reason-priority corpus (PR #483, 33 members, provenance credited); supersedes 2026-11-04-conformance-seal; prior records and tarballs remain online (append-only) | 2026-11-08 icam run: independent (non-author-produced) runner over the icam-temporal-derivation candidate (lab PR #218 head 72a0f72, pre-merge); 24/24 vectors agree, 6/6 independent mutation battery killed, isolated rerun exit 0, byte replay identical | 2026-11-08 icam wave: the lease-boundary family page notes the independent run of its first third-party extension (lab PR #218, pre-merge) and the brief pins the run record; report page at /conformance/icam-runner/; supersedes noted per record; prior tarballs remain online (append-only) | 2026-11-08 azuli public brand: operator disclosure + AZULI.COM copyright, append-only (a 20261108 tarball supersedes contact-line) | 2026-11-08 factsheet first seal: zero content changes, SEAL display block inserted before </body> (strip restores original byte-exact), tarball hosted at iqa.org/seal/ | 2026-11-09 V1.3.2 release wave: six 1.3.2 artifacts sealed (PyPI/npm/crates) + five site pages resealed, append-only with supersedes chains preserved | 2026-11-09 v132-fix: rttp-URI resealed (JS/badge/pane repair), append-only (b tarball supersedes v132-release) | 2026-11-09 wp-v07: iqa-URI/brief/rttp-URI resealed (footer whitepaper label unified to v0.7), append-only | 2026-11-09 fam18: six family pages upgraded to the full recorded-run report format and sealed (family_runner run 125/125 cases agree, 94/94 mutants killed), append-only | 2026-11-09 fam18b: six family pages resealed (append-only, supersedes fam18) after display fixes (mutation-table column width, Organ AID wrapping) and the one-artifact-two-addresses card block added to the page foot | 2026-11-09 fam18b: six family pages resealed (append-only, supersedes fam18) after display fixes (mutation-table column width, Organ AID wrapping) and the one-artifact-two-addresses card block added to the page foot | 2026-11-09 fam18d: six family pages resealed (append-only, supersedes fam18c) after the lab filing wave -- PRs #221-224 opened for the four new families and the two merged families still carried stale \"lab filing pending\" text; sub rows and canonical notes updated to the true lab state, four CANDIDATE.md downloads refreshed to repo 42f2a04 | 2026-11-09 brief-lab-filings: brief resealed (append-only, supersedes wp-v07) after four public-record entries for lab PRs #221-224; downloads and attestations display pages updated with the four family rows in the same wave | 2026-11-09 icam merged-run: complete independent rerun of icam-temporal-derivation against the merged lab mainline (PR #218 merged at 3c36e95) recorded as interop/rttp-iqa-icam-temporal-derivation-3c36e95 in the operator repository -- the 2026-11-08-icam-run record (pre-merge head 72a0f72) is untouched; append-only | 2026-11-09 icam merged-run page: /conformance/icam-runner/ gained the merged-mainline re-run section (append-only) and was resealed; supersedes 2026-11-08-strip-position-fix | 2026-11-09 icam pr-number page: /conformance/icam-runner/ merged-mainline section now cites lab interop PR #225; resealed (supersedes 2026-11-09-icam-merged-run-page) | 2026-11-13 site-freeze wave 3: maxcap/core + cmtn/hosting subpages first seal + mcp.iqa.org hosted-endpoint page first seal; page digest excludes the seal display block; sealline v2 resolver links | 2026-11-13 wave 4: maxcap/core + cmtn/hosting promoted to site homepages (previous myth homepages retired), mcp.iqa.org footer commercial link retargeted to maxcap.com root; sealline forced single line on desktop (display block, digest-excluded) | 2026-11-13 wave4b: sealline centering fix (margin-left !important beats inline margin shorthand); display-only, page digests unchanged, tarballs rebuilt in place | 2026-11-13: brief Public record topped with mcp.iqa.org launch, maintenance-window notice and lab PR #225 | 2026-11-13b: brief precision amendment on restoration timing (b-wave) | 2026-11-13 azuli families-six: FAMILY 03-06 cards + shelf copy Two->Six + sealline nowrap fix, append-only (a 20261113 tarball supersedes public-brand) | 2026-11-14 fam18e: six family pages resealed (append-only, supersedes fam18d) after the PR #221 review wave -- AE-N12/AE-N13 valid-MAC parser-isolated variants added to the ae128 family, recorded run regenerated (127/127 cases, 94/94 mutants, repo 8088cbb, CI replay run 43488086178), CANDIDATE.md runner links repaired on all six families, hub card synced | 2026-11-14 icam #225: scoring-fix re-run -- mutation battery scored per rule (wire-gate killed by exactly TD-W02/TD-W04), run relabeled author-produced Mode B, records regenerated (24/24 agree, 6/6 killed, exit 0), third sealed artifact icam-runner-20261114a.tar.gz, page resealed (supersedes 2026-11-09 waves) | 2026-11-15 icam #225 round two: vendor-pin gate fail-closed before scoring, independence wording aligned with the author-produced Mode B label, records regenerated (run-output.json byte-identical, console adds VENDOR PIN OK 6/6), fourth sealed artifact icam-runner-20261115a.tar.gz, page resealed (supersedes 2026-11-14 waves) | 2026-11-15 icam #225 round three: pin-boundary hardening (unlisted inputs and manifests without vectors.json refused, exit 1 before scoring), records byte-identical, fifth sealed artifact icam-runner-20261115b.tar.gz, page resealed (supersedes 2026-11-15 waves) | 2026-11-15a: brief Public record month-archive tabs (display-layer reseal, entries untouched) | 2026-11-15b: brief Public record four rows (nov 13-15 events) | 2026-11-15: ae128 family page status advanced to merged (PR #221) | 2026-11-15: five family pages title fix (route-shard residue), five reseals append-only | 2026-11-16 icam #225 round four: rerun-record documentation (Results decomposition 20 DERIVE + 4 WIRE_TIME_GATE, explicit rerun byte-comparison to a different file), records byte-identical, sixth sealed artifact icam-runner-20261116a.tar.gz, page resealed (supersedes 2026-11-15 waves) | 2026-11-17: uri-grammar family page re-sealed after the PR #223 dual-reading revision (proposed-tightening, 12 mutants) | 2026-11-18: brief Public record five rows (nov 16-18 events) | 2026-11-18: pulse-header/route-shard family pages merged-mainline status reseals | 2026-11-18b: brief row re-date/order correction (#234 is a 2026-11-17 filing) | 2026-11-18c: brief row classification alignment (#234 merged; author-produced Mode B per lab maintainer) | 2026-11-18 run234: pipeline replay of the merged sparysh-reading-aicent-grant-ref-20186f3 lab record (PR #234) published as grant-ref-replay-sparysh with first seal grant-ref-replay-sparysh-20261118a.tar.gz, page site-frozen, classification per aeoess (author-produced Mode B because Andrii wrote the checker) | 2026-11-18 run234: aicent-grant-ref family page resealed (append-only, supersedes 2026-11-15-title-fix) to link the family's first external reading (lab PR #234, merged) and our pipeline replay record (grant-ref-replay-sparysh) | 2026-11-18 run234 patch: grant-ref-replay-sparysh report page resealed to generation b (append-only, supersedes 2026-11-18-grant-ref-replay-sparysh-page) -- eighteen-block template completed with Oracle checkpoints (honest not-applicable adaptation) and the On independence statement; recorded numbers unchanged | 2026-11-18 run234 patch2: grant-ref-replay-sparysh report page resealed to generation c (append-only, supersedes 2026-11-18-replay-reseal-b) -- CRLF attribution direction corrected in the Results sentence per the record author's follow-up; recorded numbers unchanged | 2026-11-19a: brief Public record +3 entries (#239 replay merged; subscription closed w/ sealed blog ref; #234 row promoted, independent->external) + stamp bump | 2026-11-21a: brief Public record top row + Reviewer brief -03 update | 2026-11-21: draft-03 sealed archive (txt record + tarball, three official renderings) | whitepaper v0.8 rev03-alignment wave (site-freeze, organ exempt by design) | footer unify wave brief (site-freeze, organ exempt by design) | footer unify wave iqa-URI (site-freeze, organ exempt by design) | footer unify wave rttp-URI (site-freeze, organ exempt by design; page deploys to RTTP host via deploy_host) | factsheet refresh wave (site-freeze, organ exempt by design) | brief seal-verify spec wave (site-freeze, organ exempt by design) | aicent.com compute-floor wave (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page first seal (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page live-platform sync (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com homepage live-platform sync (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page figures wave (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | vocabulary page first publication (site-freeze, organ exempt by design) | vocabulary attribution page first publication (site-freeze, organ exempt by design) | brief reseal: vocabulary reading-aid entry pinned top of Public record (append-only) | brief reseal: AE-128 registry entry pinned top of Public record (append-only) | factsheet reseal: AE-128 predicate registered (site-freeze, organ exempt by design) | vocabulary anonymization wave (site-freeze, organ exempt by design) | aicent.com compute page W18 redesign wave (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page W18b preview-banner removal (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | brief 2026-12-07: dual-pillar commercial landing rows; invoice link intentionally omitted (buyer-once, not public); page body taken from the owner-approved preview at E:/WEB/_deploy/_settle_1202/_brief_preview_1207/index.html | 2026-12-10a: brief Public record two rows (interchange v0.2 / fail-closed fixture) | 2026-12-12a: brief Public record one row (compute internal beta) | 2026-12-12-compute: full-volume figures with honest stress-test conditions | 2026-12-12-compute-b: redacted real-invoice sample link | 2026-12-12-compute-c: IANA status Provisional only | 2026-12-12-compute-d: Google site-verification meta | 2026-12-12-compute-e: nav parity (VERIFY) | 2026-12-14a: brief Public record three rows (verification kit repo + installers; Paraphern fixture replay with tamper controls; OVO field comparison issue #2) | 2026-12-15-compute-wide-narrative: platform claim widened | 2026-12-15-subdomain-home: canonical home = compute.aicent.com/ | 2026-12-15-by-application-explicit",
  "v": 1
 }
