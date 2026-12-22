@@ -42,8 +42,8 @@ Every live case is a demonstration sample, not an operated business. A sealed re
 
 **Operator disclosure**: this registry is operated by the RTTP & IQA Organization (Lee / Aicent Stack) — the same organization that publishes the sealed artifacts. It is a mirror and backup of record, not an independent third party; verification never trusts this copy — it verifies digests.
 
-- **Canonical release ledger**: `https://iqa.org/attestations/release-attestations.json` — 303 records as of the 2026-12-23 refresh (sha256 `597c7b97d9ad62ebc58dbb87dd31d4ae9aff9eff8ed68f83d2695af980b789bd`), mirrored byte-for-byte at [`ledger/release-attestations.json`](ledger/release-attestations.json).
-- **Canonical blog ledger**: `https://iqa.org/attestations/blog-seals.json` — 181 seals (sha256 `72d8933b5de22cfacd0e0af494cf2f4f3c14bf4643fbd6bf2077f64b36a314c5`), mirrored at [`ledger/blog-seals.json`](ledger/blog-seals.json).
+- **Canonical release ledger**: `https://iqa.org/attestations/release-attestations.json` — mirrored byte-for-byte at [`ledger/release-attestations.json`](ledger/release-attestations.json); the current record count and sha256 are published at the canonical URL.
+- **Canonical blog ledger**: `https://iqa.org/attestations/blog-seals.json` — mirrored byte-for-byte at [`ledger/blog-seals.json`](ledger/blog-seals.json); the current seal count and sha256 are published at the canonical URL.
 - **Integrity**: `SHA256SUMS` covers every mirrored file; run `sha256sum -c SHA256SUMS`. Mirroring alters no seal — artifacts are content-addressed and the canonical host remains `iqa.org`. The ledger is append-only; where a page is re-sealed under an unchanged filename, the new bytes are re-fetched and re-verified and recorded with a supersedes pointer.
 
 ## Layout
