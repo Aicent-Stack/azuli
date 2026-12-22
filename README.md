@@ -1,19 +1,50 @@
-# Azuli — Sealed Records Registry
+# AZULI — one station, every seal rechecked
 
-Byte-identical mirror of the sealed artifacts published by the RTTP & IQA dual-pillar project (canonical host: `iqa.org`), maintained as an append-only backup of record and for availability during infrastructure maintenance windows.
+**Status: LIVE horizontal layer (2026-12-22) · open root verification station and sealed records registry.** AZULI is the public directory of the root public key and every Organ Authorization credential, plus one offline verifier that recomputes any scoped-key receipt from public bytes. It is a convenience layer, not the authority, not a signer, and not a required hop.
+
+## The horizontal base
+
+The active line of this organization is the **RTTP & IQA two-pillar protocol**: **RTTP (`rttp://`)** derives an address and states an intent (IANA Provisional **CRI 27**); **IQA (`iqa://`)** carries offline-verifiable standing (IANA Provisional **CRI 28**). `rttp` resolves where & when; `iqa` states whether — and where the two agree, action begins. The combined specification is [`draft-li-rttp-iqa-addressing-04`](https://datatracker.ietf.org/doc/html/draft-li-rttp-iqa-addressing-04) (54 pp., 2026-12-20, TXT sha256 `c2df169d67bf7a0688c5fbd1a2fac852511639f33d2e52b3863536792d678992`), an Independent Submission under ISE review, not an IETF standard. Revision -03 (44 pp., 2026-11-21) remains a submitted historical snapshot; IANA status is submitted · Provisional · under review.
+
+Each vertical scenario is one `xxx/*` scoped Ed25519 key delegated by an Organ Authorization credential signed under the root public key `80d93f1f86f0c5ce2d96cb6b8de758db749fcc3eaea5e6fab74b09a10507fd08` (root fingerprint `f8374788dde0036a`, root epoch `2026-12`). The mechanism is generic across scenarios; the station aggregates the public material so any reader can check any scene.
+
+## Five public credentials (scoped keys)
+
+The public material directory is at [azuli.com/materials/index.json](https://azuli.com/materials/index.json), with the root key at [azuli.com/materials/root_pub.hex](https://azuli.com/materials/root_pub.hex) and a copy in [`materials/`](materials/) here. All five credentials are public; the private keys never leave the signing hosts.
+
+| scope | credential serial | scoped public key | scoped fingerprint | valid |
+| :-- | :-- | :-- | :-- | :-- |
+| `robot/*` | `robot-2026-12-22-01` | `b2b26f47688939b0a2d8becbd0342940356ca8c3cfa075d91cfc1798b6fd12a1` | `d776d287178e28c5` | 2026-12-22 → 2027-06-22 |
+| `rpki/*` | `rpki-2026-12-22-01` | `d52806b11e3676efd638944b1ef038a0302be9de0cccafaf7931430734c64bc5` | `d0c27d59ec7afe1d` | 2026-12-22 → 2027-06-22 |
+| `meter/*` | `meter-2026-12-21-01` | `5464f7f7c667523025e291f6637ba24ca95c8daa0960e2cca8a23ca2d3db2eaf` | `e564d9c24b9f92a3` | 2026-12-21 → 2027-06-21 |
+| `cmtn/*` | `cmtn-2026-12-22-01` | `18b170ae9fc22e77d826907336ce474729484a3e5bdfb6e5a23a9e75152825ce` | `11a07b37acaec0b9` | 2026-12-22 → 2027-06-22 |
+| `tanzuji-org/*` | `tanzuji-org-2026-12-22-01` | `a27db5a66048f96dc70420559c1ca88609e0b835fce0f43e3712e765aca05aa3` | `d96eea3101053b4d` | 2026-12-22 → 2027-06-22 |
+
+The [open verifier](https://azuli.com/verify) recomputes four steps locally for any scoped receipt and refuses on any failure (fail closed): the root public key verifies the Organ Authorization credential's signature; the scope, scoped fingerprint and subject gate the record; the scoped public key verifies the canonical record's signature; the `iqa://<sha256(canonical_record)[:32]>.forge.iqa` address is re-derived from the exact signed bytes. The four steps are specified in [draft-li-rttp-iqa-addressing-04](https://datatracker.ietf.org/doc/html/draft-li-rttp-iqa-addressing-04) §8.2.1, §8.2.2 and §6.5. This station never signs, never grades, and never calls back to an issuer; each scene's own verifier remains canonical, and verification never depends on this repository or this host being online.
+
+## Live scenarios rechecked by this station
+
+| scenario | status | scope / basis | public entry |
+| :-- | :-- | :-- | :-- |
+| AZULI | LIVE | root directory | [azuli.com](https://azuli.com/) · [verify](https://azuli.com/verify) |
+| Aicent Compute | LIVE | organ-stamped platform receipt | [compute.aicent.com](https://compute.aicent.com/) · [verify](https://compute.aicent.com/verify/) |
+| Carbon footprint | LIVE | `meter/*` | [tanzuji.com/Demo/](https://tanzuji.com/Demo/) · [verify](https://demo.tanzuji.com/meter/verify.php) |
+| GTIOT | LIVE | `robot/*` | [robot.gtiot.com](https://robot.gtiot.com/) · [verify](https://robot.gtiot.com/verify) |
+| iqa-mcp | LIVE | tools | [iqa.org/MCP/](https://iqa.org/MCP/) |
+| RPKI | LIVE | `rpki/*` | [roa.rpki.com](https://roa.rpki.com/) · [verify](https://roa.rpki.com/verify) |
+| CMTN | LIVE | `cmtn/*` | [cmtn.com/seal/](https://cmtn.com/seal/) · [verify](https://cmtn.com/seal/verify) |
+| tanzuji.org | LIVE | `tanzuji-org/*` | [tanzuji.org/seal/](https://tanzuji.org/seal/) · [verify](https://tanzuji.org/seal/verify) |
+| SASCAR / ZCMK | PLANNED | — | [landings](https://iqa.org/landings/) — direction only, no live deployment and no receipt exists yet |
+
+Every live case is a demonstration sample, not an operated business. A sealed receipt proves that a stated declaration was signed inside a declared scope — it does not certify a product, a company, or compliance with any regime. No entry here asserts standardization, adoption, or joint ownership.
+
+## Repository as an append-only mirror
 
 **Operator disclosure**: this registry is operated by the RTTP & IQA Organization (Lee / Aicent Stack) — the same organization that publishes the sealed artifacts. It is a mirror and backup of record, not an independent third party; verification never trusts this copy — it verifies digests.
 
-## What this is
-
-- **Canonical ledger**: `https://iqa.org/attestations/release-attestations.json` — the append-only release ledger (303 records as of the 2026-12-23 ledger refresh, ledger file sha256 `597c7b97d9ad62ebc58dbb87dd31d4ae9aff9eff8ed68f83d2695af980b789bd`). A byte-identical snapshot is mirrored at [`ledger/release-attestations.json`](ledger/release-attestations.json).
-- **Verification**: every artifact tarball in this repository has its sha256 recorded in the ledger. `blog-seals.json` holds 181 blog seals (sha256 `72d8933b5de22cfacd0e0af494cf2f4f3c14bf4643fbd6bf2077f64b36a314c5`). `SHA256SUMS` covers every mirrored file:
-
-  ```
-  sha256sum -c SHA256SUMS
-  ```
-
-- **Mirroring alters no seal**: artifacts are content-addressed; a byte-identical copy carries the same digest as the sealed value. The canonical host remains `iqa.org`; this mirror never replaces it and the ledger is refreshed append-only (new records are added, existing ledger entries are never rewritten). Where the canonical host re-seals an artifact under an unchanged filename, the mirrored bytes are re-fetched and re-verified so this mirror stays byte-identical to canonical; every such replacement is recorded in the append-only ledger with a new version and supersedes pointer.
+- **Canonical release ledger**: `https://iqa.org/attestations/release-attestations.json` — 303 records as of the 2026-12-23 refresh (sha256 `597c7b97d9ad62ebc58dbb87dd31d4ae9aff9eff8ed68f83d2695af980b789bd`), mirrored byte-for-byte at [`ledger/release-attestations.json`](ledger/release-attestations.json).
+- **Canonical blog ledger**: `https://iqa.org/attestations/blog-seals.json` — 181 seals (sha256 `72d8933b5de22cfacd0e0af494cf2f4f3c14bf4643fbd6bf2077f64b36a314c5`), mirrored at [`ledger/blog-seals.json`](ledger/blog-seals.json).
+- **Integrity**: `SHA256SUMS` covers every mirrored file; run `sha256sum -c SHA256SUMS`. Mirroring alters no seal — artifacts are content-addressed and the canonical host remains `iqa.org`. The ledger is append-only; where a page is re-sealed under an unchanged filename, the new bytes are re-fetched and re-verified and recorded with a supersedes pointer.
 
 ## Layout
 
