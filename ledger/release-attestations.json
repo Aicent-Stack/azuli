@@ -8576,6 +8576,36 @@
    "tarball_size": 6280,
    "url": "https://iqa.org/seal/azuli-site-20261222b.tar.gz",
    "version": "2026-12-22-five-scope-root-verification-station"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "df33d7cd9947982f",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://6f84578c1d6e4a6a43e32372f5b8605f.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "8eac6dbdb203aa904553617a1b8cf3f237b35c70acb66fd278bd7086a2b99e0666f28f78f6695b8828bbdeadaaa7c24b9f15ccbab9b5b6dca46d846db9532401",
+    "ts": 1797969699,
+    "v": 1
+   },
+   "filename": "brief-site-20261223a.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Added the five newly live cases (AZULI horizontal root verification station, iqa-mcp 1.0.3 tools, RPKI declared authorization state, CMTN hosting declaration, tanzuji.org method declaration) as one matching row in Reviewer brief and one dated entry in Public record; sealed page and bundle updated. No prior entry rewritten, no claim of certification, standardization, adoption or joint ownership.",
+   "rttp_address": "rttp://6f84578c.site.iqa",
+   "sha256": "6f84578c1d6e4a6a43e32372f5b8605ffca8dcf87af6a53a29e698aa6ad0a45c",
+   "size": 180621,
+   "supersedes": "2026-12-22b-brief-table-layout",
+   "tarball_sha256": "247f93af88bd558dd5828fa1de8a5e13daa1f183fb4062b4ef205108c4278030",
+   "tarball_size": 42614,
+   "url": "https://iqa.org/seal/brief-site-20261223a.tar.gz",
+   "version": "2026-12-23-brief-five-new-live"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
