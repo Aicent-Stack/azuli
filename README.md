@@ -56,6 +56,7 @@ Every live case is a demonstration sample, not an operated business. A sealed re
 | `records/sites/` | sealed site tarballs of the pillar sites (epoekie, aicent, rpki, zcmk, gtiot, aicent-net, bewho, cmtn, sascar, itsun, moloon, dioon, picsi, maxcap, azuli) |
 | `records/downloads/` | published release packages (rttp, iqa-org, iqa-mcp across ecosystems) + sidecar digests |
 | `materials/` | public root key (`root_pub.hex`), `index.json` and five Organ Authorization credentials (`robot/*`, `rpki/*`, `meter/*`, `cmtn/*`, `tanzuji-org/*`) used by the [open root verification station](https://azuli.com/verify) — public bytes only, no private key |
+| `verify/` | the open root verification station program that serves `materials/` and recomputes four steps offline (no private keys) |
 
 ## Provenance
 
