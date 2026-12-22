@@ -1,0 +1,43 @@
+{
+ "credentials": [
+  {
+   "file": "robot-2026-12-22-01.json",
+   "scope": "robot/*",
+   "serial": "robot-2026-12-22-01",
+   "valid_from": "2026-12-22T00:00:00Z",
+   "valid_until": "2027-06-22T00:00:00Z"
+  },
+  {
+   "file": "rpki-2026-12-22-01.json",
+   "scope": "rpki/*",
+   "serial": "rpki-2026-12-22-01",
+   "valid_from": "2026-12-22T00:00:00Z",
+   "valid_until": "2027-06-22T00:00:00Z"
+  },
+  {
+   "file": "meter-2026-12-21-01.json",
+   "scope": "meter/*",
+   "serial": "meter-2026-12-21-01",
+   "valid_from": "2026-12-21T00:00:00Z",
+   "valid_until": "2027-06-21T00:00:00Z"
+  },
+  {
+   "file": "cmtn-2026-12-22-01.json",
+   "scope": "cmtn/*",
+   "serial": "cmtn-2026-12-22-01",
+   "valid_from": "2026-12-22T00:00:00Z",
+   "valid_until": "2027-06-22T00:00:00Z"
+  },
+  {
+   "file": "tanzuji-org-2026-12-22-01.json",
+   "scope": "tanzuji-org/*",
+   "serial": "tanzuji-org-2026-12-22-01",
+   "valid_from": "2026-12-22T00:00:00Z",
+   "valid_until": "2027-06-22T00:00:00Z"
+  }
+ ],
+ "kind": "azuli-root-verification-materials",
+ "root_epoch": "2026-12",
+ "root_fp": "f8374788dde0036a",
+ "root_pub": "80d93f1f86f0c5ce2d96cb6b8de758db749fcc3eaea5e6fab74b09a10507fd08"
+}

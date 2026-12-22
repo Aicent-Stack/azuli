@@ -1,0 +1,13 @@
+{
+ "kind": "organ-authorization-credential",
+ "role": "forge",
+ "root_epoch": "2026-12",
+ "root_fp": "f8374788dde0036a",
+ "scope": "rpki/*",
+ "scoped_pub": "d52806b11e3676efd638944b1ef038a0302be9de0cccafaf7931430734c64bc5",
+ "serial": "rpki-2026-12-22-01",
+ "sig": "8fa3208ea86225ae936bd28a5f1279faa37b10b5dec899a5e2175ceeba83fccd0c481815e432254bb4a7dffde0e77a2fe158ba633fe66d4fe83479a13f689e0e",
+ "v": 1,
+ "valid_from": "2026-12-22T00:00:00Z",
+ "valid_until": "2027-06-22T00:00:00Z"
+}
