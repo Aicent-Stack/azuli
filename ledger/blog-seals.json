@@ -7787,6 +7787,307 @@
    "title_en": "The credential that travels with the seal",
    "title_zh": "\u968f\u5c01\u5370\u540c\u884c\u7684\u51ed\u8bc1",
    "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://69144bb40f63b541ba5aeb6aafe635d1.forge.iqa",
+    "rttp": "rttp://69144bb4.blog.aicent"
+   },
+   "date": "2026-12-23",
+   "digest": "69144bb40f63b541ba5aeb6aafe635d1d7b3497df7f1346620b690bb9fdc92f2",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "8084bb310aa00667",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://69144bb40f63b541ba5aeb6aafe635d1.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "4c56711570763e6c246c375031f8b768764903bbf582fd278f38e0b49a7916d56ec60cb30ad02d980452420149090cea8a1fdbbb29d87e1f869463069a42b103",
+    "ts": 1797968659,
+    "v": 1
+   },
+   "sealed_at": 1797968659,
+   "slug": "a-calculation-you-can-recheck",
+   "snapshot_en": {
+    "sha256": "fa05b70f9e7e616f9effffbc58b7ef969a8fca7f66aa4fed559d0ac52f704974",
+    "url": "https://blog.aicent.com/a-calculation-you-can-recheck/"
+   },
+   "snapshot_zh": {
+    "sha256": "580fb2ef3c8cf8c77169d30eb5acd10246febd55c779fbc8d966613c2d13ee52",
+    "url": "https://blog.aicent.com/zh/a-calculation-you-can-recheck/"
+   },
+   "source_en": {
+    "path": "_src/a-calculation-you-can-recheck.html",
+    "sha256": "22601fa5f80ee35677b4a21102ef71e4bd6872858f04aa57b664638efc2d44f1"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-calculation-you-can-recheck.html",
+    "sha256": "8fbcbcedae69e41b256a1f1ab5cb052e80955edc4598206b9a221cc3a52f6870"
+   },
+   "title_en": "A carbon calculation you can recheck offline",
+   "title_zh": "\u4e00\u4efd\u53ef\u4ee5\u79bb\u7ebf\u590d\u6838\u7684\u78b3\u6838\u7b97\u7ed3\u679c",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://c6a2d11a04a6ee134fe83ceeb82bb49f.forge.iqa",
+    "rttp": "rttp://c6a2d11a.blog.aicent"
+   },
+   "date": "2026-12-23",
+   "digest": "c6a2d11a04a6ee134fe83ceeb82bb49f7efde8f37af015e7c75e45a9f0ce8895",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "a0b48588602a0e02",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://c6a2d11a04a6ee134fe83ceeb82bb49f.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "331dc7c9b404a27ebe3b829b64ac69798bf9b8dfd5cda618ead5c8d2daef8f8913965f654637e92b7d4da2339b51b04d94eb3cb3885162dc19b13baad771b505",
+    "ts": 1797968659,
+    "v": 1
+   },
+   "sealed_at": 1797968659,
+   "slug": "a-claim-about-a-route-state",
+   "snapshot_en": {
+    "sha256": "024c5390494e1cbb88f805ef22e4a1c15127acddbf9a7ca2fc00e73b474870f6",
+    "url": "https://blog.aicent.com/a-claim-about-a-route-state/"
+   },
+   "snapshot_zh": {
+    "sha256": "6820ef6d2ce1fabb9766cf1aefc6d8e81aeab5f9d178f7cc3d3d5e76f18b86a8",
+    "url": "https://blog.aicent.com/zh/a-claim-about-a-route-state/"
+   },
+   "source_en": {
+    "path": "_src/a-claim-about-a-route-state.html",
+    "sha256": "8a606414ba3645870e914926e2db41ab7bdf1ad6e1b17e51b3920d4bf7ec4d30"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-claim-about-a-route-state.html",
+    "sha256": "606848f3646f2b3f327620ba52555143b2ffbdd44974fcc62f658c77fe16b464"
+   },
+   "title_en": "A claim about a route state, rechecked offline",
+   "title_zh": "\u4e00\u6761\u8def\u7531\u6388\u6743\u72b6\u6001\u58f0\u660e\uff0c\u79bb\u7ebf\u590d\u6838",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://fe64c0f404508afb8bd4d1959efb867b.forge.iqa",
+    "rttp": "rttp://fe64c0f4.blog.aicent"
+   },
+   "date": "2026-12-23",
+   "digest": "fe64c0f404508afb8bd4d1959efb867bbeb5541fdecc68ff9116c9beb8b03572",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "090cc577070dafe2",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://fe64c0f404508afb8bd4d1959efb867b.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "1fe109a61110d3b1cd5d8f1680f2fceb81d9dd3cd0d2404c76933ce2bfaba83e1a060c17b1d297e965a9d002e453c42f670b968ca810e7d3a6c0844b20d8240a",
+    "ts": 1797968659,
+    "v": 1
+   },
+   "sealed_at": 1797968659,
+   "slug": "four-tools-for-offline-trust",
+   "snapshot_en": {
+    "sha256": "da2d936cd818c2166654896ba7a0736d9d68612e0df95eb7893fe3e9c34a29f3",
+    "url": "https://blog.aicent.com/four-tools-for-offline-trust/"
+   },
+   "snapshot_zh": {
+    "sha256": "077ac2c9e0e4585658de7eabc88abeea0c1fe4a96f8a47b1a66b910fc73a579f",
+    "url": "https://blog.aicent.com/zh/four-tools-for-offline-trust/"
+   },
+   "source_en": {
+    "path": "_src/four-tools-for-offline-trust.html",
+    "sha256": "669ec83c8b90459b4684ac9087887daae2b3c202cd3cbfaab4399ae0cf58fe05"
+   },
+   "source_zh": {
+    "path": "_src_zh/four-tools-for-offline-trust.html",
+    "sha256": "6d5b3f89ab5846c798e827c5266e2c3a1a09bc4a763dbae324421cac71377f26"
+   },
+   "title_en": "Four tools for offline trust",
+   "title_zh": "\u56db\u628a\u79bb\u7ebf\u9a8c\u771f\u5de5\u5177",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://6fcfa3a83ad0ec1b958da9e96d9329f1.forge.iqa",
+    "rttp": "rttp://6fcfa3a8.blog.aicent"
+   },
+   "date": "2026-12-23",
+   "digest": "6fcfa3a83ad0ec1b958da9e96d9329f1f40b8a1f10511b14fe2fe1ee6ad63f91",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "b750d75f9132365b",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://6fcfa3a83ad0ec1b958da9e96d9329f1.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "2d2128602f7cecbfe9430abf9ec162554fcad1f362a780d70a3384dea9c513221b8bdf4e2448e45315dcc075cee56f19278b559312a187bf7bfa5c2fc0b6410e",
+    "ts": 1797968659,
+    "v": 1
+   },
+   "sealed_at": 1797968659,
+   "slug": "one-machine-one-code-verified-offline",
+   "snapshot_en": {
+    "sha256": "aae2113ddb012305e136e0347ff7884f6bce1b93d4e2026c994c583d58511d97",
+    "url": "https://blog.aicent.com/one-machine-one-code-verified-offline/"
+   },
+   "snapshot_zh": {
+    "sha256": "704feedfa615aed37e912f596b31521948301f03c867c69b94f9e0b6634a0c7d",
+    "url": "https://blog.aicent.com/zh/one-machine-one-code-verified-offline/"
+   },
+   "source_en": {
+    "path": "_src/one-machine-one-code-verified-offline.html",
+    "sha256": "a5b121807b60ff8814e3667a27d286af93eff9215627f8abb3a334dac995d51b"
+   },
+   "source_zh": {
+    "path": "_src_zh/one-machine-one-code-verified-offline.html",
+    "sha256": "742fb5cd50f728c18233bd00197f7e6bfd130291fabcd22de0c07fea4cc31e18"
+   },
+   "title_en": "One machine, one code, verified offline",
+   "title_zh": "\u4e00\u673a\u4e00\u7801\uff0c\u79bb\u7ebf\u53ef\u9a8c",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://e2db97bdd03c2961f8962f251d0d9599.forge.iqa",
+    "rttp": "rttp://e2db97bd.blog.aicent"
+   },
+   "date": "2026-12-23",
+   "digest": "e2db97bdd03c2961f8962f251d0d95993dd983030a3edefa7519459069b10e57",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "bb845b0301bf80ca",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://e2db97bdd03c2961f8962f251d0d9599.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "82db8429e0384d6aa3229a091b0db1c25734a063320b1aaaa31bcbc881c731955dc819c5773d2eaff993118df65f1b6894c64516f9bccc6145b689527979a509",
+    "ts": 1797968659,
+    "v": 1
+   },
+   "sealed_at": 1797968659,
+   "slug": "one-station-every-seal-rechecked",
+   "snapshot_en": {
+    "sha256": "5cfc957df754ca03f0b04ae6c08c1c144db7bdbefc6c749a5c81d6b219a6c2a1",
+    "url": "https://blog.aicent.com/one-station-every-seal-rechecked/"
+   },
+   "snapshot_zh": {
+    "sha256": "e6724fafa6c01eafda9bdcb7a29d3c5609db33e3b1b17c13ecb28d3ef85842c8",
+    "url": "https://blog.aicent.com/zh/one-station-every-seal-rechecked/"
+   },
+   "source_en": {
+    "path": "_src/one-station-every-seal-rechecked.html",
+    "sha256": "0892525daefa15a74e2f9d2b304607101a5ab5e78a9b577543a1103d49dd9ca6"
+   },
+   "source_zh": {
+    "path": "_src_zh/one-station-every-seal-rechecked.html",
+    "sha256": "f66ea056381f51ea6974fa3830304e87b77da3dc16997bef10e66b85916bb39a"
+   },
+   "title_en": "One station, every seal rechecked",
+   "title_zh": "\u4e00\u4e2a\u7ad9\uff0c\u590d\u6838\u6bcf\u4e00\u9053\u5c01\u5370",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://0647e56b1e585b704989a4e36ebe3360.forge.iqa",
+    "rttp": "rttp://0647e56b.blog.aicent"
+   },
+   "date": "2026-12-23",
+   "digest": "0647e56b1e585b704989a4e36ebe3360e24824369b9b9dbf91991fd6adb809cf",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "81a87ac9872a2142",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://0647e56b1e585b704989a4e36ebe3360.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "614935b0e9ac335a3d3e033fa65c671ef1d5aaedde00673e66545e5d1e466ff727c55a3c4b020ca252cbfae0fbaf15ee4b1b1a8071c8065d232a01b6f9d5a403",
+    "ts": 1797968659,
+    "v": 1
+   },
+   "sealed_at": 1797968659,
+   "slug": "the-standard-behind-the-calculation",
+   "snapshot_en": {
+    "sha256": "108b1b064ad8b1fb9790fc59fd4acb1d5eab677a1397670574435b4c13288462",
+    "url": "https://blog.aicent.com/the-standard-behind-the-calculation/"
+   },
+   "snapshot_zh": {
+    "sha256": "0c59a627acdd5e3427496075a5b3e4b631a559f276d722ba7629994de0204f50",
+    "url": "https://blog.aicent.com/zh/the-standard-behind-the-calculation/"
+   },
+   "source_en": {
+    "path": "_src/the-standard-behind-the-calculation.html",
+    "sha256": "116b9fdbddcd463347a9e18c3b3d2e0be3a3d755ddff2150f25967dde0b084c6"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-standard-behind-the-calculation.html",
+    "sha256": "5e86df03045cf2b08bbb5a350ed27bab2878062005a69d84b73b0e7b1ebadab8"
+   },
+   "title_en": "The standard behind the calculation, rechecked offline",
+   "title_zh": "\u6838\u7b97\u80cc\u540e\u7684\u6807\u51c6\uff0c\u79bb\u7ebf\u590d\u6838",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://1afbdd720f8c5fba63bb53654484cb44.forge.iqa",
+    "rttp": "rttp://1afbdd72.blog.aicent"
+   },
+   "date": "2026-12-23",
+   "digest": "1afbdd720f8c5fba63bb53654484cb44cecba34800d311f8ea4cd82289f60fb4",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "aaeb2fab23305f7f",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://1afbdd720f8c5fba63bb53654484cb44.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d319282080b444273f337f93e8c8b31f511de6311b9e09367d4780cfc404de9509b3b9564ce8a166ee19627ea55819254a9c50405bc28133d0100999123ebe01",
+    "ts": 1797968659,
+    "v": 1
+   },
+   "sealed_at": 1797968659,
+   "slug": "who-holds-your-attestations",
+   "snapshot_en": {
+    "sha256": "855b6b74bcafb8a1e7948389faa61c4828466cf9cc3bb2a8990be1fb844fab61",
+    "url": "https://blog.aicent.com/who-holds-your-attestations/"
+   },
+   "snapshot_zh": {
+    "sha256": "0718f9c27eb45d28e9263fd726fc4c41f81c78a8cf1693f4a3bf7d17a91df294",
+    "url": "https://blog.aicent.com/zh/who-holds-your-attestations/"
+   },
+   "source_en": {
+    "path": "_src/who-holds-your-attestations.html",
+    "sha256": "999dd940ef4fb9a0638d9a0e05e3262fd74305a1d22eff2924e53757b248b077"
+   },
+   "source_zh": {
+    "path": "_src_zh/who-holds-your-attestations.html",
+    "sha256": "68bfced9a015e333517e978dfe22c32a1a51ae1fc4d919fc04db58e4e78646ef"
+   },
+   "title_en": "Who holds your attestations, rechecked by the tenant",
+   "title_zh": "\u8c01\u5728\u6258\u7ba1\u4f60\u7684\u8bc1\u636e\uff0c\u79df\u6237\u81ea\u5df1\u590d\u6838",
+   "version": 1
   }
  ],
  "tool": "blog seal wave 1: full backfill of the published archive; seal binds bilingual sources (append-only per version); snapshot fields record the page as first published for the version (template-only changes do not re-seal; source changes bump the version)",
