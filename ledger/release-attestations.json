@@ -8636,6 +8636,36 @@
    "tarball_size": 43086,
    "url": "https://iqa.org/seal/brief-site-20261223b.tar.gz",
    "version": "2026-12-23-brief-independent-ae128"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "9157f0249b280671",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://ec7c93faf5969c84e07962bbd4ba0e17.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "108f6278d88ebc3b6777bf65294784677978e879b8e1e28873344442e7643efc17a73074f79fa52ea0b680733a27d2554c70821d15f984c86e97494a6c8eae0a",
+    "ts": 1798044222,
+    "v": 1
+   },
+   "filename": "brief-site-20261224a.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Aligned current-state scope copy to gtiot/* and recorded the 2026-12-24 bounded delegation upgrade (root-signed seq_alloc [1,10000], monotonic seal_seq in canonical bytes, domain-aligned active scopes, legacy robot/meter credentials retained, IQA Organ Stamp delegated badge) as a dated Public record entry; historical dated entries unchanged. No claim of certification, standardization, adoption or joint ownership.",
+   "rttp_address": "rttp://ec7c93fa.site.iqa",
+   "sha256": "ec7c93faf5969c84e07962bbd4ba0e170a5811c6a01c93ed79de48683669334f",
+   "size": 184689,
+   "supersedes": "2026-12-23-brief-independent-ae128",
+   "tarball_sha256": "e1cc368ff12a1fb6854c1dc7662fa87a9775ba31ab565b13a7a48a667ec7bdbf",
+   "tarball_size": 43500,
+   "url": "https://iqa.org/seal/brief-site-20261224a.tar.gz",
+   "version": "2026-12-24-scoped-seq-alignment"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
