@@ -8876,6 +8876,166 @@
    "tarball_size": 44465,
    "url": "https://iqa.org/seal/brief-site-20261224c.tar.gz",
    "version": "2026-12-24-dual-pillar-v3-five-scenarios"
+  },
+  {
+   "artifact_kind": "scenario-credential-v3-release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "4463474eee095aaa",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://17ddd4809999a94249bcf6a66e2b8cda.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "a3fe1e891d0ad8d1a5c0c610c508b0e18e7ada61863b1502fcaf3705cf6b796018b63639ebdd556d1fc6aa5eb67a76c0e8ff03de50b238247d1bf4bbf2719c0e",
+    "ts": 1798062181,
+    "v": 1
+   },
+   "filename": "scenario-gtiot-credential-v3-20261224.tar.gz",
+   "intent_summary": "rttp://<identity_code>.gtiot.iqa (plaintext name-intent, no fixed length)",
+   "intent_template": "rttp://*.gtiot.iqa",
+   "package": "scenario/gtiot",
+   "registry": "iqa.org",
+   "reseal_reason": "Published credential structure v:3 public-side release artifact: root-signed intent_template paired with \u00a74.4 ROUTE_SHARD as the \u00a77 iqa:// subject, full 64-hex canonical_digest, five-step offline verification; legacy v:1/v:2 artifacts unchanged. No private key, no signing-host code, no standardization/adoption/certification/joint-ownership claim.",
+   "scenario": "gtiot",
+   "sha256": "17ddd4809999a94249bcf6a66e2b8cda7f9730050832f245cb865383946961d3",
+   "size": 10059,
+   "structure": "v:3 paired",
+   "url": "https://iqa.org/downloads/files/scenario-gtiot-credential-v3-20261224.tar.gz",
+   "v1_serial": "gtiot-2026-12-23-01",
+   "v2_serial": "gtiot-2026-12-24-v3-01",
+   "v3_serial": "gtiot-2026-12-24-v3-01",
+   "version": "credential-structure-v3-20261224"
+  },
+  {
+   "artifact_kind": "scenario-credential-v3-release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "d99c0f8e8147bc8a",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://93172748fd8d9f1223b615a6010f66b6.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "67d23a2ea650d5953718237925a9b217e933b2e821fc9c12836a150427222d17c7359dc27b86efa47e74cafabd1fc543f1179e083e708e3a2fef0403ec8e9207",
+    "ts": 1798062181,
+    "v": 1
+   },
+   "filename": "scenario-rpki-credential-v3-20261224.tar.gz",
+   "intent_summary": "rttp://<sha256(prefix|asn)[:8]>.rpki.iqa",
+   "intent_template": "rttp://*.rpki.iqa",
+   "package": "scenario/rpki",
+   "registry": "iqa.org",
+   "reseal_reason": "Published credential structure v:3 public-side release artifact: root-signed intent_template paired with \u00a74.4 ROUTE_SHARD as the \u00a77 iqa:// subject, full 64-hex canonical_digest, five-step offline verification; legacy v:1/v:2 artifacts unchanged. No private key, no signing-host code, no standardization/adoption/certification/joint-ownership claim.",
+   "scenario": "rpki",
+   "sha256": "93172748fd8d9f1223b615a6010f66b6322e31669015a7b64c013f28979ee5d9",
+   "size": 10171,
+   "structure": "v:3 paired",
+   "url": "https://iqa.org/downloads/files/scenario-rpki-credential-v3-20261224.tar.gz",
+   "v1_serial": "rpki-2026-12-22-01",
+   "v2_serial": "rpki-2026-12-24-v3-01",
+   "v3_serial": "rpki-2026-12-24-v3-01",
+   "version": "credential-structure-v3-20261224"
+  },
+  {
+   "artifact_kind": "scenario-credential-v3-release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "f7273880733f1166",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://3c76f399180f163ace6a454bb61febde.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "a5f4892a8d0375d35ead89195252b4f0a3f975fad203b172c0a5a01dc560ed45e1cea6cf26d9b5102f2539759d1f0e6fc9a029cb20f4295ee556f2e2a9c71903",
+    "ts": 1798062181,
+    "v": 1
+   },
+   "filename": "scenario-cmtn-credential-v3-20261224.tar.gz",
+   "intent_summary": "rttp://<sha256(tenant|host_organ)[:8]>.cmtn.iqa",
+   "intent_template": "rttp://*.cmtn.iqa",
+   "package": "scenario/cmtn",
+   "registry": "iqa.org",
+   "reseal_reason": "Published credential structure v:3 public-side release artifact: root-signed intent_template paired with \u00a74.4 ROUTE_SHARD as the \u00a77 iqa:// subject, full 64-hex canonical_digest, five-step offline verification; legacy v:1/v:2 artifacts unchanged. No private key, no signing-host code, no standardization/adoption/certification/joint-ownership claim.",
+   "scenario": "cmtn",
+   "sha256": "3c76f399180f163ace6a454bb61febdee7f09745aa17aff3c30510c074d20b2d",
+   "size": 9170,
+   "structure": "v:3 paired",
+   "url": "https://iqa.org/downloads/files/scenario-cmtn-credential-v3-20261224.tar.gz",
+   "v1_serial": "cmtn-2026-12-22-01",
+   "v2_serial": "cmtn-2026-12-24-v3-01",
+   "v3_serial": "cmtn-2026-12-24-v3-01",
+   "version": "credential-structure-v3-20261224"
+  },
+  {
+   "artifact_kind": "scenario-credential-v3-release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "0afaf55cd1b2c2b0",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://a5628753783e6e3ae28dcf4d57ddc80b.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "9d4f8fd5d1dd0d18453b8d32d690d2e5f4cfdcaa7c1376d14cf71f12326126a16fc2bc3eb213381915f047ae494ea4eecef6954d36ffde456a9a5f34db7f2307",
+    "ts": 1798062181,
+    "v": 1
+   },
+   "filename": "scenario-tanzuji-credential-v3-20261224.tar.gz",
+   "intent_summary": "rttp://guest.tanzuji.iqa and rttp://registered.tanzuji.iqa",
+   "intent_template": "rttp://*.tanzuji.iqa",
+   "package": "scenario/tanzuji",
+   "registry": "iqa.org",
+   "reseal_reason": "Published credential structure v:3 public-side release artifact: root-signed intent_template paired with \u00a74.4 ROUTE_SHARD as the \u00a77 iqa:// subject, full 64-hex canonical_digest, five-step offline verification; legacy v:1/v:2 artifacts unchanged. No private key, no signing-host code, no standardization/adoption/certification/joint-ownership claim.",
+   "scenario": "tanzuji",
+   "sha256": "a5628753783e6e3ae28dcf4d57ddc80be636b57adbac5caf53170c424129694c",
+   "size": 10415,
+   "structure": "v:3 paired",
+   "url": "https://iqa.org/downloads/files/scenario-tanzuji-credential-v3-20261224.tar.gz",
+   "v1_serial": "tanzuji-2026-12-23-01",
+   "v2_serial": "tanzuji-2026-12-24-v3-01",
+   "v3_serial": "tanzuji-2026-12-24-v3-01",
+   "version": "credential-structure-v3-20261224"
+  },
+  {
+   "artifact_kind": "scenario-credential-v3-release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "32588633fa45f534",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://1c9734afb6000df5ef7b666a358ebd6d.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "5e07026289867c009acf09def285087b6a405ac29d6d7b555aa0003c001b3a32febb6c7a090532b0af32028194584e17526af7e6c6969df90edfcf032c78740d",
+    "ts": 1798062181,
+    "v": 1
+   },
+   "filename": "scenario-tanzuji-org-credential-v3-20261224.tar.gz",
+   "intent_summary": "rttp://<sha256(standard_ref|method_version)[:8]>.tanzuji-org.iqa",
+   "intent_template": "rttp://*.tanzuji-org.iqa",
+   "package": "scenario/tanzuji-org",
+   "registry": "iqa.org",
+   "reseal_reason": "Published credential structure v:3 public-side release artifact: root-signed intent_template paired with \u00a74.4 ROUTE_SHARD as the \u00a77 iqa:// subject, full 64-hex canonical_digest, five-step offline verification; legacy v:1/v:2 artifacts unchanged. No private key, no signing-host code, no standardization/adoption/certification/joint-ownership claim.",
+   "scenario": "tanzuji-org",
+   "sha256": "1c9734afb6000df5ef7b666a358ebd6dc2af1ce0d28b0f1bd5793e5684561328",
+   "size": 5259,
+   "structure": "v:3 paired",
+   "url": "https://iqa.org/downloads/files/scenario-tanzuji-org-credential-v3-20261224.tar.gz",
+   "v1_serial": "tanzuji-org-2026-12-22-01",
+   "v2_serial": "tanzuji-org-2026-12-24-v3-01",
+   "v3_serial": "tanzuji-org-2026-12-24-v3-01",
+   "version": "credential-structure-v3-20261224"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
