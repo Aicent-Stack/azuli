@@ -1,0 +1,18 @@
+{
+ "intent_template": "rttp://*.cmtn.iqa",
+ "kind": "organ-authorization-credential",
+ "role": "forge",
+ "root_epoch": "2026-12",
+ "root_fp": "f8374788dde0036a",
+ "scope": "cmtn/*",
+ "scoped_pub": "18b170ae9fc22e77d826907336ce474729484a3e5bdfb6e5a23a9e75152825ce",
+ "seq_alloc": [
+  1,
+  10000
+ ],
+ "serial": "cmtn-2026-12-24-v3-01",
+ "sig": "6ca6d7b0683102b9eba59918b30f576901bbdfaffb8edc0fc90e0b9c9bf26dc97a9512e674c5d960f3c2fea04e854814184f29d9fe46c0ab523d1d3e31553a01",
+ "v": 3,
+ "valid_from": "2026-12-24T00:00:00Z",
+ "valid_until": "2027-06-24T00:00:00Z"
+}
