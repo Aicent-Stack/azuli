@@ -8816,6 +8816,36 @@
    "v2_serial": "tanzuji-org-2026-12-22-01",
    "v2_sha256": "ed02a248fbe3ef68dd1f89309e3cd09d7422b7dac43b4ee07a27c6b12cb1b27f",
    "version": "credential-structure-v1-v2-20261224"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "91fdeff9572122c8",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://20cd35b4244fb3c830b7049849f55cf6.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "9c833ec18a04d18cb05b879338318c8832be559f0cd3a21774950570d88979463a5d06c62cfbc106446367a2becd8faa0f424c2022265720946b7f1b678cfc04",
+    "ts": 1798057309,
+    "v": 1
+   },
+   "filename": "brief-site-20261224b.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Appended one dated 2026-12-24 Public record entry for the five scenario release artifacts preserving credential structure v:1 and v:2 verbatim; all prior entries unchanged. No claim of certification, standardization, adoption or joint ownership.",
+   "rttp_address": "rttp://20cd35b4.site.iqa",
+   "sha256": "20cd35b4244fb3c830b7049849f55cf6c26ad030532dab09718bb819f81415e8",
+   "size": 186809,
+   "supersedes": "2026-12-24-scoped-seq-alignment",
+   "tarball_sha256": "677b7c7267a947c0ee0eb258d4c76156fe2b5c7f48b8bb458022b30fa71cb724",
+   "tarball_size": 43945,
+   "url": "https://iqa.org/seal/brief-site-20261224b.tar.gz",
+   "version": "2026-12-24-scenario-credential-artifacts"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
