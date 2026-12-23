@@ -1,6 +1,20 @@
 {
  "credentials": [
   {
+   "file": "tanzuji-2026-12-24-v3-01.json",
+   "intent_template": "rttp://*.tanzuji.iqa",
+   "legacy": false,
+   "scope": "tanzuji/*",
+   "seq_alloc": [
+    1,
+    10000
+   ],
+   "serial": "tanzuji-2026-12-24-v3-01",
+   "v": 3,
+   "valid_from": "2026-12-24T00:00:00Z",
+   "valid_until": "2027-06-21T00:00:00Z"
+  },
+  {
    "file": "cmtn-2026-12-24-v3-01.json",
    "intent_template": "rttp://*.cmtn.iqa",
    "legacy": false,
@@ -70,7 +84,7 @@
   },
   {
    "file": "tanzuji-2026-12-23-01.json",
-   "legacy": false,
+   "legacy": true,
    "scope": "tanzuji/*",
    "seq_alloc": [
     1,
