@@ -8666,6 +8666,156 @@
    "tarball_size": 43500,
    "url": "https://iqa.org/seal/brief-site-20261224a.tar.gz",
    "version": "2026-12-24-scoped-seq-alignment"
+  },
+  {
+   "artifact_kind": "scenario-credential-release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "2643ce580f89d0ab",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://feca7f2e8532bbcdec0b21b73176b65e.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "c12b53a2a9c9bd878887a4f9afb64cb9951d030dcaca0aff3b7b610bc2cebd80acae431330e3a4bc82a943b7af27b4c1d7ae8e3746a97084916999c8e7aa1e02",
+    "ts": 1798056513,
+    "v": 1
+   },
+   "filename": "scenario-gtiot-credential-v1-v2-20261224.tar.gz",
+   "package": "scenario/gtiot",
+   "registry": "iqa.org",
+   "reseal_reason": "Published public-side release artifact preserving the verbatim v:1 credential (no seq_alloc) and v:2 credential (seq_alloc [1,10000] + seal_seq) of this scenario, with public root key, public-side verifier programs and sample receipt. No private key, no signing-host code, no claim of standardization, adoption, certification or joint ownership.",
+   "scenario": "gtiot",
+   "sha256": "feca7f2e8532bbcdec0b21b73176b65ef602bf0de16cdcb0ca8502998bb551fa",
+   "size": 9834,
+   "url": "https://iqa.org/downloads/files/scenario-gtiot-credential-v1-v2-20261224.tar.gz",
+   "v1_serial": "robot-2026-12-22-01",
+   "v1_sha256": "2ff0af1423d2f6c62d6439bd6a4e88c56acbf1a894cd9991f70b4db928b8cd4d",
+   "v2_serial": "gtiot-2026-12-23-01",
+   "v2_sha256": "441e25d9b2722ddb36f076a233cc605d64434b4a74bf96860f0fc8b6c6108135",
+   "version": "credential-structure-v1-v2-20261224"
+  },
+  {
+   "artifact_kind": "scenario-credential-release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "b6ddf3f4f5241cf1",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://ea9a739f14030f8fee4af53538ee0726.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "1117cae49c9b1f70779af2310d7f7a2b7223c5da3b6e8a7d0ab1f4805e78498b322a7f414ada784dfcf725a4a4852ec2237031745541694725d3a7bad20f8d0d",
+    "ts": 1798056513,
+    "v": 1
+   },
+   "filename": "scenario-rpki-credential-v1-v2-20261224.tar.gz",
+   "package": "scenario/rpki",
+   "registry": "iqa.org",
+   "reseal_reason": "Published public-side release artifact preserving the verbatim v:1 credential (no seq_alloc) and v:2 credential (seq_alloc [1,10000] + seal_seq) of this scenario, with public root key, public-side verifier programs and sample receipt. No private key, no signing-host code, no claim of standardization, adoption, certification or joint ownership.",
+   "scenario": "rpki",
+   "sha256": "ea9a739f14030f8fee4af53538ee07262da73038feafa27106f068ee964b909f",
+   "size": 9757,
+   "url": "https://iqa.org/downloads/files/scenario-rpki-credential-v1-v2-20261224.tar.gz",
+   "v1_serial": "rpki-2026-12-22-01",
+   "v1_sha256": "16ccebb0ee3442972ede47a2f6c7db2fe41f882274ede98cdf79245da98db3d4",
+   "v2_serial": "rpki-2026-12-22-01",
+   "v2_sha256": "909748794cfd44ee3d8c16dc2ab9f7b3341bc2016695c0a916b69da3cd25786e",
+   "version": "credential-structure-v1-v2-20261224"
+  },
+  {
+   "artifact_kind": "scenario-credential-release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "153c56f6323e84c4",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://f5b9bc99355932e1b86c413b386e8d26.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "7be351899de6299e43e4da2b64387977225da025fc182d9133abdb6065cb392435b307f3affd0dd29b524d95c8476d2d86a06352417531dffcd2d392ea8eec06",
+    "ts": 1798056513,
+    "v": 1
+   },
+   "filename": "scenario-cmtn-credential-v1-v2-20261224.tar.gz",
+   "package": "scenario/cmtn",
+   "registry": "iqa.org",
+   "reseal_reason": "Published public-side release artifact preserving the verbatim v:1 credential (no seq_alloc) and v:2 credential (seq_alloc [1,10000] + seal_seq) of this scenario, with public root key, public-side verifier programs and sample receipt. No private key, no signing-host code, no claim of standardization, adoption, certification or joint ownership.",
+   "scenario": "cmtn",
+   "sha256": "f5b9bc99355932e1b86c413b386e8d26dc9bc488891b81e3d0aee37f227cae26",
+   "size": 8792,
+   "url": "https://iqa.org/downloads/files/scenario-cmtn-credential-v1-v2-20261224.tar.gz",
+   "v1_serial": "cmtn-2026-12-22-01",
+   "v1_sha256": "79750867b857a16950d73ef8976474666dcadcef51321b78c37f1857f32b5720",
+   "v2_serial": "cmtn-2026-12-22-01",
+   "v2_sha256": "e4b5f60f8e43b950342df9a83638ab800b53b25a17780610a96b6f6830e771ae",
+   "version": "credential-structure-v1-v2-20261224"
+  },
+  {
+   "artifact_kind": "scenario-credential-release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "b664ea789a2178f4",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://6867bb2139f4fa1a333b76d8f55d64d5.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "9dd36333cea91100677996495c5ebbf8294e2e7ad7959750a1d97a5bf802a85f4b1332e17814d12329b214fd083a1ca7d94c16b1a571a90c8d71cf05dc1c5a01",
+    "ts": 1798056513,
+    "v": 1
+   },
+   "filename": "scenario-tanzuji-credential-v1-v2-20261224.tar.gz",
+   "package": "scenario/tanzuji",
+   "registry": "iqa.org",
+   "reseal_reason": "Published public-side release artifact preserving the verbatim v:1 credential (no seq_alloc) and v:2 credential (seq_alloc [1,10000] + seal_seq) of this scenario, with public root key, public-side verifier programs and sample receipt. No private key, no signing-host code, no claim of standardization, adoption, certification or joint ownership.",
+   "scenario": "tanzuji",
+   "sha256": "6867bb2139f4fa1a333b76d8f55d64d5573f9421fcc8958a3c2637f646f1698d",
+   "size": 9891,
+   "url": "https://iqa.org/downloads/files/scenario-tanzuji-credential-v1-v2-20261224.tar.gz",
+   "v1_serial": "meter-2026-12-21-01",
+   "v1_sha256": "2b3ba8efd6417860db89ed11393845e327c25069ec7f108eeb43460fab8d0fa5",
+   "v2_serial": "tanzuji-2026-12-23-01",
+   "v2_sha256": "797762372a99d4fdcb32eef8ea080a98822d48ba7f933900619a2bb55346ad0d",
+   "version": "credential-structure-v1-v2-20261224"
+  },
+  {
+   "artifact_kind": "scenario-credential-release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "30da0f363b8418a1",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://749dad5fcdef191d952c90324bbd4aa8.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "fe2977fd9c16ec202749ba98c1f1481a59020aa95cf52b4661145d8651f6a475742bada6bd78bbf32cb130bc4e6a590393ce815344195b7f4653997ed0dd3309",
+    "ts": 1798056513,
+    "v": 1
+   },
+   "filename": "scenario-tanzuji-org-credential-v1-v2-20261224.tar.gz",
+   "package": "scenario/tanzuji-org",
+   "registry": "iqa.org",
+   "reseal_reason": "Published public-side release artifact preserving the verbatim v:1 credential (no seq_alloc) and v:2 credential (seq_alloc [1,10000] + seal_seq) of this scenario, with public root key, public-side verifier programs and sample receipt. No private key, no signing-host code, no claim of standardization, adoption, certification or joint ownership.",
+   "scenario": "tanzuji-org",
+   "sha256": "749dad5fcdef191d952c90324bbd4aa8c0466afe822a359c8d6fca4a977f08d0",
+   "size": 5281,
+   "url": "https://iqa.org/downloads/files/scenario-tanzuji-org-credential-v1-v2-20261224.tar.gz",
+   "v1_serial": "tanzuji-org-2026-12-22-01",
+   "v1_sha256": "00c0776e886875bde72134cf76525325fe85276a2a14afd6937796f4bda35ab6",
+   "v2_serial": "tanzuji-org-2026-12-22-01",
+   "v2_sha256": "ed02a248fbe3ef68dd1f89309e3cd09d7422b7dac43b4ee07a27c6b12cb1b27f",
+   "version": "credential-structure-v1-v2-20261224"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
