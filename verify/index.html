@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Open Verifier — AZULI root verification station</title>
+<meta name="description" content="Paste any scoped-key sealed record; AZULI selects the credential by serial and recomputes the four offline steps.">
+<link rel="icon" type="image/svg+xml" href="/verify/favicon.svg">
+<link rel="stylesheet" href="/verify/style.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="https://azuli.com/">AZULI<span>.COM</span></a>
+  <nav class="topnav">
+    <a href="https://azuli.com/">Home</a>
+    <a href="https://azuli.com/verify">Verifier</a>
+    <a href="https://azuli.com/materials/index.json">Public materials</a>
+    <a href="https://iqa.org/landings/">Landings</a>
+  </nav>
+</div></header>
+<main>
+<div class="wrap">
+  <p class="sub">AZULI &middot; Open root verification station</p>
+  <h1>Recheck any sealed record</h1>
+  <p class="lead">Paste a receipt from any double-pillar scene. The station selects the credential by <code class="scheme">cred_serial</code> and recomputes four steps from public bytes — no callback, no issuer online, no private key here.</p>
+  <div class="card">
+    <label for="receipt">sealed record (JSON)</label>
+    <textarea id="receipt" rows="15" style="width:100%;background:#0d0f12;border:1px solid rgba(255,255,255,.14);color:#7dd3fc;padding:13px;font:13px ui-monospace,Consolas,monospace" placeholder="Paste the receipt JSON here&hellip;"></textarea>
+    <button id="vBtn">Verify offline</button>
+    <div id="out" style="margin-top:1.2em"></div>
+  </div>
+  <div class="note"><strong>Four steps:</strong> 1) root public key verifies the credential &rarr; 2) scope and scoped fingerprint gate, subject in scope &rarr; 3) scoped key verifies the record &rarr; 4) address derivation rechecked. Any failed step is a refusal (fail-closed). Fetch the <a href="https://azuli.com/materials/index.json" style="color:#00f2fe">public material directory</a> and verify without this station.</div>
+</div>
+</main>
+<footer><div class="wrap"><div class="foot">
+  <span>&copy; <span id="yr">2026</span> AZULI &middot; <a href="https://azuli.com/">azuli.com</a> &middot; <a href="mailto:lee@azuli.com">lee@azuli.com</a></span>
+</div></div></footer>
+<script>
+const $ = id => document.getElementById(id);
+const IQA_REFUSAL_SEAL = "<svg width=\"118\" height=\"118\" viewBox=\"0 0 120 120\" role=\"img\" aria-label=\"IQA seal (not verified)\"\n       style=\"position:absolute;right:14px;bottom:14px;width:112px;height:112px;opacity:.6\">\n    <defs>\n      <path id=\"refusalArcTop\" d=\"M 16.5,71.6 A 45,45 0 1 1 103.5,71.6\"/>\n      <path id=\"refusalArcBot\" d=\"M 15,60 A 45,45 0 0 0 105,60\"/>\n    </defs>\n    <circle cx=\"60\" cy=\"60\" r=\"57\" fill=\"none\" stroke=\"#9ca3af\" stroke-width=\"2\"/>\n    <circle cx=\"60\" cy=\"60\" r=\"52\" fill=\"none\" stroke=\"#9ca3af\" stroke-width=\"0.8\" opacity=\".75\"/>\n    <circle cx=\"60\" cy=\"60\" r=\"31\" fill=\"none\" stroke=\"#9ca3af\" stroke-width=\"0.8\" opacity=\".75\"/>\n    <text font-family=\"Georgia,serif\" font-size=\"6.8\" fill=\"#9ca3af\" letter-spacing=\"0.9\">\n      <textPath href=\"#refusalArcTop\" startOffset=\"50%\" text-anchor=\"middle\">IDENTITY &#183; QUALITY &#183; ASSURANCE</textPath>\n    </text>\n    <text font-family=\"Georgia,serif\" font-size=\"7.2\" fill=\"#9ca3af\" letter-spacing=\"1.1\">\n      <textPath href=\"#refusalArcBot\" startOffset=\"50%\" text-anchor=\"middle\">SEALED ARTIFACTS &#183; IQA.ORG</textPath>\n    </text>\n    <circle cx=\"15\" cy=\"60\" r=\"1.7\" fill=\"#9ca3af\"/>\n    <circle cx=\"105\" cy=\"60\" r=\"1.7\" fill=\"#9ca3af\"/>\n    <text x=\"60\" y=\"69\" font-family=\"Georgia,serif\" font-size=\"23\" font-weight=\"bold\" fill=\"#9ca3af\"\n          text-anchor=\"middle\" letter-spacing=\"3\">IQA</text>\n  </svg>"
+function refusalRecord(rec, reason){
+  const o = {result: reason};
+  [["observed_scope","scope"],["observed_serial","cred_serial"],["observed_seal_seq","seal_seq"],["observed_address","address"],["observed_root_epoch","root_epoch"],["observed_scoped_fp","scoped_fp"]]
+    .forEach(([k,src]) => { if (rec && rec[src] !== undefined && rec[src] !== null) o[k] = rec[src]; });
+  o.checked_at = new Date().toISOString().replace(/\.\d{3}Z$/, "Z");
+  return o;
+}
+const IQA_SEAL = "<svg width=\"118\" height=\"118\" viewBox=\"0 0 120 120\" role=\"img\" aria-label=\"IQA seal\"\n       style=\"position:absolute;right:14px;bottom:14px;width:112px;height:112px;opacity:.95\">\n    <defs>\n      <path id=\"sealArcTop\" d=\"M 16.5,71.6 A 45,45 0 1 1 103.5,71.6\"/>\n      <path id=\"sealArcBot\" d=\"M 15,60 A 45,45 0 0 0 105,60\"/>\n    </defs>\n    <circle cx=\"60\" cy=\"60\" r=\"57\" fill=\"none\" stroke=\"#d4af37\" stroke-width=\"2\"/>\n    <circle cx=\"60\" cy=\"60\" r=\"52\" fill=\"none\" stroke=\"#d4af37\" stroke-width=\"0.8\" opacity=\".75\"/>\n    <circle cx=\"60\" cy=\"60\" r=\"31\" fill=\"none\" stroke=\"#d4af37\" stroke-width=\"0.8\" opacity=\".75\"/>\n    <text font-family=\"Georgia,serif\" font-size=\"6.8\" fill=\"#d4af37\" letter-spacing=\"0.9\">\n      <textPath href=\"#sealArcTop\" startOffset=\"50%\" text-anchor=\"middle\">IDENTITY &#183; QUALITY &#183; ASSURANCE</textPath>\n    </text>\n    <text font-family=\"Georgia,serif\" font-size=\"7.2\" fill=\"#d4af37\" letter-spacing=\"1.1\">\n      <textPath href=\"#sealArcBot\" startOffset=\"50%\" text-anchor=\"middle\">SEALED ARTIFACTS &#183; IQA.ORG</textPath>\n    </text>\n    <circle cx=\"15\" cy=\"60\" r=\"1.7\" fill=\"#d4af37\"/>\n    <circle cx=\"105\" cy=\"60\" r=\"1.7\" fill=\"#d4af37\"/>\n    <text x=\"60\" y=\"69\" font-family=\"Georgia,serif\" font-size=\"23\" font-weight=\"bold\" fill=\"#d4af37\"\n          text-anchor=\"middle\" letter-spacing=\"3\">IQA</text>\n  </svg>";
+$('vBtn').onclick = async () => {
+  const btn=$('vBtn'); btn.disabled=true;
+  let receipt;
+  try{ receipt=JSON.parse($('receipt').value); }
+  catch(e){ $('out').innerHTML='<span style="color:#ff6b6b">JSON parse failed: '+e.message+'</span>'; btn.disabled=false; return; }
+  try{
+    const r=await fetch('/api/verify',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({receipt})});
+    const j=await r.json();
+ const stamp = j.ok ? ((j.organ_stamp || '') + (j.seal_seq != null ? ' &middot; seal_seq ' + j.seal_seq + ' / ' + (j.seq_alloc ? j.seq_alloc[1] : '?') : ''))
+    : ('Offline check: not verified (fail closed) &middot; ' + j.why + ' &middot; ' + refusalRecord(receipt, j.why).checked_at);
+
+    $('out').innerHTML='<div style="color:'+(j.ok?'#d4af37':'#9ca3af')+';font-size:13px;margin-bottom:.4em">'+stamp+'</div>' +
+      '<div style="color:'+(j.ok?'#4ade80':'#ff6b6b')+';font-weight:700;font-size:1.1rem">'+(j.ok?'&#10003; VERIFIED':'&#10007; '+j.why)+'</div><pre style="position:relative;background:#0d0f12;padding:12px;color:#9ca3af;font:12px monospace">'+(j.ok ? JSON.stringify({scope:j.scope,serial:j.serial,subject:j.subject,result:j.why, organ_stamp:j.organ_stamp, seal_seq:j.seal_seq, seq_budget:(j.seal_seq!=null&&j.seq_alloc?j.seal_seq+' / '+j.seq_alloc[1]:null), seq_alloc_range:j.seq_alloc}, null, 2) + IQA_SEAL : JSON.stringify(refusalRecord(receipt, j.why), null, 2) + IQA_REFUSAL_SEAL)+'</pre>';
+  }catch(e){ $('out').innerHTML='<span style="color:#ff6b6b">Verifier unavailable: '+e.message+'</span>'; }
+  finally{ btn.disabled=false; }
+};
+</script>
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//meter.itsun.com/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '9']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+</body>
+</html>

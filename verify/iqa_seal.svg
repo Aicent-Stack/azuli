@@ -1,0 +1,20 @@
+<svg width="118" height="118" viewBox="0 0 120 120" role="img" aria-label="IQA seal"
+       style="opacity:.95;flex:0 0 auto;margin:2px 4px 0 0">
+    <defs>
+      <path id="sealArcTop" d="M 16.5,71.6 A 45,45 0 1 1 103.5,71.6"/>
+      <path id="sealArcBot" d="M 15,60 A 45,45 0 0 0 105,60"/>
+    </defs>
+    <circle cx="60" cy="60" r="57" fill="none" stroke="#d4af37" stroke-width="2"/>
+    <circle cx="60" cy="60" r="52" fill="none" stroke="#d4af37" stroke-width="0.8" opacity=".75"/>
+    <circle cx="60" cy="60" r="31" fill="none" stroke="#d4af37" stroke-width="0.8" opacity=".75"/>
+    <text font-family="Georgia,serif" font-size="6.8" fill="#d4af37" letter-spacing="0.9">
+      <textPath href="#sealArcTop" startOffset="50%" text-anchor="middle">IDENTITY &#183; QUALITY &#183; ASSURANCE</textPath>
+    </text>
+    <text font-family="Georgia,serif" font-size="7.2" fill="#d4af37" letter-spacing="1.1">
+      <textPath href="#sealArcBot" startOffset="50%" text-anchor="middle">SEALED ARTIFACTS &#183; IQA.ORG</textPath>
+    </text>
+    <circle cx="15" cy="60" r="1.7" fill="#d4af37"/>
+    <circle cx="105" cy="60" r="1.7" fill="#d4af37"/>
+    <text x="60" y="69" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#d4af37"
+          text-anchor="middle" letter-spacing="3">IQA</text>
+  </svg>
