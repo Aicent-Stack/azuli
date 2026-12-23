@@ -9036,6 +9036,36 @@
    "v2_serial": "tanzuji-org-2026-12-24-v3-01",
    "v3_serial": "tanzuji-org-2026-12-24-v3-01",
    "version": "credential-structure-v3-20261224"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "9694dcfceea15a76",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://0baef4e549d94c448b3d854983b02d69.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "ee4201ad2daf84a5d68dbb3178379f74ecc5ecdf3ba715aa98852db88faf9e745e5a719cd5adaf280942b118e8daaae10752af6e46dfa9c49e2d03ed64fdaf06",
+    "ts": 1798062556,
+    "v": 1
+   },
+   "filename": "brief-site-20261224d.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Appended one dated 2026-12-24 Public record entry for the five sealed v:3 paired release artifacts; all prior entries unchanged. No claim of certification, standardization, adoption or joint ownership.",
+   "rttp_address": "rttp://0baef4e5.site.iqa",
+   "sha256": "0baef4e549d94c448b3d854983b02d692c9ac542bf6715aed1ce8da011380eb2",
+   "size": 193081,
+   "supersedes": "2026-12-24-dual-pillar-v3-five-scenarios",
+   "tarball_sha256": "66eed27ce20a6d4da7a1e3230ca9f558cf4dcf36b35ce80d61927e27d0bd08e8",
+   "tarball_size": 44726,
+   "url": "https://iqa.org/seal/brief-site-20261224d.tar.gz",
+   "version": "2026-12-24-v3-release-artifacts"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
