@@ -1,6 +1,20 @@
 {
  "credentials": [
   {
+   "file": "rpki-2026-12-24-v3-01.json",
+   "intent_template": "rttp://*.rpki.iqa",
+   "legacy": false,
+   "scope": "rpki/*",
+   "seq_alloc": [
+    1,
+    10000
+   ],
+   "serial": "rpki-2026-12-24-v3-01",
+   "v": 3,
+   "valid_from": "2026-12-24T00:00:00Z",
+   "valid_until": "2027-06-24T00:00:00Z"
+  },
+  {
    "file": "gtiot-2026-12-24-v3-01.json",
    "intent_template": "rttp://*.gtiot.iqa",
    "legacy": false,
@@ -29,7 +43,7 @@
   },
   {
    "file": "rpki-2026-12-22-01.json",
-   "legacy": false,
+   "legacy": true,
    "scope": "rpki/*",
    "seq_alloc": [
     1,
