@@ -9066,6 +9066,36 @@
    "tarball_size": 44726,
    "url": "https://iqa.org/seal/brief-site-20261224d.tar.gz",
    "version": "2026-12-24-v3-release-artifacts"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "51a9cc81e9982f98",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://b68416b16540edd97d0f71ad349df52a.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "6a932c6289ab9fd155a77db18a465ccb1f614726eae99d6c479b487c2f9209e4b8a0d55f941e351b8a3d4dfd0e83aa0de5a953a564f12da736f0cfec50256300",
+    "ts": 1798063243,
+    "v": 1
+   },
+   "filename": "brief-site-20261224e.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Removed one accidentally duplicated identical 2026-12-24 Public record row (v:1/v:2 scenario release artifacts); no entry text was rewritten, no entry removed from the historical record, and no claim of certification, standardization, adoption or joint ownership.",
+   "rttp_address": "rttp://b68416b1.site.iqa",
+   "sha256": "b68416b16540edd97d0f71ad349df52ac1bc2bc4eda5ca25412d733ce54105e6",
+   "size": 190961,
+   "supersedes": "2026-12-24-v3-release-artifacts",
+   "tarball_sha256": "92eb3a5560469eeb74af8b0fed8b816ac3ea199f89baba777145531963b2b40e",
+   "tarball_size": 44562,
+   "url": "https://iqa.org/seal/brief-site-20261224e.tar.gz",
+   "version": "2026-12-24-public-record-dedup"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
