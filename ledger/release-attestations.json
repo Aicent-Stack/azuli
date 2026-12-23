@@ -8846,6 +8846,36 @@
    "tarball_size": 43945,
    "url": "https://iqa.org/seal/brief-site-20261224b.tar.gz",
    "version": "2026-12-24-scenario-credential-artifacts"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "d2593bb6b3a1f1cf",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://6b272e7196325d399d6caeb3719ec43b.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "24ce90acd9f411a00751f751aeb1f9d188280d30fc1dc126713e04d95476d48fde1e02248dfadd5ed19737a4d454ad47c7d58ee3a42b468221de55593cc83209",
+    "ts": 1798061474,
+    "v": 1
+   },
+   "filename": "brief-site-20261224c.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Appended one dated 2026-12-24 Public record entry for credential structure v:3 completing the paired RTTP + IQA dual pillar across all five scenarios; all prior entries unchanged. No claim of certification, standardization, adoption or joint ownership.",
+   "rttp_address": "rttp://6b272e71.site.iqa",
+   "sha256": "6b272e7196325d399d6caeb3719ec43b399b502f272ebef68dedee5c74e00157",
+   "size": 191362,
+   "supersedes": "2026-12-24-scenario-credential-artifacts",
+   "tarball_sha256": "0abb43c033f6404ce29809706742a4b3863646dd178041c59bf2cc71dfdb9883",
+   "tarball_size": 44465,
+   "url": "https://iqa.org/seal/brief-site-20261224c.tar.gz",
+   "version": "2026-12-24-dual-pillar-v3-five-scenarios"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
