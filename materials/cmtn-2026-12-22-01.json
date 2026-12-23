@@ -5,9 +5,13 @@
  "root_fp": "f8374788dde0036a",
  "scope": "cmtn/*",
  "scoped_pub": "18b170ae9fc22e77d826907336ce474729484a3e5bdfb6e5a23a9e75152825ce",
+ "seq_alloc": [
+  1,
+  10000
+ ],
  "serial": "cmtn-2026-12-22-01",
- "sig": "7851156a16a658a50d40a58b20862925c34ab8d0ef39c82a2f78d961f4d8b877276e81dd236a8f1e21bb79c034f4785d06205171b53a2aecd660bd664ffb6e01",
- "v": 1,
+ "sig": "0979da24eef37e505e2f32487c62ab702bdaf15cacb3e6c1100a1e0436b5bf22dd548c9ffc4581b88576f9696932f46f4d4bfce3b541093cbce699968cba7408",
+ "v": 2,
  "valid_from": "2026-12-22T00:00:00Z",
  "valid_until": "2027-06-22T00:00:00Z"
 }

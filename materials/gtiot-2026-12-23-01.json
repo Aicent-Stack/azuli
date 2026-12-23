@@ -1,0 +1,17 @@
+{
+ "kind": "organ-authorization-credential",
+ "role": "forge",
+ "root_epoch": "2026-12",
+ "root_fp": "f8374788dde0036a",
+ "scope": "gtiot/*",
+ "scoped_pub": "b2b26f47688939b0a2d8becbd0342940356ca8c3cfa075d91cfc1798b6fd12a1",
+ "seq_alloc": [
+  1,
+  10000
+ ],
+ "serial": "gtiot-2026-12-23-01",
+ "sig": "bf17d5663f635b9eb3bec38a76da862e72c4d75a5556082de6c09d0239171e4148bbc8ea24f473ff68e656da2fd9b728072397aeb5590f950918da0d1ff27d0b",
+ "v": 2,
+ "valid_from": "2026-12-23T00:00:00Z",
+ "valid_until": "2027-06-22T00:00:00Z"
+}

@@ -1,0 +1,17 @@
+{
+ "kind": "organ-authorization-credential",
+ "role": "forge",
+ "root_epoch": "2026-12",
+ "root_fp": "f8374788dde0036a",
+ "scope": "tanzuji/*",
+ "scoped_pub": "5464f7f7c667523025e291f6637ba24ca95c8daa0960e2cca8a23ca2d3db2eaf",
+ "seq_alloc": [
+  1,
+  10000
+ ],
+ "serial": "tanzuji-2026-12-23-01",
+ "sig": "4ba4618bc71192210ce7665fe2e614c4a9be8a7dace07f04f98b18d2076fa34b9ca07e384f344d15c53ed280522d87590a9d09f02e37ccb3d93199c4ec449f08",
+ "v": 2,
+ "valid_from": "2026-12-23T00:00:00Z",
+ "valid_until": "2027-06-21T00:00:00Z"
+}

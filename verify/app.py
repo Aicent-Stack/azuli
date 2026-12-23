@@ -37,6 +37,13 @@ def verify(receipt, creds):
     cs = dict(cred); csig = bytes.fromhex(cs.pop('sig'))
     if not E.verify(ROOT_PUB, canonical(cs), csig):
         return False, 'credential_root_sig_bad', None
+    seq_alloc = cs.get('seq_alloc')
+    seal_seq = receipt.get('seal_seq')
+    if seal_seq is not None:
+        if not isinstance(seq_alloc, list) or len(seq_alloc) != 2:
+            return False, 'seq_alloc_missing', None
+        if not isinstance(seal_seq, int) or not (seq_alloc[0] <= seal_seq <= seq_alloc[1]):
+            return False, 'seq_out_of_alloc', scope
     scope = cs.get('scope', '')
     # 2) scope + scoped fingerprint gate
     scoped_pub = bytes.fromhex(cs['scoped_pub'])
@@ -96,7 +103,7 @@ class H(BaseHTTPRequestHandler):
             return self._send(400, {'error': 'bad json', 'detail': str(e)[:100]})
         receipt = obj.get('receipt', obj)
         ok, why, scope = verify(receipt, _load_creds())
-        return self._send(200, {'ok': ok, 'why': why, 'scope': scope,
+        return self._send(200, {'ok': ok, 'why': why, 'organ_stamp': 'IQA Organ Stamp (delegated)', 'seal_seq': receipt.get('seal_seq'), 'seq_alloc': _load_creds().get(receipt.get('cred_serial', ''), {}).get('seq_alloc'), 'scope': scope,
                                 'serial': receipt.get('cred_serial'),
                                 'subject': receipt.get('subject')})
 
