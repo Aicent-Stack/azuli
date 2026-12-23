@@ -8606,6 +8606,36 @@
    "tarball_size": 42614,
    "url": "https://iqa.org/seal/brief-site-20261223a.tar.gz",
    "version": "2026-12-23-brief-five-new-live"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "d8ae2196de038a38",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://3e0f2659dd457fbf8ab7c25efed5db51.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "278f5aee84be1fdfc8cf7a831986d1554e9289c16523d77d5fae4ac979441dac9f121f5fafff987e2c450c1a2c841709379f4945dc3634b4d05769a90ef1730a",
+    "ts": 1798032559,
+    "v": 1
+   },
+   "filename": "brief-site-20261223b.tar.gz",
+   "package": "site/brief",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Removed the duplicate old MCP tools row from Reviewer brief (keeping the newer detailed iqa-mcp row) and pinned one dated Public record entry for the independent third-party 21/21 verification of aicent-ae128-fail-closed via probityai issue #962 and PR #1043; sealed page and bundle updated. No prior entry rewritten, no claim of certification, standardization, adoption or joint ownership.",
+   "rttp_address": "rttp://3e0f2659.site.iqa",
+   "sha256": "3e0f2659dd457fbf8ab7c25efed5db513096f96565c317944b8bc325b00f05a2",
+   "size": 182422,
+   "supersedes": "2026-12-23-brief-five-new-live",
+   "tarball_sha256": "a8613782134eb5990af0e0bec8c471babc41ad0237191a697bfb4eb456f97284",
+   "tarball_size": 43086,
+   "url": "https://iqa.org/seal/brief-site-20261223b.tar.gz",
+   "version": "2026-12-23-brief-independent-ae128"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
