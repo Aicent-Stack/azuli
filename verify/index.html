@@ -58,7 +58,7 @@ $('vBtn').onclick = async () => {
     : ('Offline check: not verified (fail closed) &middot; ' + j.why + ' &middot; ' + refusalRecord(receipt, j.why).checked_at);
 
     $('out').innerHTML='<div style="color:'+(j.ok?'#d4af37':'#9ca3af')+';font-size:13px;margin-bottom:.4em">'+stamp+'</div>' +
-      '<div style="color:'+(j.ok?'#4ade80':'#ff6b6b')+';font-weight:700;font-size:1.1rem">'+(j.ok?'&#10003; VERIFIED':'&#10007; '+j.why)+'</div><pre style="position:relative;background:#0d0f12;padding:12px;color:#9ca3af;font:12px monospace">'+(j.ok ? JSON.stringify({scope:j.scope,serial:j.serial,subject:j.subject,result:j.why, organ_stamp:j.organ_stamp, seal_seq:j.seal_seq, seq_budget:(j.seal_seq!=null&&j.seq_alloc?j.seal_seq+' / '+j.seq_alloc[1]:null), seq_alloc_range:j.seq_alloc}, null, 2) + IQA_SEAL : JSON.stringify(refusalRecord(receipt, j.why), null, 2) + IQA_REFUSAL_SEAL)+'</pre>';
+      '<div style="color:'+(j.ok?'#4ade80':'#ff6b6b')+';font-weight:700;font-size:1.1rem">'+(j.ok?'&#10003; VERIFIED':'&#10007; '+j.why)+'</div><pre style="position:relative;background:#0d0f12;padding:12px;color:#9ca3af;font:12px monospace">'+(j.ok ? JSON.stringify({scope:j.scope,serial:j.serial,subject:j.subject,result:j.why, organ_stamp:j.organ_stamp, verification_path:j.verification_path, intent_uri:j.intent_uri, route_shard:j.route_shard, canonical_digest:j.canonical_digest, seal_seq:j.seal_seq, seq_budget:(j.seal_seq!=null&&j.seq_alloc?j.seal_seq+' / '+j.seq_alloc[1]:null), seq_alloc_range:j.seq_alloc}, null, 2) + IQA_SEAL : JSON.stringify(refusalRecord(receipt, j.why), null, 2) + IQA_REFUSAL_SEAL)+'</pre>';
   }catch(e){ $('out').innerHTML='<span style="color:#ff6b6b">Verifier unavailable: '+e.message+'</span>'; }
   finally{ btn.disabled=false; }
 };

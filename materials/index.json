@@ -1,93 +1,107 @@
 {
- "kind": "azuli-root-verification-materials",
- "root_epoch": "2026-12",
- "root_fp": "f8374788dde0036a",
- "root_pub": "80d93f1f86f0c5ce2d96cb6b8de758db749fcc3eaea5e6fab74b09a10507fd08",
  "credentials": [
   {
-   "file": "gtiot-2026-12-23-01.json",
+   "file": "gtiot-2026-12-24-v3-01.json",
+   "intent_template": "rttp://*.gtiot.iqa",
+   "legacy": false,
    "scope": "gtiot/*",
-   "serial": "gtiot-2026-12-23-01",
-   "valid_from": "2026-12-23T00:00:00Z",
-   "valid_until": "2027-06-22T00:00:00Z",
-   "v": 2,
    "seq_alloc": [
     1,
     10000
    ],
-   "legacy": false
+   "serial": "gtiot-2026-12-24-v3-01",
+   "v": 3,
+   "valid_from": "2026-12-24T00:00:00Z",
+   "valid_until": "2027-06-24T00:00:00Z"
+  },
+  {
+   "file": "gtiot-2026-12-23-01.json",
+   "legacy": true,
+   "scope": "gtiot/*",
+   "seq_alloc": [
+    1,
+    10000
+   ],
+   "serial": "gtiot-2026-12-23-01",
+   "v": 2,
+   "valid_from": "2026-12-23T00:00:00Z",
+   "valid_until": "2027-06-22T00:00:00Z"
   },
   {
    "file": "rpki-2026-12-22-01.json",
+   "legacy": false,
    "scope": "rpki/*",
-   "serial": "rpki-2026-12-22-01",
-   "valid_from": "2026-12-22T00:00:00Z",
-   "valid_until": "2027-06-22T00:00:00Z",
-   "v": 2,
    "seq_alloc": [
     1,
     10000
    ],
-   "legacy": false
+   "serial": "rpki-2026-12-22-01",
+   "v": 2,
+   "valid_from": "2026-12-22T00:00:00Z",
+   "valid_until": "2027-06-22T00:00:00Z"
   },
   {
    "file": "tanzuji-2026-12-23-01.json",
+   "legacy": false,
    "scope": "tanzuji/*",
-   "serial": "tanzuji-2026-12-23-01",
-   "valid_from": "2026-12-23T00:00:00Z",
-   "valid_until": "2027-06-21T00:00:00Z",
-   "v": 2,
    "seq_alloc": [
     1,
     10000
    ],
-   "legacy": false
+   "serial": "tanzuji-2026-12-23-01",
+   "v": 2,
+   "valid_from": "2026-12-23T00:00:00Z",
+   "valid_until": "2027-06-21T00:00:00Z"
   },
   {
    "file": "cmtn-2026-12-22-01.json",
+   "legacy": false,
    "scope": "cmtn/*",
-   "serial": "cmtn-2026-12-22-01",
-   "valid_from": "2026-12-22T00:00:00Z",
-   "valid_until": "2027-06-22T00:00:00Z",
-   "v": 2,
    "seq_alloc": [
     1,
     10000
    ],
-   "legacy": false
+   "serial": "cmtn-2026-12-22-01",
+   "v": 2,
+   "valid_from": "2026-12-22T00:00:00Z",
+   "valid_until": "2027-06-22T00:00:00Z"
   },
   {
    "file": "tanzuji-org-2026-12-22-01.json",
+   "legacy": false,
    "scope": "tanzuji-org/*",
-   "serial": "tanzuji-org-2026-12-22-01",
-   "valid_from": "2026-12-22T00:00:00Z",
-   "valid_until": "2027-06-22T00:00:00Z",
-   "v": 2,
    "seq_alloc": [
     1,
     10000
    ],
-   "legacy": false
+   "serial": "tanzuji-org-2026-12-22-01",
+   "v": 2,
+   "valid_from": "2026-12-22T00:00:00Z",
+   "valid_until": "2027-06-22T00:00:00Z"
   },
   {
    "file": "robot-2026-12-22-01.json",
+   "legacy": true,
    "scope": "robot/*",
-   "serial": "robot-2026-12-22-01",
-   "valid_from": "2026-12-22T00:00:00Z",
-   "valid_until": "2027-06-22T00:00:00Z",
-   "v": 1,
    "seq_alloc": null,
-   "legacy": true
+   "serial": "robot-2026-12-22-01",
+   "v": 1,
+   "valid_from": "2026-12-22T00:00:00Z",
+   "valid_until": "2027-06-22T00:00:00Z"
   },
   {
    "file": "meter-2026-12-21-01.json",
+   "legacy": true,
    "scope": "meter/*",
-   "serial": "meter-2026-12-21-01",
-   "valid_from": "2026-12-21T00:00:00Z",
-   "valid_until": "2027-06-21T00:00:00Z",
-   "v": 1,
    "seq_alloc": null,
-   "legacy": true
+   "serial": "meter-2026-12-21-01",
+   "v": 1,
+   "valid_from": "2026-12-21T00:00:00Z",
+   "valid_until": "2027-06-21T00:00:00Z"
   }
- ]
+ ],
+ "kind": "azuli-root-verification-materials",
+ "root_epoch": "2026-12",
+ "root_fp": "f8374788dde0036a",
+ "root_pub": "80d93f1f86f0c5ce2d96cb6b8de758db749fcc3eaea5e6fab74b09a10507fd08"
 }
