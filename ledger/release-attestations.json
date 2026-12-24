@@ -9216,6 +9216,35 @@
    "tarball_size": 38408,
    "url": "https://iqa.org/seal/whitepaper-site-20261225b.tar.gz",
    "version": "2026-12-25-whitepaper-wide-1400"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "b99eab38be12ff50",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://e936b0ff4f4b01f2c7380cacc5f6df9a.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "e9b278aa9cda879ce17a8078738d432799ca40957e982ceaf384217cccaeae41943c615b79ad85593cc1ff2b3f6e00cfb01eaeb58612a1918fc12af093913e0a",
+    "ts": 1798146939,
+    "v": 1
+   },
+   "filename": "aicent-scoped-seal-key-site-20261225a.tar.gz",
+   "package": "site/aicent-scoped-seal-key",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First publication of the 18-block recorded-run report page for the seventh vector family anchored to draft-li-rttp-iqa-addressing-04 sections 5.1, 6.5, 8.1, 8.2.1 and 8.2.2; 24/24 cases agree and 13/13 mutants killed, recorded in family-runner/run-output.json with 151/151 and 106/106 across seven families.",
+   "rttp_address": "rttp://e936b0ff.site.iqa",
+   "sha256": "e936b0ff4f4b01f2c7380cacc5f6df9ab77a6c1fa78f2a149754671629760b3b",
+   "size": 28460,
+   "tarball_sha256": "dab77ecf994393d4efff5acdfaf3f5526a53804f12a02946923d058e8f3096b8",
+   "tarball_size": 8283,
+   "url": "https://iqa.org/seal/aicent-scoped-seal-key-site-20261225a.tar.gz",
+   "version": "2026-12-25-aicent-scoped-seal-key-18block-report"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
