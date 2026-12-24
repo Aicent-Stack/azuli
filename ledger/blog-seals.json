@@ -8088,6 +8088,264 @@
    "title_en": "Who holds your attestations, rechecked by the tenant",
    "title_zh": "\u8c01\u5728\u6258\u7ba1\u4f60\u7684\u8bc1\u636e\uff0c\u79df\u6237\u81ea\u5df1\u590d\u6838",
    "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://e5794ef45c9bc1010a1cb248dbfc92df.forge.iqa",
+    "rttp": "rttp://e5794ef4.blog.aicent"
+   },
+   "date": "2026-12-24",
+   "digest": "e5794ef45c9bc1010a1cb248dbfc92df0cff306471b4b3e73c15d90a69413734",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "8c3aab31990b735d",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://e5794ef45c9bc1010a1cb248dbfc92df.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d1f76bc5b1d818742bd94fc66d4cbc8d94a5c24e7d0b0e4aa8de4972d2f7b277e4feec6a0f6c80f7fdb395479175cbb6887fe6a134778ec3281215f4fc434c06",
+    "ts": 1798122133,
+    "v": 1
+   },
+   "sealed_at": 1798122133,
+   "slug": "a-calculation-with-a-stable-address-v3-paired",
+   "snapshot_en": {
+    "sha256": "e727b138704e0ce2072c1a1947782c8cae77f4fa8a129fae81735923fce9e94b",
+    "url": "https://blog.aicent.com/a-calculation-with-a-stable-address-v3-paired/"
+   },
+   "snapshot_zh": {
+    "sha256": "5f2e8524143069d5a76538f8b4f732a10340b1bb5acbe58f2e6290a7fe475f3b",
+    "url": "https://blog.aicent.com/zh/a-calculation-with-a-stable-address-v3-paired/"
+   },
+   "source_en": {
+    "path": "_src/a-calculation-with-a-stable-address-v3-paired.html",
+    "sha256": "8ad1d50a8407d82d73e4898dbe667dd344c1d54973ca8f94eeea6c840de65284"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-calculation-with-a-stable-address-v3-paired.html",
+    "sha256": "0923c0683f8adbd4d8d512208ddc8bee14e597cd42161cc776909887e1727196"
+   },
+   "title_en": "A stable address for a carbon calculation: v:3 guest and registered tiers",
+   "title_zh": "\u78b3\u8ba1\u91cf\u7ed3\u679c\u7684\u7a33\u5b9a\u5730\u5740\uff1atanzuji V3 \u6e38\u5ba2\u4e0e\u6ce8\u518c\u4e24\u7248",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://81a42239b9e593cadc0f1d79f373e78c.forge.iqa",
+    "rttp": "rttp://81a42239.blog.aicent"
+   },
+   "date": "2026-12-24",
+   "digest": "81a42239b9e593cadc0f1d79f373e78cc6dbc207e4026fa58bd79bae97f540fd",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "2431c9a7587ae2fb",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://81a42239b9e593cadc0f1d79f373e78c.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "a22a9367ee38366f7f96b979a78cb912eb7d87e0dafc4153bee1af9b05122349feefb06eb12fbb095949e1040fde0e5cb42131034872a837ca4b26f10f886906",
+    "ts": 1798122133,
+    "v": 1
+   },
+   "sealed_at": 1798122133,
+   "slug": "a-claim-about-a-route-state-v3-paired",
+   "snapshot_en": {
+    "sha256": "520c78559dcdbc3eb0116472393d50ebeae4acdf386a3d542372881625e9f53d",
+    "url": "https://blog.aicent.com/a-claim-about-a-route-state-v3-paired/"
+   },
+   "snapshot_zh": {
+    "sha256": "36f72d8fe50377113e649837d5f60fdb2a07c9ee0a6f49d58d9f3fb8fa11be86",
+    "url": "https://blog.aicent.com/zh/a-claim-about-a-route-state-v3-paired/"
+   },
+   "source_en": {
+    "path": "_src/a-claim-about-a-route-state-v3-paired.html",
+    "sha256": "1ec33279321e32618a80bf17407af783307d197258189d391c46dbf14cca3aa3"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-claim-about-a-route-state-v3-paired.html",
+    "sha256": "c0cc50617ea9a1ab9c4e3ed569c8dbca28d796d6da7dbbb74984ee53b7e95c8e"
+   },
+   "title_en": "A declared route-origin state you can recheck offline: v:3 in RPKI",
+   "title_zh": "\u53ef\u79bb\u7ebf\u590d\u6838\u7684\u8def\u7531\u6e90\u58f0\u660e\u72b6\u6001\uff1aRPKI V3 \u4e94\u6b65\u914d\u5bf9",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://b8f34d42d5329186f3d510ac430252d4.forge.iqa",
+    "rttp": "rttp://b8f34d42.blog.aicent"
+   },
+   "date": "2026-12-24",
+   "digest": "b8f34d42d5329186f3d510ac430252d44bceaa8fa4fd4180232804664504435e",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "ec3047089850c689",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://b8f34d42d5329186f3d510ac430252d4.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "bdc46eff6eb45bee5c0cdf0e01a883d369d10bed0e979e8c817824f42a898ece025c10b18e8b951c0b2c5fa75fa4251720bf71b449e3ad6c17a5a17aae9c0508",
+    "ts": 1798122133,
+    "v": 1
+   },
+   "sealed_at": 1798122133,
+   "slug": "five-paired-steps-v3",
+   "snapshot_en": {
+    "sha256": "adf2f7a4356b57967f0607e4ee253f34abe727c0799be94f3a339c11153da1f7",
+    "url": "https://blog.aicent.com/five-paired-steps-v3/"
+   },
+   "snapshot_zh": {
+    "sha256": "0c90c82aba1265b367f7f5a6f1805a2d1529ea2fde139e0ff003c4e78e67cf97",
+    "url": "https://blog.aicent.com/zh/five-paired-steps-v3/"
+   },
+   "source_en": {
+    "path": "_src/five-paired-steps-v3.html",
+    "sha256": "a88429f256b6e72f836635ae96425080f2f0afbf57839692780ef9ec8191069e"
+   },
+   "source_zh": {
+    "path": "_src_zh/five-paired-steps-v3.html",
+    "sha256": "197eeb12f2931142920be367f527140eb4b0815b58d50283ef471c869cebbcf9"
+   },
+   "title_en": "Five paired steps: what v:3 adds to the dual-pillar model",
+   "title_zh": "\u4e94\u6b65\u914d\u5bf9\uff1a\u53cc\u67f1 V3 \u8865\u4e0a\u4e86\u4ec0\u4e48",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://2209e5ec291e32278368962c669beeed.forge.iqa",
+    "rttp": "rttp://2209e5ec.blog.aicent"
+   },
+   "date": "2026-12-24",
+   "digest": "2209e5ec291e32278368962c669beeed45766095e47fe5504b24fdf870c2b1e1",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "0f2cf27ba2fc29fa",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://2209e5ec291e32278368962c669beeed.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "5a65fa7fea712d00eab43610d7644e00ccd673d677cd9c18a5362a2bc6cda7108d63a70abd0500bb2e5409ee3a3890df3c543c28125456a261c5bf874b9d570e",
+    "ts": 1798122133,
+    "v": 1
+   },
+   "sealed_at": 1798122133,
+   "slug": "one-machine-one-code-v3-paired",
+   "snapshot_en": {
+    "sha256": "ff93f7a932f9e05dcce01f839d0e3c4a4ce431e7c6c7de210dd5c4759e2b871d",
+    "url": "https://blog.aicent.com/one-machine-one-code-v3-paired/"
+   },
+   "snapshot_zh": {
+    "sha256": "7e7e50810f58515bba8cb0884359ec26e42964ff2d638f3ba41dacb507ff30d5",
+    "url": "https://blog.aicent.com/zh/one-machine-one-code-v3-paired/"
+   },
+   "source_en": {
+    "path": "_src/one-machine-one-code-v3-paired.html",
+    "sha256": "e53a6713725132c2eead6bf07fca0ac17df77740b0b52aec54ddd18b70f91305"
+   },
+   "source_zh": {
+    "path": "_src_zh/one-machine-one-code-v3-paired.html",
+    "sha256": "db9f34838e351ffa96fbd8a4c00f8757ad08fed6518a69a237e82e0f9278f688"
+   },
+   "title_en": "One machine, one code, with a paired intent address: v:3 in GTIOT",
+   "title_zh": "\u4e00\u673a\u4e00\u7801\u7684\u914d\u5bf9\u610f\u56fe\u5730\u5740\uff1aGTIOT V3 \u4e94\u6b65\u914d\u5bf9",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://3fd1fc4a25eccf242fab4145f2a1f572.forge.iqa",
+    "rttp": "rttp://3fd1fc4a.blog.aicent"
+   },
+   "date": "2026-12-24",
+   "digest": "3fd1fc4a25eccf242fab4145f2a1f5720d8ed1b51ab40649522c49636b5fe5f6",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "85f6725ae58f3070",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://3fd1fc4a25eccf242fab4145f2a1f572.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "b91002a68830bfb456d7e947b0d6901d635ea669c11394e82d4782a44ccaeee7a70c114116b3b8bccb2ae50bd03da193e9f156678ff8799bd92050f9f35e2102",
+    "ts": 1798122133,
+    "v": 1
+   },
+   "sealed_at": 1798122133,
+   "slug": "the-method-version-under-seal-v3-paired",
+   "snapshot_en": {
+    "sha256": "0ae682d3c07cf28ce316129fc9bfdb7cff59e93f6933e2ccd85ca0823b6bb55a",
+    "url": "https://blog.aicent.com/the-method-version-under-seal-v3-paired/"
+   },
+   "snapshot_zh": {
+    "sha256": "cc7358f3dc246d7beac591f024be4e17150c4e9e550613bab2652f23136c1080",
+    "url": "https://blog.aicent.com/zh/the-method-version-under-seal-v3-paired/"
+   },
+   "source_en": {
+    "path": "_src/the-method-version-under-seal-v3-paired.html",
+    "sha256": "a6e365ee9abaa90451d19743957d8a18ec08ea145e40323ee9d8b8779ec451b5"
+   },
+   "source_zh": {
+    "path": "_src_zh/the-method-version-under-seal-v3-paired.html",
+    "sha256": "c27d9c512750c82d449a43d56ec68a497b498b4d80e3f2d52e58cce5faa13519"
+   },
+   "title_en": "The method version under seal: v:3 paired declarations in tanzuji.org",
+   "title_zh": "\u65b9\u6cd5\u7248\u672c\u5199\u5728\u5c01\u5370\u91cc\uff1atanzuji.org V3 \u4e94\u6b65\u914d\u5bf9",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://7f9fda579a7f0653ce33b111cda709b9.forge.iqa",
+    "rttp": "rttp://7f9fda57.blog.aicent"
+   },
+   "date": "2026-12-24",
+   "digest": "7f9fda579a7f0653ce33b111cda709b9ab8b7bf44794b83094fc0cdb7f1c079f",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "26dcb932c79e65f3",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://7f9fda579a7f0653ce33b111cda709b9.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "31b134a14d337e5dce83e3fd929b1a204e3b7ad1c5a2a93731cc38f49cf56bb18b43f0921ed64b353a0b7661b56aeb8935b92aaa11d73be58297bc2a93a48100",
+    "ts": 1798122133,
+    "v": 1
+   },
+   "sealed_at": 1798122133,
+   "slug": "who-hosts-the-attestation-v3-paired",
+   "snapshot_en": {
+    "sha256": "560d60eb145c498d372b466f0965c71e6b35315ecc43765bdcf91ea517e8570a",
+    "url": "https://blog.aicent.com/who-hosts-the-attestation-v3-paired/"
+   },
+   "snapshot_zh": {
+    "sha256": "5f49d411a5205ea8412618d06bbee644dc023dc6d4b35effec729ea81e163181",
+    "url": "https://blog.aicent.com/zh/who-hosts-the-attestation-v3-paired/"
+   },
+   "source_en": {
+    "path": "_src/who-hosts-the-attestation-v3-paired.html",
+    "sha256": "4ddc88456e4c183e2b01f7537a5f1f27ee08566ac48845ddc90e9111a5593ae6"
+   },
+   "source_zh": {
+    "path": "_src_zh/who-hosts-the-attestation-v3-paired.html",
+    "sha256": "277a54bdb009ddcc54f264720585623230ffb346416c69faa4993bbbd8d6f3d5"
+   },
+   "title_en": "Who hosts the attestation: v:3 paired boundaries in CMTN",
+   "title_zh": "\u8c01\u5728\u6258\u7ba1\u8fd9\u4efd\u58f0\u660e\uff1aCMTN V3 \u914d\u5bf9\u8fb9\u754c",
+   "version": 1
   }
  ],
  "tool": "blog seal wave 1: full backfill of the published archive; seal binds bilingual sources (append-only per version); snapshot fields record the page as first published for the version (template-only changes do not re-seal; source changes bump the version)",
