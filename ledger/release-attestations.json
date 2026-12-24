@@ -9305,6 +9305,36 @@
    "tarball_size": 8376,
    "url": "https://iqa.org/seal/aicent-scoped-seal-key-site-20261225d.tar.gz",
    "version": "2026-12-25-aicent-scoped-seal-key-18block-report-citation-candidates"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "c8f2ae2c274c1a63",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://77107525ac4dd4a5bec26ccd1eea8038.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "f863361f843407bdc0d0c6b66e92e900a85ce3984783142bbf192714fbd548f3e1ea161c7d84b6b36374ada71b3f685efc1ad075e52fd6ac1faff811fc4ec10f",
+    "ts": 1798150076,
+    "v": 1
+   },
+   "filename": "aicent-scoped-seal-key-site-20261225e.tar.gz",
+   "package": "site/aicent-scoped-seal-key",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Align the Citation block verbatim with the six prior family report pages: runner family_runner.py, repository pinned to the commit that introduced the seventh family (bbbc41d/family-runner), operator ShaoBao Li (Lee) / Aicent Stack, RTTP CRI 27, IQA CRI 28 and the public-reference request. Cross-links remain in the Artifact/download section and the conformance index card. No vector, verdict or count changed.",
+   "rttp_address": "rttp://77107525.site.iqa",
+   "sha256": "77107525ac4dd4a5bec26ccd1eea8038ef5cd6d9096c8fb7ee6a6654221aac46",
+   "size": 28282,
+   "supersedes": "2026-12-25-aicent-scoped-seal-key-18block-report-citation-candidates",
+   "tarball_sha256": "4c09eda5393ea4a119f98a545c7ba994ba29b456e9e022131b4b091a4fa74baa",
+   "tarball_size": 8339,
+   "url": "https://iqa.org/seal/aicent-scoped-seal-key-site-20261225e.tar.gz",
+   "version": "2026-12-25-aicent-scoped-seal-key-18block-report-citation-house-format"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
