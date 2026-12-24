@@ -9245,6 +9245,66 @@
    "tarball_size": 8283,
    "url": "https://iqa.org/seal/aicent-scoped-seal-key-site-20261225a.tar.gz",
    "version": "2026-12-25-aicent-scoped-seal-key-18block-report"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "69d2e42bd4e4383e",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://520f84aff049cb91196ad283de80f12a.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "93aa8032eaea7f65b437477a85b781aee93ba932060632717cb881d2c0fc1e086efe0e1128baaaca103f4060c99c548d1be4962e96b5cc5d634d079120b04a03",
+    "ts": 1798148989,
+    "v": 1
+   },
+   "filename": "aicent-scoped-seal-key-site-20261225c.tar.gz",
+   "package": "site/aicent-scoped-seal-key",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Align the Citation block with the standing run-report\u7f72\u540d rule used by the six prior family report pages (runner / repository / operator ShaoBao Li (Lee) / Aicent Stack, RTTP CRI 27, IQA CRI 28 and the public-reference request), keeping the cross-links as a separate note; also close the main element before the footer. No vector, verdict or count changed.",
+   "rttp_address": "rttp://520f84af.site.iqa",
+   "sha256": "520f84aff049cb91196ad283de80f12aa3dfb44eddc395c95d78e5a9709190af",
+   "size": 28909,
+   "supersedes": "2026-12-25-aicent-scoped-seal-key-18block-report",
+   "tarball_sha256": "c1678214fbe93a7fb7a1b19a2394443fb8178e9f7110f002eee44f660828d58c",
+   "tarball_size": 8459,
+   "url": "https://iqa.org/seal/aicent-scoped-seal-key-site-20261225c.tar.gz",
+   "version": "2026-12-25-aicent-scoped-seal-key-18block-report-citation-align"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "728e3391aefd9857",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://f6ccfb6d94bccf67025128637a53987a.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "3b78ee0c59739f7fbe8dbd5453d9f0b75471d3c5227f91c1fd1d6b48681e35b639bc3860988aade0da668dcabe06b514cd973485738825e6fa36b6487916730a",
+    "ts": 1798149248,
+    "v": 1
+   },
+   "filename": "aicent-scoped-seal-key-site-20261225d.tar.gz",
+   "package": "site/aicent-scoped-seal-key",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Point the Citation repository link to https://github.com/Aicent-Stack/conformance/tree/main/candidates (the accurate repository location for this candidate), keeping the standing operator\u7f72\u540d and public-reference request; drop the stale CANDIDATE.md sha row from the artifact table so it tracks the live file. No vector, verdict or count changed.",
+   "rttp_address": "rttp://f6ccfb6d.site.iqa",
+   "sha256": "f6ccfb6d94bccf67025128637a53987af8f05b4e87d224bb9485034513017515",
+   "size": 28670,
+   "supersedes": "2026-12-25-aicent-scoped-seal-key-18block-report-citation-align",
+   "tarball_sha256": "dd010f2411494beaaa6b6b113d66602fa0b0c85a44992f8b2d6d7e1ddc73b980",
+   "tarball_size": 8376,
+   "url": "https://iqa.org/seal/aicent-scoped-seal-key-site-20261225d.tar.gz",
+   "version": "2026-12-25-aicent-scoped-seal-key-18block-report-citation-candidates"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
