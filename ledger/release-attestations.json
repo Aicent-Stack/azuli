@@ -9465,6 +9465,36 @@
    "tarball_size": 45999,
    "url": "https://iqa.org/seal/brief-site-20261226d.tar.gz",
    "version": "2026-12-26-brief-zcmk-clearing-layer"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "582ed924f1208110",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://ae2314b201d56528fb1a47e8989d0966.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "a570fc7712a791eed36864916e8ef255975e20d35682aa0ea56b97bcd2581cdf02bbd77f3c8c110080d6299d6a418e14f5c9244ead8bd74bd27ed11acd79d602",
+    "ts": 1798227077,
+    "v": 1
+   },
+   "filename": "aicent-scoped-seal-key-site-20261226a.tar.gz",
+   "package": "site/aicent-scoped-seal-key",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Append-only 2026-12-26 addendum recording the missing-context alignment of the candidate implementation (revision 2: explicit context requirement, nine new negative cases SS-N19 to SS-N27, fourteenth mutant, five sample receipt SHA-256 digests). All 18 original blocks and their recorded 24/24, 13/13, 151/151, 106/106 and entry 328 figures stay verbatim; no earlier row, digest, verdict or sealed figure is replaced.",
+   "rttp_address": "rttp://ae2314b2.site.iqa",
+   "sha256": "ae2314b201d56528fb1a47e8989d09665452663f66149efa65f887c44ee5f808",
+   "size": 36490,
+   "supersedes": "2026-12-25-aicent-scoped-seal-key-18block-report-citation-house-format",
+   "tarball_sha256": "b02e4bb70c7d0b3d84ae5e332575dff7940d70ab636be93a5d2d5b7847a06bf6",
+   "tarball_size": 10310,
+   "url": "https://iqa.org/seal/aicent-scoped-seal-key-site-20261226a.tar.gz",
+   "version": "2026-12-26-aicent-scoped-seal-key-18block-report-missing-context-addendum"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
