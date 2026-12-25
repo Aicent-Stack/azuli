@@ -9399,6 +9399,42 @@
    "v2_sha256": "",
    "v3_serial": "zcmk-2026-12-26-01",
    "version": "credential-structure-v3-20261226"
+  },
+  {
+   "artifact_kind": "scenario-credential-v3-release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "15fdd08cce5f1eb7",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://517a144794e9064177c934551449472e.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "32402abbb07422ca7e08821f9d24f998ecb46ac67d0f1d154e5df3750fb9baade2d378e3c512dd302760352e9ba7cb6e8768eaa735056b8ef3e659b255d63309",
+    "ts": 1798221135,
+    "v": 1
+   },
+   "filename": "scenario-zcmk-credential-v3-20261226b.tar.gz",
+   "intent_summary": "rttp://<sha256(h_a|h_b)>.buyer.zcmk.iqa / .supplier.zcmk.iqa / .zcmk.iqa",
+   "intent_template": "rttp://*.zcmk.iqa",
+   "organ_label": "scenario:zcmk@credential-structure-v3-20261226b",
+   "package": "scenario/zcmk",
+   "registry": "iqa.org",
+   "reseal_reason": "Sanitized repack of the ZCMK public-side scenario credential release: replaced a private-path string in the public offline verifier docstring with a public rules reference, normalized packaged files to LF, and retired the prior tarball. No credential, key, signature or semantic change; no private key, signing-host code, standardization/adoption/certification/joint-ownership claim.",
+   "scenario": "zcmk",
+   "sha256": "517a144794e9064177c934551449472e62d36c4a38f77139b06f21310180bf44",
+   "size": 10188,
+   "structure": "v:3 paired + dual-anchor",
+   "supersedes": "credential-structure-v3-20261226",
+   "url": "https://iqa.org/downloads/files/scenario-zcmk-credential-v3-20261226b.tar.gz",
+   "v1_serial": "",
+   "v1_sha256": "",
+   "v2_serial": "",
+   "v2_sha256": "",
+   "v3_serial": "zcmk-2026-12-26-01",
+   "version": "credential-structure-v3-20261226b"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
