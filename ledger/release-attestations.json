@@ -9335,6 +9335,35 @@
    "tarball_size": 8339,
    "url": "https://iqa.org/seal/aicent-scoped-seal-key-site-20261225e.tar.gz",
    "version": "2026-12-25-aicent-scoped-seal-key-18block-report-citation-house-format"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "17ed661c5e74329c",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://9411b31a373920ec6a8d44996ab63110.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "bfc92e51694090544b85af329049ba706c10a7646ffb01b1d181282b4159fecb2cde451a5695f5dc8ce7767e54db36279f87c5e0bb813130d8165d8fb69bfb0d",
+    "ts": 1798220037,
+    "v": 1
+   },
+   "filename": "zcmk-site-20261226a.tar.gz",
+   "package": "site/zcmk",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First seal of the recast ZCMK.COM green-theme site: horizontal clearing evidence layer with root-authorized zcmk/* credential zcmk-2026-12-26-01, derived event_id from two independently published commitment halves, three-record B_buy/B_sup/C digest chain and six example patterns.",
+   "rttp_address": "rttp://9411b31a.site.iqa",
+   "sha256": "9411b31a373920ec6a8d44996ab631107d4e0cd002fd4de9b4fd0c81d950ad9f",
+   "size": 14349,
+   "tarball_sha256": "496d87eab69d52f0f46bd5798e9ea0539d8a3a956bd846a59750def7f41cd7bc",
+   "tarball_size": 5294,
+   "url": "https://iqa.org/seal/zcmk-site-20261226a.tar.gz",
+   "version": "2026-12-26-zcmk-com-green-theme-dual-anchor-clearing"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
