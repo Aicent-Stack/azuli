@@ -9364,6 +9364,41 @@
    "tarball_size": 5294,
    "url": "https://iqa.org/seal/zcmk-site-20261226a.tar.gz",
    "version": "2026-12-26-zcmk-com-green-theme-dual-anchor-clearing"
+  },
+  {
+   "artifact_kind": "scenario-credential-v3-release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "943a1365217608aa",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://285a38a25ef7813dc0b2b450c140ed94.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "e079195723bce7fd5015f82c07f28af037a61c6b63ff0d97d7493726abc768b06a81bfe564d8d3197be9cbcb5f6e7e2a6064886c79806424c9559d564176c804",
+    "ts": 1798220671,
+    "v": 1
+   },
+   "filename": "scenario-zcmk-credential-v3-20261226.tar.gz",
+   "intent_summary": "rttp://<sha256(h_a|h_b)>.buyer.zcmk.iqa / .supplier.zcmk.iqa / .zcmk.iqa",
+   "intent_template": "rttp://*.zcmk.iqa",
+   "organ_label": "scenario:zcmk@credential-structure-v3-20261226",
+   "package": "scenario/zcmk",
+   "registry": "iqa.org",
+   "reseal_reason": "First ZCMK public-side scenario credential release artifact: root-authorized zcmk/* credential zcmk-2026-12-26-01, derived event_id from two independently published commitment halves, three-record B_buy/B_sup/C digest chain, six example patterns, public-material offline verifier and candidate-local rules. No v1/v2 legacy credential exists. No private key, no signing-host code, no standardization/adoption/certification/joint-ownership claim.",
+   "scenario": "zcmk",
+   "sha256": "285a38a25ef7813dc0b2b450c140ed94f7ac064c7f2b4234bebec1fccf0e4469",
+   "size": 10281,
+   "structure": "v:3 paired + dual-anchor",
+   "url": "https://iqa.org/downloads/files/scenario-zcmk-credential-v3-20261226.tar.gz",
+   "v1_serial": "",
+   "v1_sha256": "",
+   "v2_serial": "",
+   "v2_sha256": "",
+   "v3_serial": "zcmk-2026-12-26-01",
+   "version": "credential-structure-v3-20261226"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
