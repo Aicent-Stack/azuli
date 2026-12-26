@@ -9585,6 +9585,76 @@
    "tarball_size": 4092,
    "url": "https://iqa.org/seal/command-site-20261226a.tar.gz",
    "version": "2026-12-26-command-aicent-com-intent-hub-recast"
+  },
+  {
+   "artifact_kind": "scenario-credential-v3-release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "0d6cfe63bb5cb809",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://8f58559ff0f6596171dfa23a06b83b3a.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "2c22153ba38b2ad50bfe9d303eaf6ee9ac9649efdb6d60f1ccb1bd0592fe3a9a6ac2eeabb1f9e968bde0af3893728e15d1badfdcf3dc8b318e21b949eb6b1a08",
+    "ts": 1798305297,
+    "v": 1
+   },
+   "filename": "scenario-itsun-credential-v3-20261226.tar.gz",
+   "intent_summary": "rttp://<intent>.itsun.iqa -> iqa://<ROUTE_SHARD>.forge.iqa (16 octets = 32 hex)",
+   "intent_template": "rttp://*.itsun.iqa",
+   "organ_label": "scenario:itsun@credential-structure-v3-20261226",
+   "package": "scenario/itsun",
+   "registry": "iqa.org",
+   "reseal_reason": "First ITSUN public-side scenario credential release artifact: root-authorized itsun/* credential itsun-2026-12-26-v3-01 with section 4.4 16-octet ROUTE_SHARD, section 7 strict pairing, synthetic energy-telemetry sample receipt and public-material offline verifier. No v1/v2 legacy credential exists. No private key, no signing-host code, no standardization/adoption/certification/joint-ownership claim.",
+   "scenario": "itsun",
+   "sha256": "8f58559ff0f6596171dfa23a06b83b3a5417b519a96f39017e7fe17e09fff8cd",
+   "size": 5600,
+   "structure": "v:3 paired",
+   "url": "https://iqa.org/downloads/files/scenario-itsun-credential-v3-20261226.tar.gz",
+   "v1_serial": "",
+   "v1_sha256": "",
+   "v2_serial": "",
+   "v2_sha256": "",
+   "v3_serial": "itsun-2026-12-26-v3-01",
+   "version": "credential-structure-v3-20261226"
+  },
+  {
+   "artifact_kind": "scenario-credential-v3-release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "282657cbae35b104",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://d7c7d765fb62900f78cd23df91577d99.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "28020dc7c723c90660364031113020489dd3537a99a3faa9a05e155b8da43bebdf12256fcb151d16fe548cd3c7deb54d1913cb729ed28a50ae95fc14c201c607",
+    "ts": 1798305297,
+    "v": 1
+   },
+   "filename": "scenario-command-credential-v3-20261226.tar.gz",
+   "intent_summary": "rttp://<intent>.aicent.iqa -> iqa://<ROUTE_SHARD>.forge.iqa (16 octets = 32 hex)",
+   "intent_template": "rttp://*.aicent.iqa",
+   "organ_label": "scenario:command@credential-structure-v3-20261226",
+   "package": "scenario/command",
+   "registry": "iqa.org",
+   "reseal_reason": "First COMMAND public-side scenario credential release artifact: root-authorized aicent/* credential aicent-2026-12-26-v3-01 with section 4.4 16-octet ROUTE_SHARD, section 7 strict pairing, synthetic task-intent sample receipt and public-material offline verifier. No v1/v2 legacy credential exists. No platform operated, no task or fund held, no private key, no signing-host code, no standardization/adoption/certification/joint-ownership claim.",
+   "scenario": "command",
+   "sha256": "d7c7d765fb62900f78cd23df91577d992804791ff26204217fdb87080b5bcd54",
+   "size": 5629,
+   "structure": "v:3 paired",
+   "url": "https://iqa.org/downloads/files/scenario-command-credential-v3-20261226.tar.gz",
+   "v1_serial": "",
+   "v1_sha256": "",
+   "v2_serial": "",
+   "v2_sha256": "",
+   "v3_serial": "aicent-2026-12-26-v3-01",
+   "version": "credential-structure-v3-20261226"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
