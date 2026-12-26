@@ -8346,6 +8346,92 @@
    "title_en": "Who hosts the attestation: v:3 paired boundaries in CMTN",
    "title_zh": "\u8c01\u5728\u6258\u7ba1\u8fd9\u4efd\u58f0\u660e\uff1aCMTN V3 \u914d\u5bf9\u8fb9\u754c",
    "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://157d6598d441154af17b2e5d21f903ce.forge.iqa",
+    "rttp": "rttp://157d6598.blog.aicent"
+   },
+   "date": "2026-12-26",
+   "digest": "157d6598d441154af17b2e5d21f903ce717165d8d1ef3384b7821d0819633716",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "93122c03285647ff",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://157d6598d441154af17b2e5d21f903ce.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "945fd6ff725f5d999ba46d53d170ccfceba5b5dfabc5555af25bc410c285d29fcc0331139491dfa7c01508d359118acaa1558d4453b278d8176529e2a86bb40b",
+    "ts": 1798288178,
+    "v": 1
+   },
+   "sealed_at": 1798288178,
+   "slug": "absence-is-not-a-pass",
+   "snapshot_en": {
+    "sha256": "f8349405ed4b7857e9a045790dbee514d1aed04c8653e1e352b4eaab1663da3a",
+    "url": "https://blog.aicent.com/absence-is-not-a-pass/"
+   },
+   "snapshot_zh": {
+    "sha256": "5802cdd2bc6d9e5e5025243dbbc3a9134d9e52b1b7f44ab87309bccbf671072d",
+    "url": "https://blog.aicent.com/zh/absence-is-not-a-pass/"
+   },
+   "source_en": {
+    "path": "_src/absence-is-not-a-pass.html",
+    "sha256": "e1dffda9c06d3372be5be30fae5654a83f662e6a5d6a0fdc48463faabdbfd10d"
+   },
+   "source_zh": {
+    "path": "_src_zh/absence-is-not-a-pass.html",
+    "sha256": "3dc37d354fc59cb8ff8cc27605138ca42b9f47c2e473ccb0dac0a242d8e61452"
+   },
+   "title_en": "Absence is not a pass: putting declared context behind a fail-closed gate",
+   "title_zh": "\u7f3a\u5931\u4e0d\u662f\u901a\u8fc7\uff1a\u628a\u58f0\u660e\u4e0a\u4e0b\u6587\u653e\u8fdb fail-closed \u95e8",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://1bbdea49f15c04bd6f07ad0ca065fad9.forge.iqa",
+    "rttp": "rttp://1bbdea49.blog.aicent"
+   },
+   "date": "2026-12-26",
+   "digest": "1bbdea49f15c04bd6f07ad0ca065fad974410702f943c789030ca9d0ab1ffb61",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "3ea940ad1eb618b8",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://1bbdea49f15c04bd6f07ad0ca065fad9.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "89c36406d8367929dd1ec4fd704587b161e4f9fe9a55ce243883d47fae565fb5350ba9e412aa7df5b62d8b5364dde7de61d15a7692c8d965aeb234bf552bf60f",
+    "ts": 1798288178,
+    "v": 1
+   },
+   "sealed_at": 1798288178,
+   "slug": "three-records-one-event",
+   "snapshot_en": {
+    "sha256": "fe9c0ca6bc072cf36d5604a6331c7977cd347f93a0fc5826c72ee1191a678997",
+    "url": "https://blog.aicent.com/three-records-one-event/"
+   },
+   "snapshot_zh": {
+    "sha256": "37deeafab9956a8f4e639e9591fc40a11b60346e09be1a80c790fe2584370891",
+    "url": "https://blog.aicent.com/zh/three-records-one-event/"
+   },
+   "source_en": {
+    "path": "_src/three-records-one-event.html",
+    "sha256": "1198451e56d1397a2c2d98269eca17a8bfe2760a36ef939348f31e8a6d9f5bb7"
+   },
+   "source_zh": {
+    "path": "_src_zh/three-records-one-event.html",
+    "sha256": "7aa7eeecb95b192158777342754a63ce65bc390e5a316414dc8e840859c461a4"
+   },
+   "title_en": "Three records, one event: clearing evidence without a platform ledger",
+   "title_zh": "\u4e09\u4efd\u8bb0\u5f55\uff0c\u4e00\u4e2a\u4e8b\u4ef6\uff1a\u4e0d\u4f9d\u8d56\u5e73\u53f0\u8d26\u672c\u7684\u6e05\u7b97\u8bc1\u636e",
+   "version": 1
   }
  ],
  "tool": "blog seal wave 1: full backfill of the published archive; seal binds bilingual sources (append-only per version); snapshot fields record the page as first published for the version (template-only changes do not re-seal; source changes bump the version)",
