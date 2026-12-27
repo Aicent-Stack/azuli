@@ -9685,6 +9685,36 @@
    "tarball_size": 49387,
    "url": "https://iqa.org/seal/brief-site-20261227a.tar.gz",
    "version": "2026-12-27-brief-command-itsun-live-landings"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "59f562a36de85715",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://d8d2e399ee24f1e9384233779acc1b02.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "c054a2397ada70feb30786a42c077063848d055770b38bf502625348b3b9b5300e043ad61785ebb31703378e7da100b68b33255f75d582222a1e46a0028d5f01",
+    "ts": 1798360319,
+    "v": 1
+   },
+   "filename": "aicent-scoped-seal-key-site-20261227a.tar.gz",
+   "package": "site/aicent-scoped-seal-key",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Append-only 2026-12-27 addendum recording explicit boolean authority-context flags (revision 3: seven required context fields, nine new negative cases SS-N28 to SS-N36, fifteenth mutant, 42/42 and 15/15, seven-family 169/169 and 108/108). All 18 original blocks, the 2026-12-26 addendum and their recorded 24/24, 13/13, 33/33, 14/14, 151/151, 106/106, 160/160, 107/107 and entry 328 figures stay verbatim; no earlier row, digest, verdict or sealed figure is replaced.",
+   "rttp_address": "rttp://d8d2e399.site.iqa",
+   "sha256": "d8d2e399ee24f1e9384233779acc1b0293ee726aeb2cdeeb4f1c703c45104a7e",
+   "size": 42131,
+   "supersedes": "2026-12-26-aicent-scoped-seal-key-18block-report-missing-context-addendum",
+   "tarball_sha256": "5e7ac5187b20df972ad6c9b0ad11fdea18edcea91a6ecaa60fabd81d85e2c4f0",
+   "tarball_size": 11228,
+   "url": "https://iqa.org/seal/aicent-scoped-seal-key-site-20261227a.tar.gz",
+   "version": "2026-12-27-aicent-scoped-seal-key-18block-report-explicit-boolean-flags"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
