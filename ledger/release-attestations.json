@@ -10999,6 +10999,144 @@
    "tarball_size": 41602,
    "url": "https://iqa.org/seal/whitepaper-site-20261229v140whitepaper_iqa.tar.gz",
    "version": "2026-12-29-v140-whitepaper-iqa"
+  },
+  {
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "7d9bb23098f8ea12",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://b2eb0ea76089f6917d377998f183461b.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "83d3110c00521a9cd77e75b69ecf88f3a8b2568a123f183134827726ea2702d477cd1008346ec43fdb6debaade3e40ae12979fa50cc6a03711638e48cfeb5b01",
+    "ts": 1798487846,
+    "v": 1
+   },
+   "filename": "rttp-1.4.0-py3-none-any.whl",
+   "package": "rttp",
+   "registry": "PyPI",
+   "sha256": "b2eb0ea76089f6917d377998f183461b8cc9de95b3c0b21d731ac5f505353d12",
+   "size": 35887,
+   "url": "https://files.pythonhosted.org/packages/91/b5/bc3d44d37f196176b530ba0aee7fd97d2ea6328b782a8a0277fd6db018c1/rttp-1.4.0-py3-none-any.whl",
+   "version": "1.4.0"
+  },
+  {
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "531dc213045ce8d4",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://a5d2af564aa3b16ad5dbdf3db12701aa.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "cbe8a1d6352cd1a78dd3e5e96d16d68d07112e3efe9b6ef7d0aa0ba5a265e1ebb814c3b94f6bc7f882a8f8d10d8060d0312dbc831b3dad2d7b1a5b273387d406",
+    "ts": 1798487846,
+    "v": 1
+   },
+   "filename": "iqa_org-1.4.0-py3-none-any.whl",
+   "package": "iqa-org",
+   "registry": "PyPI",
+   "sha256": "a5d2af564aa3b16ad5dbdf3db12701aac93580cc19407169f1313d17fe684252",
+   "size": 38700,
+   "url": "https://files.pythonhosted.org/packages/e2/64/d32a72b7263101361933772983d23dc5c03b7bf1fdf2a414f5d4691732b6/iqa_org-1.4.0-py3-none-any.whl",
+   "version": "1.4.0"
+  },
+  {
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "99a0d01896ec6786",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://b34a51e42ba57bcaa2420b9df597416a.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "061f1ab362c19c6b41c9a5e8bd68402b88e6396fee0c12d2a010221880db1f2afcbb1277d54a0193a310e26e57338a8067de379a20bea5c0ff2a67dcee3ecf02",
+    "ts": 1798487846,
+    "v": 1
+   },
+   "filename": "rttp-1.4.0.tgz",
+   "package": "@aicent/rttp",
+   "registry": "npm",
+   "sha256": "b34a51e42ba57bcaa2420b9df597416af203a1000dcc76bcf7777a75a7accc15",
+   "size": 21202,
+   "url": "https://registry.npmjs.org/@aicent/rttp/-/rttp-1.4.0.tgz",
+   "version": "1.4.0"
+  },
+  {
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "20bde51fe8df9ece",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://7d3b45bed6500faf6d0afb0e1675c0f5.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "7e9003de535d868a00cd8b0923269f9d390d24ae1f31af3fbc514cb2fb7ecf42d606f2498f051a1a8c8b48ab7f94fb891c0c8833aaedca1d4911e48202a14c0e",
+    "ts": 1798487846,
+    "v": 1
+   },
+   "filename": "iqa-1.4.0.tgz",
+   "package": "@aicent/iqa",
+   "registry": "npm",
+   "sha256": "7d3b45bed6500faf6d0afb0e1675c0f5392db3e13e6dbc38c594f293f23b738d",
+   "size": 23735,
+   "url": "https://registry.npmjs.org/@aicent/iqa/-/iqa-1.4.0.tgz",
+   "version": "1.4.0"
+  },
+  {
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "8670e50c3fbfe416",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://95d3d69edebc5e428e554d9ce5156157.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "be25f3e19468a75ddc5c68aaf12a128a3e8745f2e5ffb8cab883b561f740302f9da9e5d88d2bd37689f9a6941a5d234f7f3604b90bf3d0ece659dcfd418c5f0d",
+    "ts": 1798487846,
+    "v": 1
+   },
+   "filename": "rttp-1.4.0.crate",
+   "package": "rttp",
+   "registry": "crates.io",
+   "sha256": "95d3d69edebc5e428e554d9ce5156157f5af76ee50f42ef139a3a2c2999614db",
+   "size": 32015,
+   "url": "https://static.crates.io/crates/rttp/rttp-1.4.0.crate",
+   "version": "1.4.0"
+  },
+  {
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "daf74740e2a23af2",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://bb59e2b274d5d2231efe5f3777fbc328.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "2d7fa588b27563a498bc9d421c7d811e8f28ba01a25b265ae52b390e3eddb39e4150138303d6394d5b9f84cf444d694c71b44ab28aa932dfb5894b9f74633505",
+    "ts": 1798487846,
+    "v": 1
+   },
+   "filename": "iqa-org-1.4.0.crate",
+   "package": "iqa-org",
+   "registry": "crates.io",
+   "sha256": "bb59e2b274d5d2231efe5f3777fbc32831da13d79116b5a83b447a8373e8bb05",
+   "size": 35529,
+   "url": "https://static.crates.io/crates/iqa-org/iqa-org-1.4.0.crate",
+   "version": "1.4.0"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
