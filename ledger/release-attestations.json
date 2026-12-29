@@ -11797,6 +11797,110 @@
    "tarball_size": 5186,
    "url": "https://iqa.org/seal/mcp_iqa_org-site-20261230mcp104align01.tar.gz",
    "version": "2026-12-30-mcp-104-align-mcp_iqa_org"
+  },
+  {
+   "artifact_kind": "release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "668f7eeb769a32fc",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://4fbe6aa77c4be95f646bd4e4001c7783.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "36962b17653094ed751f040486d5a5a2e79276a47718cc1380f40ccf866916d91f2c58a5f2e0e9f4053faaeb1cad75bdc88622d450d979b82833db83799e6f04",
+    "ts": 1798567232,
+    "v": 1
+   },
+   "filename": "iqa_mcp-1.0.4-py3-none-any.whl",
+   "organ_label": "iqa-mcp:pypi-server@1.0.4",
+   "package": "iqa-mcp",
+   "registry": "PyPI",
+   "reseal_reason": "PyPI wheel of iqa-mcp 1.0.4 (stdio MCP server; four offline, fail-closed tools; iqa-org>=1.4.0).",
+   "sha256": "4fbe6aa77c4be95f646bd4e4001c77832f3299ae31beac6694d3bdf7601d5ae3",
+   "size": 15919,
+   "url": "https://files.pythonhosted.org/packages/ce/d7/d983649019f1ab944578159b5ebef168b3f18c90e9954c4fdb850294b348/iqa_mcp-1.0.4-py3-none-any.whl",
+   "version": "1.0.4"
+  },
+  {
+   "artifact_kind": "release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "2734dcd4489b0843",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://fabc57d27667b97c87dcb89e2accf845.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "e7846dcfc902b95772a80f470da94bdc09db9504ff7d832c8e8116675a24d6c03fcf0583cef5697055b1851df321a4a87f4ae08b91eff48554dfa0f4a8b7de0c",
+    "ts": 1798567232,
+    "v": 1
+   },
+   "filename": "iqa_mcp-1.0.4.tar.gz",
+   "organ_label": "iqa-mcp:pypi-sdist@1.0.4",
+   "package": "iqa-mcp",
+   "registry": "PyPI",
+   "reseal_reason": "PyPI source distribution of iqa-mcp 1.0.4 (server.py, test_mcp.py, examples and README).",
+   "sha256": "fabc57d27667b97c87dcb89e2accf8453cec4d2799f43db75518764b1a2da466",
+   "size": 16625,
+   "url": "https://files.pythonhosted.org/packages/6f/5e/10176e46093bddf217dff894f8fd7b49b6db930a33922f0ebddb7eceae92/iqa_mcp-1.0.4.tar.gz",
+   "version": "1.0.4"
+  },
+  {
+   "artifact_kind": "release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "7e210a43977e8fa8",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://7187dc39f542c53cd6890626e0be59b7.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "323a8b67cd169587ea0ab0303b791948a6a6f6f95ac14af194ac074f7b54f4d9c826ab5e0e8192bde333cba0323340323e15b19a304ad3697477614a9bd9f301",
+    "ts": 1798567232,
+    "v": 1
+   },
+   "filename": "iqa-mcp-1.0.4.tgz",
+   "organ_label": "iqa-mcp:npm-launcher@1.0.4",
+   "package": "iqa-mcp",
+   "registry": "npm",
+   "reseal_reason": "npm iqa-mcp 1.0.4 launcher (spawns the installed Python iqa-mcp server).",
+   "sha256": "7187dc39f542c53cd6890626e0be59b7b2b718f6b90557ac930eb8fde3b28fcb",
+   "size": 1529,
+   "url": "https://registry.npmjs.org/iqa-mcp/-/iqa-mcp-1.0.4.tgz",
+   "version": "1.0.4"
+  },
+  {
+   "artifact_kind": "release",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "22df188d6232e173",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://f6f03ac50ea4c2831973c3849d14b0ce.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "1c0725cd6e7ad82f89b9d1f1a498511f062c8ab62199a967e005e389677e726923452d3c074948bda105e10e6ff23e37460cf2769ed82e7b0b50b12cfed92606",
+    "ts": 1798567232,
+    "v": 1
+   },
+   "filename": "iqa-mcp-1.0.4.crate",
+   "organ_label": "iqa-mcp:crates-launcher@1.0.4",
+   "package": "iqa-mcp",
+   "registry": "crates.io",
+   "reseal_reason": "crates.io iqa-mcp 1.0.4 launcher (spawns the installed Python iqa-mcp server).",
+   "sha256": "f6f03ac50ea4c2831973c3849d14b0cebcff8bfa424e86dd7f8131dc12ebe7a2",
+   "size": 2047,
+   "url": "https://static.crates.io/crates/iqa-mcp/iqa-mcp-1.0.4.crate",
+   "version": "1.0.4"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
