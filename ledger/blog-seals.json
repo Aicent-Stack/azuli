@@ -8432,6 +8432,221 @@
    "title_en": "Three records, one event: clearing evidence without a platform ledger",
    "title_zh": "\u4e09\u4efd\u8bb0\u5f55\uff0c\u4e00\u4e2a\u4e8b\u4ef6\uff1a\u4e0d\u4f9d\u8d56\u5e73\u53f0\u8d26\u672c\u7684\u6e05\u7b97\u8bc1\u636e",
    "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://5ecc386a818a029095c052e353e248f4.forge.iqa",
+    "rttp": "rttp://5ecc386a.blog.aicent"
+   },
+   "date": "2026-12-31",
+   "digest": "5ecc386a818a029095c052e353e248f4f5adb839db0e8d485e5f4c66077c10fb",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "0665a0a5216977ce",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://5ecc386a818a029095c052e353e248f4.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "608bb6a0e993972e0ba49c78e228fa0f18912d240272e7dcaab37aa0b580e8b1590f5f4d5aad5c9564bd5d87bf6030aff6d3b6c012db02fdf0ed110c7c4d8003",
+    "ts": 1798661558,
+    "v": 1
+   },
+   "sealed_at": 1798661558,
+   "slug": "a-seal-on-every-door",
+   "snapshot_en": {
+    "sha256": "ba0d69c349ae3f212d066213efa258c527fe9dc8470bba651a5eb39017d7cebc",
+    "url": "https://blog.aicent.com/a-seal-on-every-door/"
+   },
+   "snapshot_zh": {
+    "sha256": "fda8e10e53b9c098ef7a602a89839b8a2a391bf20c47c7aef6eb2b262fcb95f5",
+    "url": "https://blog.aicent.com/zh/a-seal-on-every-door/"
+   },
+   "source_en": {
+    "path": "_src/a-seal-on-every-door.html",
+    "sha256": "6acec4b20d2ba0ac9e50064324833682c1c072d94946681542fdaeb0d4bd440b"
+   },
+   "source_zh": {
+    "path": "_src_zh/a-seal-on-every-door.html",
+    "sha256": "a198e9571d18b19fc85158e9d71b84190f029e38beef8e9537f3298a5af65d1a"
+   },
+   "title_en": "A seal on every door: making a navigation bar verifiable",
+   "title_zh": "\u6bcf\u6247\u95e8\u90fd\u6709\u5c01\u5370\uff1a\u8ba9\u5bfc\u822a\u680f\u672c\u8eab\u53ef\u9a8c\u8bc1",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://86de9f56c15807c2b730626bb67f7a42.forge.iqa",
+    "rttp": "rttp://86de9f56.blog.aicent"
+   },
+   "date": "2026-12-31",
+   "digest": "86de9f56c15807c2b730626bb67f7a420e951c4dc6afadb1ac93ed5a1f735879",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "d6ea70bac251d681",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://86de9f56c15807c2b730626bb67f7a42.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "a4034cb354c6cffeb91bf17459f9674ff056f65dcaae221e4b3afdc09ce64f62a9be7ba08d15674a308a31dbc902564c798dd50344c6cebdab9caf31520d2506",
+    "ts": 1798661558,
+    "v": 1
+   },
+   "sealed_at": 1798661558,
+   "slug": "credit-follows-bytes",
+   "snapshot_en": {
+    "sha256": "ac886d6fb8931f8cc7d0d6f5e579bf3306b7de5d28b145b71ec05700d34a3053",
+    "url": "https://blog.aicent.com/credit-follows-bytes/"
+   },
+   "snapshot_zh": {
+    "sha256": "5b0cdc76b8daa2e59d140a09681fa5f406a0e548827e230c57db7f7d3f53bbad",
+    "url": "https://blog.aicent.com/zh/credit-follows-bytes/"
+   },
+   "source_en": {
+    "path": "_src/credit-follows-bytes.html",
+    "sha256": "d2d134a4147f70bddde8dd31e61374ed5d74ada2d8b2ac6c6392d31e58fd78f9"
+   },
+   "source_zh": {
+    "path": "_src_zh/credit-follows-bytes.html",
+    "sha256": "e74e3ef6a17cb8cc0830bf03c25c5801e7b052920f3491f69a3da9e7bb3c747e"
+   },
+   "title_en": "Credit follows bytes, not campaigns",
+   "title_zh": "\u7f72\u540d\u8ddf\u7740\u5b57\u8282\u8d70\uff0c\u4e0d\u8ddf\u7740\u8fd0\u52a8\u8d70",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://40bf8153df90903c311201b0c09b6fa4.forge.iqa",
+    "rttp": "rttp://40bf8153.blog.aicent"
+   },
+   "date": "2026-12-31",
+   "digest": "40bf8153df90903c311201b0c09b6fa44143074f833b4dd723a5e9eeb3f859f8",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "952257224df099a9",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://40bf8153df90903c311201b0c09b6fa4.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "2427257f85f26604fbc1e714744b55ac2070358286e126bab0965b97e6970643af1feca0b432d386adf03c999509552cfdaffbb1c55c4e9048e27efc2a956805",
+    "ts": 1798661558,
+    "v": 1
+   },
+   "sealed_at": 1798661558,
+   "slug": "from-nominal-cases-to-input-domain",
+   "snapshot_en": {
+    "sha256": "631177258baf1dbc7fc93fdbcf1b0ac2e0eeb9cb7a78b5c6808adea11ff0e8f9",
+    "url": "https://blog.aicent.com/from-nominal-cases-to-input-domain/"
+   },
+   "snapshot_zh": {
+    "sha256": "b22cc7592e57fbc87f60c5b65f38d785ff1bdbe9cd918ad94013cfa95b2df40f",
+    "url": "https://blog.aicent.com/zh/from-nominal-cases-to-input-domain/"
+   },
+   "source_en": {
+    "path": "_src/from-nominal-cases-to-input-domain.html",
+    "sha256": "5c10960fc9e256b7c92eef86a78bb98f9a776c3d5fe87bd5ea0f6d80002264b1"
+   },
+   "source_zh": {
+    "path": "_src_zh/from-nominal-cases-to-input-domain.html",
+    "sha256": "de19213a8a59317aec9215ba076823ea2ce3ecde63acd8baae28d0b1cb449c7b"
+   },
+   "title_en": "From nominal cases to the input domain",
+   "title_zh": "\u4ece\u6b63\u5f0f\u6848\u4f8b\u5230\u8f93\u5165\u57df",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://72db48835535c99e561bd5c15e2956df.forge.iqa",
+    "rttp": "rttp://72db4883.blog.aicent"
+   },
+   "date": "2026-12-31",
+   "digest": "72db48835535c99e561bd5c15e2956df93a968ca803fbbe02aaed38349d327cc",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "cea38dcc1271d6db",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://72db48835535c99e561bd5c15e2956df.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "45539e6e6bb92575c9a2d1fb20443b8c9a343a6a06cb4c7185113d881534a9fbac1c4c28f6bb05f67ec21604c653644ce3c0fa875560e717e3732889990af201",
+    "ts": 1798661558,
+    "v": 1
+   },
+   "sealed_at": 1798661558,
+   "slug": "iqa-mcp-1-0-4-four-tools-stateless",
+   "snapshot_en": {
+    "sha256": "f96091c58c2ba0c47c63f196d3cce9a3b778722bafc6238274497060287b3df8",
+    "url": "https://blog.aicent.com/iqa-mcp-1-0-4-four-tools-stateless/"
+   },
+   "snapshot_zh": {
+    "sha256": "0175c84193bf81bc00dbfeed8293bb76934ea6d456c2d41f41ffa0554432b056",
+    "url": "https://blog.aicent.com/zh/iqa-mcp-1-0-4-four-tools-stateless/"
+   },
+   "source_en": {
+    "path": "_src/iqa-mcp-1-0-4-four-tools-stateless.html",
+    "sha256": "c661af78990095d8172b969bd25fdbe8c5d274063ab51ef7500e1a277cc4e092"
+   },
+   "source_zh": {
+    "path": "_src_zh/iqa-mcp-1-0-4-four-tools-stateless.html",
+    "sha256": "cd4f318e6809622859689759594c52606c582625603080c0195b209d247e1fab"
+   },
+   "title_en": "iqa-mcp 1.0.4: four tools, stateless by design",
+   "title_zh": "iqa-mcp 1.0.4\uff1a\u56db\u628a\u5de5\u5177\uff0c\u8bbe\u8ba1\u4e0a\u65e0\u72b6\u6001",
+   "version": 1
+  },
+  {
+   "addresses": {
+    "iqa": "iqa://7bf1ebaeefb7beb19685d86070866a3a.forge.iqa",
+    "rttp": "rttp://7bf1ebae.blog.aicent"
+   },
+   "date": "2026-12-31",
+   "digest": "7bf1ebaeefb7beb19685d86070866a3a26274be7ee3d99feaf79923447311332",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "2b0d9652494d295d",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://7bf1ebaeefb7beb19685d86070866a3a.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "5ebd5422ab2cdcca7ea0db4989d0beffd7b505a2a2ae530cdd8dcf04fb43fa689df91b0f3de3d48278ef7b7634f1fce52eb8ed8b56c6c61e8237380883d83500",
+    "ts": 1798661558,
+    "v": 1
+   },
+   "sealed_at": 1798661558,
+   "slug": "version-1-4-0-three-languages-six-artifacts",
+   "snapshot_en": {
+    "sha256": "3f2cf4611547c03fb3a11dd0f0b4dc2e732dd20b07afcd58b35211681968eb0a",
+    "url": "https://blog.aicent.com/version-1-4-0-three-languages-six-artifacts/"
+   },
+   "snapshot_zh": {
+    "sha256": "faa9175074dcd78c9b7aece8eeae76d164dab84f3ae6a7e1443ef460070ee44e",
+    "url": "https://blog.aicent.com/zh/version-1-4-0-three-languages-six-artifacts/"
+   },
+   "source_en": {
+    "path": "_src/version-1-4-0-three-languages-six-artifacts.html",
+    "sha256": "2e33434e1d11020cb512676667b5ec3763bc6baaec895ed4d65ac4fafc801fbe"
+   },
+   "source_zh": {
+    "path": "_src_zh/version-1-4-0-three-languages-six-artifacts.html",
+    "sha256": "173681d899a036ff5673b75d199693e803edf303cb317dd926671cde5aae4c28"
+   },
+   "title_en": "Version 1.4.0: three languages, six byte-verified artifacts",
+   "title_zh": "1.4.0\uff1a\u4e09\u79cd\u8bed\u8a00\uff0c\u516d\u4ef6\u53ef\u9010\u5b57\u8282\u6821\u9a8c\u7684\u5de5\u4ef6",
+   "version": 1
   }
  ],
  "tool": "blog seal wave 1: full backfill of the published archive; seal binds bilingual sources (append-only per version); snapshot fields record the page as first published for the version (template-only changes do not re-seal; source changes bump the version)",
