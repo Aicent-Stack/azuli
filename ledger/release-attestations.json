@@ -12051,9 +12051,922 @@
    "tarball_size": 9313,
    "url": "https://iqa.org/seal/mcp_iqa_org-site-20261230mcp_nav_abs01.tar.gz",
    "version": "2026-12-30-mcp-nav-absolute-links"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "9b5edec68ccb145f",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://5ac7ac1b481e48c1c69e0aed9c53acfc.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "b46949e622a16bfba32901511fef388cee2b1660120eec170ee10c27eaa2689466fe7bc55618a33d2c8d2c4830c43bd706039b7fdfc3de3736da6d5f4c30e20b",
+    "ts": 1798653785,
+    "v": 1
+   },
+   "filename": "iqa-demo-site-20261230navseal01iqa-demo.tar.gz",
+   "package": "site/iqa-demo",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://iqa.org/demo/ (2026-12-30 hero alignment wave)",
+   "rttp_address": "rttp://5ac7ac1b.site.iqa",
+   "sha256": "5ac7ac1b481e48c1c69e0aed9c53acfc6579c90728ad9b5ab00571cfc5fe1810",
+   "size": 39795,
+   "tarball_sha256": "090278b5ef355f6f4d21bd19efb47c56b8f19c0deaa71a599ec9fa0f2dc32736",
+   "tarball_size": 12190,
+   "url": "https://iqa.org/seal/iqa-demo-site-20261230navseal01iqa-demo.tar.gz",
+   "version": "2026-12-30-nav-seal-iqa-demo"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "a4bd4ad28a69fc3f",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://0b4a3f5f149e33c79e7e6d3a52df64b7.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "50a5cf6b597d3aec96b0bbef8221cd86670e751f57b4c3afa3c5858444b1de1e9e6e9bd15bd0b1339266c86006cc5a19cff2ebff941b917525243ff62fb97c09",
+    "ts": 1798653903,
+    "v": 1
+   },
+   "filename": "iqa-conformance-site-20261230navseal02iqa-conformance.tar.gz",
+   "package": "site/iqa-conformance",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://iqa.org/conformance/ (2026-12-30 hero alignment wave)",
+   "rttp_address": "rttp://0b4a3f5f.site.iqa",
+   "sha256": "0b4a3f5f149e33c79e7e6d3a52df64b7d99cae9bb4463cd39f4c40360afdcba8",
+   "size": 58339,
+   "tarball_sha256": "4de1e724a4f85a2e87288ef3b7588d256f052b3128b681d57d9f216a39eac87b",
+   "tarball_size": 15015,
+   "url": "https://iqa.org/seal/iqa-conformance-site-20261230navseal02iqa-conformance.tar.gz",
+   "version": "2026-12-30-nav-seal-iqa-conformance"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "b0683e4b42ec6be6",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://fe0723ee213bc196828de0c44a38365a.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "75a9ec8ac224afd489b632cc2aaac2d95440a291ce2b817ccfece69317453e025602bf9056e09bb95c1594584bfc7ad57ec7efbc108f07a34577b005e04e0005",
+    "ts": 1798653999,
+    "v": 1
+   },
+   "filename": "iqa-scenarios-site-20261230navseal03iqa-scenarios.tar.gz",
+   "package": "site/iqa-scenarios",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://iqa.org/scenarios/ (2026-12-30 hero alignment wave)",
+   "rttp_address": "rttp://fe0723ee.site.iqa",
+   "sha256": "fe0723ee213bc196828de0c44a38365aa1b0685e7fc8f0c18006361c48aaef86",
+   "size": 31549,
+   "tarball_sha256": "5d98f973836a621553ff41b4a4192b248e5d0b776a9051ce4cb3746c446ab52d",
+   "tarball_size": 9745,
+   "url": "https://iqa.org/seal/iqa-scenarios-site-20261230navseal03iqa-scenarios.tar.gz",
+   "version": "2026-12-30-nav-seal-iqa-scenarios"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "673c2ecca7b6b07e",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://100357300d268a3e6e639db393cad2b7.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "6d71e9b7587a485547bb65c7d15ba37fc86a14a4d3322383eccf75b08707f8ddf75b73e5d7f02d5e1bb1d61fe574f160ca5958ea972ae663dfe27cda76ce7205",
+    "ts": 1798654092,
+    "v": 1
+   },
+   "filename": "iqa-landings-site-20261230navseal04iqa-landings.tar.gz",
+   "package": "site/iqa-landings",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://iqa.org/landings/ (2026-12-30 hero alignment wave)",
+   "rttp_address": "rttp://10035730.site.iqa",
+   "sha256": "100357300d268a3e6e639db393cad2b7ae9a2df07aa30602fb84eb8611ff0522",
+   "size": 37773,
+   "tarball_sha256": "568f5118f2a4965f1396603557bfb1dabfad0105cfe8233d29dd80d9d1e2997a",
+   "tarball_size": 10736,
+   "url": "https://iqa.org/seal/iqa-landings-site-20261230navseal04iqa-landings.tar.gz",
+   "version": "2026-12-30-nav-seal-iqa-landings"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "664a711c02a2fd94",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://d451b8e99feb1729bfbeeb0c865b166e.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "9068c799feb218b1d1c7017de6e781daedaf3873c9fc5acf89f0172d04fd122a4e604a3bc904f425f211d107d9938bbf61cc8a8af162a66913cc760103574307",
+    "ts": 1798654185,
+    "v": 1
+   },
+   "filename": "iqa-mcp-site-20261230navseal05iqa-mcp.tar.gz",
+   "package": "site/iqa-mcp",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://iqa.org/MCP/ (2026-12-30 hero alignment wave)",
+   "rttp_address": "rttp://d451b8e9.site.iqa",
+   "sha256": "d451b8e99feb1729bfbeeb0c865b166e31178d5d809d2b90a4a94845e13ab398",
+   "size": 32698,
+   "tarball_sha256": "ce50874fd14bfdb717e3fbf852840dd1aa8e445f9f3870fa0e55f0854c4eae32",
+   "tarball_size": 10237,
+   "url": "https://iqa.org/seal/iqa-mcp-site-20261230navseal05iqa-mcp.tar.gz",
+   "version": "2026-12-30-nav-seal-iqa-mcp"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "702420b368d61af5",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://be557ec866aff4f29745669334aefab5.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "1603a917c16aed0471aa64aa782295007bf7ebcebbf002e479289afcff20bf44cafce6b4b5b16b39be3a0334e66239642ceb6f9e647bcb8f36ba42c1b34f9808",
+    "ts": 1798654284,
+    "v": 1
+   },
+   "filename": "iqa-domains-site-20261230navseal06iqa-domains.tar.gz",
+   "package": "site/iqa-domains",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://iqa.org/domains/ (2026-12-30 hero alignment wave)",
+   "rttp_address": "rttp://be557ec8.site.iqa",
+   "sha256": "be557ec866aff4f29745669334aefab56f3d93ef06ccedd4e54f2a182039c30d",
+   "size": 30919,
+   "tarball_sha256": "db3a8af18e1d7a7f1f03d6a31a552bd0fd5dd4fdb1022f2d0c839b571f33f937",
+   "tarball_size": 9532,
+   "url": "https://iqa.org/seal/iqa-domains-site-20261230navseal06iqa-domains.tar.gz",
+   "version": "2026-12-30-nav-seal-iqa-domains"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "133fbc4286dea5e8",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://aac34aec5dec45047b9c0ff75e108b32.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "dc5864d125625d2d77d4c00ab05a0ee2051931b2bf5a08b51c0e28d17d08c518cdd9656e45c7bd1fdceb0b88a70b060c26734633381722aa84a195c886e80703",
+    "ts": 1798654378,
+    "v": 1
+   },
+   "filename": "iqa-challenge-site-20261230navseal07iqa-challenge.tar.gz",
+   "package": "site/iqa-challenge",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://iqa.org/challenge/ (2026-12-30 hero alignment wave)",
+   "rttp_address": "rttp://aac34aec.site.iqa",
+   "sha256": "aac34aec5dec45047b9c0ff75e108b32bcf509e721234119bef51ffacdb82e02",
+   "size": 42894,
+   "tarball_sha256": "166c32806a9a030db97d4b7ea4521f1df8a51b6f5504fae9e32791c9ac1a7730",
+   "tarball_size": 12551,
+   "url": "https://iqa.org/seal/iqa-challenge-site-20261230navseal07iqa-challenge.tar.gz",
+   "version": "2026-12-30-nav-seal-iqa-challenge"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "32ef8d3d7e6b1cf1",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://e8340b4d18b2484e7e39be75f283085b.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "1aa715d939cd26290561ec2653223cf43a03c69ce5067295fbbc2fc28663d789eed2a12606700e989880b19333b20c076f74dec4d3c223d6e22f1c3351547703",
+    "ts": 1798654473,
+    "v": 1
+   },
+   "filename": "iqa-docs-site-20261230navseal08iqa-docs.tar.gz",
+   "package": "site/iqa-docs",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://iqa.org/docs/ (2026-12-30 hero alignment wave)",
+   "rttp_address": "rttp://e8340b4d.site.iqa",
+   "sha256": "e8340b4d18b2484e7e39be75f283085be1d1205e72dca96fd59de7b479888978",
+   "size": 49738,
+   "tarball_sha256": "ba3333598f0786c35dadd22b4af6200bb03303d161de92cecdd166556920c81b",
+   "tarball_size": 14543,
+   "url": "https://iqa.org/seal/iqa-docs-site-20261230navseal08iqa-docs.tar.gz",
+   "version": "2026-12-30-nav-seal-iqa-docs"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "5e4467d9a8c713a4",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://d74f3edc29cc45796b3550936727b0f6.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "f2f0763c9d92642e28e3fac9062e2cb6a3712e8a27aab33e42691673cbde045e0a6fc75674efc6272fdba8e638249beaa3b382cf7a64c2700d2c95620adfdc0d",
+    "ts": 1798654568,
+    "v": 1
+   },
+   "filename": "iqa-downloads-site-20261230navseal09iqa-downloads.tar.gz",
+   "package": "site/iqa-downloads",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://iqa.org/downloads/ (2026-12-30 hero alignment wave)",
+   "rttp_address": "rttp://d74f3edc.site.iqa",
+   "sha256": "d74f3edc29cc45796b3550936727b0f6a01b82b0bafd6d0fa5f629d1cc6d522f",
+   "size": 36488,
+   "tarball_sha256": "842c6d0713ddc06ff31b785a700a47bf48fcbba83e17b5cda43e64bc5d8289c1",
+   "tarball_size": 11126,
+   "url": "https://iqa.org/seal/iqa-downloads-site-20261230navseal09iqa-downloads.tar.gz",
+   "version": "2026-12-30-nav-seal-iqa-downloads"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "49c8edff51268201",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://95fa947d0f60fe661b026cea7ff4f58e.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "b7ecb709b9bc2923adc96e92d2bba8d05d47f5124dd7f045c27f88b870c6554ebad6f820d98a2c433ffa0be214145c9f91c93280ff318bdac03ca67298874e0f",
+    "ts": 1798654677,
+    "v": 1
+   },
+   "filename": "iqa-attestations-site-20261230navseal10iqa-attestations.tar.gz",
+   "package": "site/iqa-attestations",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://iqa.org/attestations/ (2026-12-30 hero alignment wave)",
+   "rttp_address": "rttp://95fa947d.site.iqa",
+   "sha256": "95fa947d0f60fe661b026cea7ff4f58e747f2ceda520a4cec542ffa41fbc55c5",
+   "size": 34625,
+   "tarball_sha256": "91209c6c0a0a9ee510a8688dab3beda10c03cef244c5ec3c4ba920407e56433b",
+   "tarball_size": 10755,
+   "url": "https://iqa.org/seal/iqa-attestations-site-20261230navseal10iqa-attestations.tar.gz",
+   "version": "2026-12-30-nav-seal-iqa-attestations"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "7f33ffbf9b6489c9",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://b35d37e04757ad739d2c3f5a17a68949.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "6c05988edb95d99c59ac59475822c7290d182c6dbbe9bbbfeff034ade8ab6655a0b1300cb07532d7d80d70140ef3fd7eca7ba0a40f2da1a749b454f0396e7b02",
+    "ts": 1798654786,
+    "v": 1
+   },
+   "filename": "rttp-challenge-site-20261230navseal11rttp-challenge.tar.gz",
+   "package": "site/rttp-challenge",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://rttp.com/challenge/ (2026-12-30 hero alignment wave)",
+   "rttp_address": "rttp://b35d37e0.site.iqa",
+   "sha256": "b35d37e04757ad739d2c3f5a17a68949f07dbbbd8bfcea8c0e7d72258289390f",
+   "size": 15174,
+   "tarball_sha256": "d1ef408bf62636cd5ffdaac8f619526930bea80e5b3e7a0f4bba80f0e8b71f10",
+   "tarball_size": 5089,
+   "url": "https://iqa.org/seal/rttp-challenge-site-20261230navseal11rttp-challenge.tar.gz",
+   "version": "2026-12-30-nav-seal-rttp-challenge"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "4b20b35210da8671",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://efd4a537151e0e0ccc61c427ac31e0be.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "fafac5afc460468184812bfeb8ff9d8ee3c98c2adb926fdffe92511dd2a3799c227f9d6bf665c887ae39452ef9b0b77da8ef5b5cb9c014d95676712fd1eb920a",
+    "ts": 1798654881,
+    "v": 1
+   },
+   "filename": "rttp-aicent-002-site-20261230navseal12rttp-aicent-002.tar.gz",
+   "package": "site/rttp-aicent-002",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://rttp.com/AICENT-002/ (2026-12-30 hero alignment wave)",
+   "rttp_address": "rttp://efd4a537.site.iqa",
+   "sha256": "efd4a537151e0e0ccc61c427ac31e0be1af9af85681a656f012dbb2f589d9494",
+   "size": 75665,
+   "tarball_sha256": "c4a1b2dba4a503903157bc77a74bad80ff68e83b8fdd95f5279db925936623c0",
+   "tarball_size": 23547,
+   "url": "https://iqa.org/seal/rttp-aicent-002-site-20261230navseal12rttp-aicent-002.tar.gz",
+   "version": "2026-12-30-nav-seal-rttp-aicent-002"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "95ba892b947bde40",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://4a537c28ebc58fdaf5c1a02ac23b017e.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "7676be89d32cec2ad1939600b5673b743b393ebcc58df7faa0ac2fe360db2385decbd30f3064b031a615ae3b0091412c3d677d9fc8cc983b41211c098215be0a",
+    "ts": 1798654976,
+    "v": 1
+   },
+   "filename": "rttp-readme-site-20261230navseal13rttp-readme.tar.gz",
+   "package": "site/rttp-readme",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://rttp.com/README/ (2026-12-30 hero alignment wave)",
+   "rttp_address": "rttp://4a537c28.site.iqa",
+   "sha256": "4a537c28ebc58fdaf5c1a02ac23b017e328417e19a1954dbca43c8f2e5cd0fab",
+   "size": 78456,
+   "tarball_sha256": "69876b569a1d7373717be6c13dbe741f5c40a369ff7bf663819ccf0be0bf8d5c",
+   "tarball_size": 16555,
+   "url": "https://iqa.org/seal/rttp-readme-site-20261230navseal13rttp-readme.tar.gz",
+   "version": "2026-12-30-nav-seal-rttp-readme"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "8d658a74736b01fd",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://bd8e375fbe0fe81601f9b058a7e954e1.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "1ec5a896b86ca644dbbdb24eebb0d3627dad7c75c558b3fdec8c4df748617a22caac9159d2c997030a9c1726708e090c061ff3b409aac5659a1982386b042a0a",
+    "ts": 1798655071,
+    "v": 1
+   },
+   "filename": "rttp-open-site-20261230navseal14rttp-open.tar.gz",
+   "package": "site/rttp-open",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://rttp.com/open/ (2026-12-30 hero alignment wave)",
+   "rttp_address": "rttp://bd8e375f.site.iqa",
+   "sha256": "bd8e375fbe0fe81601f9b058a7e954e1f1e457b267f24759a6eeb350f8e14229",
+   "size": 44195,
+   "tarball_sha256": "d231af2300bcc1894e46b312271c175c47d08e1ca47336323387dd288529ab16",
+   "tarball_size": 13165,
+   "url": "https://iqa.org/seal/rttp-open-site-20261230navseal14rttp-open.tar.gz",
+   "version": "2026-12-30-nav-seal-rttp-open"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "72c14e92898c6bf1",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://93803af8198696cd5a81c44b43ea13a8.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "bc4f983b333d869f356d26a695e74d7ab6f3dcb538063741a2793732633a0b30140b138d12ec58b3f0b6df8b4dc2372a98733314434f382b3c575c08d615a00d",
+    "ts": 1798655375,
+    "v": 1
+   },
+   "filename": "rttp-record-site-20261231navseal15rttp-record.tar.gz",
+   "package": "site/rttp-record",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://rttp.com/record/ (2026-12-31 Beijing time hero alignment wave)",
+   "rttp_address": "rttp://93803af8.site.iqa",
+   "sha256": "93803af8198696cd5a81c44b43ea13a839d1e585fd7ce847215b744baaada474",
+   "size": 42828,
+   "tarball_sha256": "a908a697c4f5a3a63f830f5b3792ae2ad2f291a46dae36e3e4637e4137a67d8f",
+   "tarball_size": 12018,
+   "url": "https://iqa.org/seal/rttp-record-site-20261231navseal15rttp-record.tar.gz",
+   "version": "2026-12-31-nav-seal-rttp-record"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "16396a09e4946bdc",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://df8d2722778b5d1c46320ae1fc85f61f.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "36993a0fbcc1557ea83e8a23d9fe8ef5c268e4418559c135eca72a85b5e0588cb65ca86a09aa025fa5f17153981e73387bb1f6603e315d3bedaec523aa8f7806",
+    "ts": 1798655473,
+    "v": 1
+   },
+   "filename": "rttp-verify-site-20261231navseal16rttp-verify.tar.gz",
+   "package": "site/rttp-verify",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://rttp.com/verify/ (2026-12-31 Beijing time hero alignment wave)",
+   "rttp_address": "rttp://df8d2722.site.iqa",
+   "sha256": "df8d2722778b5d1c46320ae1fc85f61f26fce1f87f8227c8668b8c0dcae65349",
+   "size": 43381,
+   "tarball_sha256": "fe111bf54870227e775fe127fcfddd7a8b230c57a3c742b49af0880a6c087e04",
+   "tarball_size": 12479,
+   "url": "https://iqa.org/seal/rttp-verify-site-20261231navseal16rttp-verify.tar.gz",
+   "version": "2026-12-31-nav-seal-rttp-verify"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "5c0557d20a16ffc3",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://9c85ee4ff6f1ec01dda671a987397472.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d6ad14642c1566f5f9599aeab172e1072587765a4843642b4da15e005457ce8d7a5d4b9355a08b7ef6ae64640c1f06644ee127e974f3d07a65e867f8b1978a0c",
+    "ts": 1798655569,
+    "v": 1
+   },
+   "filename": "rttp-naming-site-20261231navseal17rttp-naming.tar.gz",
+   "package": "site/rttp-naming",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "First-time site-freeze seal of dual-pillar navbar page https://rttp.com/naming/ (2026-12-31 Beijing time hero alignment wave)",
+   "rttp_address": "rttp://9c85ee4f.site.iqa",
+   "sha256": "9c85ee4ff6f1ec01dda671a987397472cad5691555a3b6d2f95126cbed03577e",
+   "size": 37227,
+   "tarball_sha256": "07a2da940b960c79b2064ce05af03dd414356e435b11ccc46116a2c6e93ddaee",
+   "tarball_size": 10688,
+   "url": "https://iqa.org/seal/rttp-naming-site-20261231navseal17rttp-naming.tar.gz",
+   "version": "2026-12-31-nav-seal-rttp-naming"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "9b5edec68ccb145f",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://5ac7ac1b481e48c1c69e0aed9c53acfc.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "b46949e622a16bfba32901511fef388cee2b1660120eec170ee10c27eaa2689466fe7bc55618a33d2c8d2c4830c43bd706039b7fdfc3de3736da6d5f4c30e20b",
+    "ts": 1798653785,
+    "v": 1
+   },
+   "filename": "iqa-demo-site-20261231bjtfix01iqa-demo.tar.gz",
+   "package": "site/iqa-demo",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Correct seal date to Beijing time (UTC+8): 2026-12-30 UTC -> 2026-12-31 CST; body P unchanged, fresh site tarball cut",
+   "rttp_address": "rttp://5ac7ac1b.site.iqa",
+   "sha256": "5ac7ac1b481e48c1c69e0aed9c53acfc6579c90728ad9b5ab00571cfc5fe1810",
+   "size": 39795,
+   "supersedes": "2026-12-30-nav-seal-iqa-demo",
+   "tarball_sha256": "71687a1cd3becf0b9447af46cdff4f11c4edef19cfbfdd89de2298a5c2116e03",
+   "tarball_size": 12186,
+   "url": "https://iqa.org/seal/iqa-demo-site-20261231bjtfix01iqa-demo.tar.gz",
+   "version": "2026-12-31-bjt-nav-seal-iqa-demo"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "a4bd4ad28a69fc3f",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://0b4a3f5f149e33c79e7e6d3a52df64b7.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "50a5cf6b597d3aec96b0bbef8221cd86670e751f57b4c3afa3c5858444b1de1e9e6e9bd15bd0b1339266c86006cc5a19cff2ebff941b917525243ff62fb97c09",
+    "ts": 1798653903,
+    "v": 1
+   },
+   "filename": "iqa-conformance-site-20261231bjtfix02iqa-conformance.tar.gz",
+   "package": "site/iqa-conformance",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Correct seal date to Beijing time (UTC+8): 2026-12-30 UTC -> 2026-12-31 CST; body P unchanged, fresh site tarball cut",
+   "rttp_address": "rttp://0b4a3f5f.site.iqa",
+   "sha256": "0b4a3f5f149e33c79e7e6d3a52df64b7d99cae9bb4463cd39f4c40360afdcba8",
+   "size": 58339,
+   "supersedes": "2026-12-30-nav-seal-iqa-conformance",
+   "tarball_sha256": "8fb658129cddf4a310b63d5b926f59e89c07eacbc817a4836595546c1c5a2e64",
+   "tarball_size": 15014,
+   "url": "https://iqa.org/seal/iqa-conformance-site-20261231bjtfix02iqa-conformance.tar.gz",
+   "version": "2026-12-31-bjt-nav-seal-iqa-conformance"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "b0683e4b42ec6be6",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://fe0723ee213bc196828de0c44a38365a.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "75a9ec8ac224afd489b632cc2aaac2d95440a291ce2b817ccfece69317453e025602bf9056e09bb95c1594584bfc7ad57ec7efbc108f07a34577b005e04e0005",
+    "ts": 1798653999,
+    "v": 1
+   },
+   "filename": "iqa-scenarios-site-20261231bjtfix03iqa-scenarios.tar.gz",
+   "package": "site/iqa-scenarios",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Correct seal date to Beijing time (UTC+8): 2026-12-30 UTC -> 2026-12-31 CST; body P unchanged, fresh site tarball cut",
+   "rttp_address": "rttp://fe0723ee.site.iqa",
+   "sha256": "fe0723ee213bc196828de0c44a38365aa1b0685e7fc8f0c18006361c48aaef86",
+   "size": 31549,
+   "supersedes": "2026-12-30-nav-seal-iqa-scenarios",
+   "tarball_sha256": "7fa2b83f4db9296769b693b71959f59b79a97b01004c977091968c8d64625af7",
+   "tarball_size": 9743,
+   "url": "https://iqa.org/seal/iqa-scenarios-site-20261231bjtfix03iqa-scenarios.tar.gz",
+   "version": "2026-12-31-bjt-nav-seal-iqa-scenarios"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "673c2ecca7b6b07e",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://100357300d268a3e6e639db393cad2b7.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "6d71e9b7587a485547bb65c7d15ba37fc86a14a4d3322383eccf75b08707f8ddf75b73e5d7f02d5e1bb1d61fe574f160ca5958ea972ae663dfe27cda76ce7205",
+    "ts": 1798654092,
+    "v": 1
+   },
+   "filename": "iqa-landings-site-20261231bjtfix04iqa-landings.tar.gz",
+   "package": "site/iqa-landings",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Correct seal date to Beijing time (UTC+8): 2026-12-30 UTC -> 2026-12-31 CST; body P unchanged, fresh site tarball cut",
+   "rttp_address": "rttp://10035730.site.iqa",
+   "sha256": "100357300d268a3e6e639db393cad2b7ae9a2df07aa30602fb84eb8611ff0522",
+   "size": 37773,
+   "supersedes": "2026-12-30-nav-seal-iqa-landings",
+   "tarball_sha256": "05bb61e96a86ab21fae515ec40c6438425d5ac1595821d299fbe019be7cc654a",
+   "tarball_size": 10735,
+   "url": "https://iqa.org/seal/iqa-landings-site-20261231bjtfix04iqa-landings.tar.gz",
+   "version": "2026-12-31-bjt-nav-seal-iqa-landings"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "664a711c02a2fd94",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://d451b8e99feb1729bfbeeb0c865b166e.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "9068c799feb218b1d1c7017de6e781daedaf3873c9fc5acf89f0172d04fd122a4e604a3bc904f425f211d107d9938bbf61cc8a8af162a66913cc760103574307",
+    "ts": 1798654185,
+    "v": 1
+   },
+   "filename": "iqa-mcp-site-20261231bjtfix05iqa-mcp.tar.gz",
+   "package": "site/iqa-mcp",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Correct seal date to Beijing time (UTC+8): 2026-12-30 UTC -> 2026-12-31 CST; body P unchanged, fresh site tarball cut",
+   "rttp_address": "rttp://d451b8e9.site.iqa",
+   "sha256": "d451b8e99feb1729bfbeeb0c865b166e31178d5d809d2b90a4a94845e13ab398",
+   "size": 32698,
+   "supersedes": "2026-12-30-nav-seal-iqa-mcp",
+   "tarball_sha256": "b843a651dbfa6dabfe7f00d4d5bfde9d643afc7fd8f3d550637dbc7e14c3a6fb",
+   "tarball_size": 10237,
+   "url": "https://iqa.org/seal/iqa-mcp-site-20261231bjtfix05iqa-mcp.tar.gz",
+   "version": "2026-12-31-bjt-nav-seal-iqa-mcp"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "702420b368d61af5",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://be557ec866aff4f29745669334aefab5.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "1603a917c16aed0471aa64aa782295007bf7ebcebbf002e479289afcff20bf44cafce6b4b5b16b39be3a0334e66239642ceb6f9e647bcb8f36ba42c1b34f9808",
+    "ts": 1798654284,
+    "v": 1
+   },
+   "filename": "iqa-domains-site-20261231bjtfix06iqa-domains.tar.gz",
+   "package": "site/iqa-domains",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Correct seal date to Beijing time (UTC+8): 2026-12-30 UTC -> 2026-12-31 CST; body P unchanged, fresh site tarball cut",
+   "rttp_address": "rttp://be557ec8.site.iqa",
+   "sha256": "be557ec866aff4f29745669334aefab56f3d93ef06ccedd4e54f2a182039c30d",
+   "size": 30919,
+   "supersedes": "2026-12-30-nav-seal-iqa-domains",
+   "tarball_sha256": "2b05c25e0ad45aec5a952a4e6c6b81091ea08105c3e00dc8e0d6a273bbac474b",
+   "tarball_size": 9528,
+   "url": "https://iqa.org/seal/iqa-domains-site-20261231bjtfix06iqa-domains.tar.gz",
+   "version": "2026-12-31-bjt-nav-seal-iqa-domains"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "133fbc4286dea5e8",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://aac34aec5dec45047b9c0ff75e108b32.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "dc5864d125625d2d77d4c00ab05a0ee2051931b2bf5a08b51c0e28d17d08c518cdd9656e45c7bd1fdceb0b88a70b060c26734633381722aa84a195c886e80703",
+    "ts": 1798654378,
+    "v": 1
+   },
+   "filename": "iqa-challenge-site-20261231bjtfix07iqa-challenge.tar.gz",
+   "package": "site/iqa-challenge",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Correct seal date to Beijing time (UTC+8): 2026-12-30 UTC -> 2026-12-31 CST; body P unchanged, fresh site tarball cut",
+   "rttp_address": "rttp://aac34aec.site.iqa",
+   "sha256": "aac34aec5dec45047b9c0ff75e108b32bcf509e721234119bef51ffacdb82e02",
+   "size": 42894,
+   "supersedes": "2026-12-30-nav-seal-iqa-challenge",
+   "tarball_sha256": "cb5d88b4496ce4241b90007a8e6c708fc3932ce757ca75eceb89c3a876f0f600",
+   "tarball_size": 12551,
+   "url": "https://iqa.org/seal/iqa-challenge-site-20261231bjtfix07iqa-challenge.tar.gz",
+   "version": "2026-12-31-bjt-nav-seal-iqa-challenge"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "32ef8d3d7e6b1cf1",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://e8340b4d18b2484e7e39be75f283085b.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "1aa715d939cd26290561ec2653223cf43a03c69ce5067295fbbc2fc28663d789eed2a12606700e989880b19333b20c076f74dec4d3c223d6e22f1c3351547703",
+    "ts": 1798654473,
+    "v": 1
+   },
+   "filename": "iqa-docs-site-20261231bjtfix08iqa-docs.tar.gz",
+   "package": "site/iqa-docs",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Correct seal date to Beijing time (UTC+8): 2026-12-30 UTC -> 2026-12-31 CST; body P unchanged, fresh site tarball cut",
+   "rttp_address": "rttp://e8340b4d.site.iqa",
+   "sha256": "e8340b4d18b2484e7e39be75f283085be1d1205e72dca96fd59de7b479888978",
+   "size": 49738,
+   "supersedes": "2026-12-30-nav-seal-iqa-docs",
+   "tarball_sha256": "683d7ada5ba4f028ec1bdca02dcc6970960ff99676e34f932fd8fd1f66192138",
+   "tarball_size": 14541,
+   "url": "https://iqa.org/seal/iqa-docs-site-20261231bjtfix08iqa-docs.tar.gz",
+   "version": "2026-12-31-bjt-nav-seal-iqa-docs"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "5e4467d9a8c713a4",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://d74f3edc29cc45796b3550936727b0f6.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "f2f0763c9d92642e28e3fac9062e2cb6a3712e8a27aab33e42691673cbde045e0a6fc75674efc6272fdba8e638249beaa3b382cf7a64c2700d2c95620adfdc0d",
+    "ts": 1798654568,
+    "v": 1
+   },
+   "filename": "iqa-downloads-site-20261231bjtfix09iqa-downloads.tar.gz",
+   "package": "site/iqa-downloads",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Correct seal date to Beijing time (UTC+8): 2026-12-30 UTC -> 2026-12-31 CST; body P unchanged, fresh site tarball cut",
+   "rttp_address": "rttp://d74f3edc.site.iqa",
+   "sha256": "d74f3edc29cc45796b3550936727b0f6a01b82b0bafd6d0fa5f629d1cc6d522f",
+   "size": 36488,
+   "supersedes": "2026-12-30-nav-seal-iqa-downloads",
+   "tarball_sha256": "d3e169b271efb66330885590917b4c57aff41a4ed03bf571e623a7642a5b34c8",
+   "tarball_size": 11123,
+   "url": "https://iqa.org/seal/iqa-downloads-site-20261231bjtfix09iqa-downloads.tar.gz",
+   "version": "2026-12-31-bjt-nav-seal-iqa-downloads"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "49c8edff51268201",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://95fa947d0f60fe661b026cea7ff4f58e.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "b7ecb709b9bc2923adc96e92d2bba8d05d47f5124dd7f045c27f88b870c6554ebad6f820d98a2c433ffa0be214145c9f91c93280ff318bdac03ca67298874e0f",
+    "ts": 1798654677,
+    "v": 1
+   },
+   "filename": "iqa-attestations-site-20261231bjtfix10iqa-attestations.tar.gz",
+   "package": "site/iqa-attestations",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Correct seal date to Beijing time (UTC+8): 2026-12-30 UTC -> 2026-12-31 CST; body P unchanged, fresh site tarball cut",
+   "rttp_address": "rttp://95fa947d.site.iqa",
+   "sha256": "95fa947d0f60fe661b026cea7ff4f58e747f2ceda520a4cec542ffa41fbc55c5",
+   "size": 34625,
+   "supersedes": "2026-12-30-nav-seal-iqa-attestations",
+   "tarball_sha256": "d9e4c015a81fbc2864cbb1d964d4501b3af65f9756d1d0bd285100e1f08a8600",
+   "tarball_size": 10755,
+   "url": "https://iqa.org/seal/iqa-attestations-site-20261231bjtfix10iqa-attestations.tar.gz",
+   "version": "2026-12-31-bjt-nav-seal-iqa-attestations"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "7f33ffbf9b6489c9",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://b35d37e04757ad739d2c3f5a17a68949.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "6c05988edb95d99c59ac59475822c7290d182c6dbbe9bbbfeff034ade8ab6655a0b1300cb07532d7d80d70140ef3fd7eca7ba0a40f2da1a749b454f0396e7b02",
+    "ts": 1798654786,
+    "v": 1
+   },
+   "filename": "rttp-challenge-site-20261231bjtfix11rttp-challenge.tar.gz",
+   "package": "site/rttp-challenge",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Correct seal date to Beijing time (UTC+8): 2026-12-30 UTC -> 2026-12-31 CST; body P unchanged, fresh site tarball cut",
+   "rttp_address": "rttp://b35d37e0.site.iqa",
+   "sha256": "b35d37e04757ad739d2c3f5a17a68949f07dbbbd8bfcea8c0e7d72258289390f",
+   "size": 15174,
+   "supersedes": "2026-12-30-nav-seal-rttp-challenge",
+   "tarball_sha256": "92a7b258e70108183fa4be2442a4768601ead3b4ab14b8353a0252da2c9e85a4",
+   "tarball_size": 5093,
+   "url": "https://iqa.org/seal/rttp-challenge-site-20261231bjtfix11rttp-challenge.tar.gz",
+   "version": "2026-12-31-bjt-nav-seal-rttp-challenge"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "4b20b35210da8671",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://efd4a537151e0e0ccc61c427ac31e0be.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "fafac5afc460468184812bfeb8ff9d8ee3c98c2adb926fdffe92511dd2a3799c227f9d6bf665c887ae39452ef9b0b77da8ef5b5cb9c014d95676712fd1eb920a",
+    "ts": 1798654881,
+    "v": 1
+   },
+   "filename": "rttp-aicent-002-site-20261231bjtfix12rttp-aicent-002.tar.gz",
+   "package": "site/rttp-aicent-002",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Correct seal date to Beijing time (UTC+8): 2026-12-30 UTC -> 2026-12-31 CST; body P unchanged, fresh site tarball cut",
+   "rttp_address": "rttp://efd4a537.site.iqa",
+   "sha256": "efd4a537151e0e0ccc61c427ac31e0be1af9af85681a656f012dbb2f589d9494",
+   "size": 75665,
+   "supersedes": "2026-12-30-nav-seal-rttp-aicent-002",
+   "tarball_sha256": "0bd52102b267948b74ec219f0483f5de8de3b0e7cc143eab223f10fcc7089307",
+   "tarball_size": 23543,
+   "url": "https://iqa.org/seal/rttp-aicent-002-site-20261231bjtfix12rttp-aicent-002.tar.gz",
+   "version": "2026-12-31-bjt-nav-seal-rttp-aicent-002"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "95ba892b947bde40",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://4a537c28ebc58fdaf5c1a02ac23b017e.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "7676be89d32cec2ad1939600b5673b743b393ebcc58df7faa0ac2fe360db2385decbd30f3064b031a615ae3b0091412c3d677d9fc8cc983b41211c098215be0a",
+    "ts": 1798654976,
+    "v": 1
+   },
+   "filename": "rttp-readme-site-20261231bjtfix13rttp-readme.tar.gz",
+   "package": "site/rttp-readme",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Correct seal date to Beijing time (UTC+8): 2026-12-30 UTC -> 2026-12-31 CST; body P unchanged, fresh site tarball cut",
+   "rttp_address": "rttp://4a537c28.site.iqa",
+   "sha256": "4a537c28ebc58fdaf5c1a02ac23b017e328417e19a1954dbca43c8f2e5cd0fab",
+   "size": 78456,
+   "supersedes": "2026-12-30-nav-seal-rttp-readme",
+   "tarball_sha256": "08e52beff2706fb9be7428b63c073c31895821ce61cdea411b592816292c3c42",
+   "tarball_size": 16555,
+   "url": "https://iqa.org/seal/rttp-readme-site-20261231bjtfix13rttp-readme.tar.gz",
+   "version": "2026-12-31-bjt-nav-seal-rttp-readme"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "8d658a74736b01fd",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://bd8e375fbe0fe81601f9b058a7e954e1.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "1ec5a896b86ca644dbbdb24eebb0d3627dad7c75c558b3fdec8c4df748617a22caac9159d2c997030a9c1726708e090c061ff3b409aac5659a1982386b042a0a",
+    "ts": 1798655071,
+    "v": 1
+   },
+   "filename": "rttp-open-site-20261231bjtfix14rttp-open.tar.gz",
+   "package": "site/rttp-open",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "Correct seal date to Beijing time (UTC+8): 2026-12-30 UTC -> 2026-12-31 CST; body P unchanged, fresh site tarball cut",
+   "rttp_address": "rttp://bd8e375f.site.iqa",
+   "sha256": "bd8e375fbe0fe81601f9b058a7e954e1f1e457b267f24759a6eeb350f8e14229",
+   "size": 44195,
+   "supersedes": "2026-12-30-nav-seal-rttp-open",
+   "tarball_sha256": "f1bde0550ffc6d0a6613e48daf9cf8238ecffd117f6a58558f7593fdff09cd58",
+   "tarball_size": 13164,
+   "url": "https://iqa.org/seal/rttp-open-site-20261231bjtfix14rttp-open.tar.gz",
+   "version": "2026-12-31-bjt-nav-seal-rttp-open"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
- "tool": "dogfood slice 4 + iqa-mcp 0.1.0 wave + conformance archive wave (rev c supersedes rev b: exit-status fix + executed oracle-inputs guard, report numbers unchanged; rev b supersedes rev a; 2026-10-26-rev3 is the revision-3 cut: one runner, two revisions, two recorded outputs) | 2026-10-29 site-freeze wave: epoekie.com (back-seal) + aicent.com (first seal), myth pages frozen; page digest excludes the seal display block; tarball = full deployment unit | 2026-10-29 site-freeze wave: epoekie.com (back-seal) + aicent.com (first seal), myth pages frozen; page digest excludes the seal display block; tarball = full deployment unit | 2026-10-30 site-freeze wave 2: 12 myth recast sites (rpki zcmk gtiot aicent-net bewho cmtn sascar itsun moloon dioon picsi maxcap) frozen on go-live; page digest excludes the seal display block; tarball = deployment unit (index.html + fonts.css + fonts/) | 2026-10-30 myth reseal wave: 7 registered-trademark sites (gtiot itsun sascar picsi maxcap bewho epoekie) re-sealed after applying (R) marking to all visible brand mentions; prior seals retained as history (append-only) | 2026-10-30 site-freeze: iqa.org/brief first seal (3 timeline entries + classification alignment + date roll); page digest excludes the seal display block; sealline v2: both scheme addresses resolve via rttp.com/open/ and iqa.org/open/; tarball = index.html only | 2026-10-31 brief reseal: October-summary entry pinned atop the public record (wall post 0124 + companion 0125 + blog EN/ZH) and first-screen date rolled to 31 October; supersedes 2026-10-30-brief-seal; prior record and tarball remain online (append-only) | 2026-11-01 ISE wave: draft -02 sealed (txt, 40 pages, 97594B) + sealed archive tarball of the three official renderings (100216B) + iqa.org/brief reseal (I-D row rolled to -02, public record entry 2026-11-01, dates rolled to 1 November); supersedes 2026-10-31-brief-reseal; prior record and tarball remain online (append-only) | 2026-11-02 canonical URI freeze: rttp.com/URI and iqa.org/URI sealed after sync to draft-li-rttp-iqa-addressing-02 (S4/5 cross-refs, S4.5.4 no-lookup, S2 standing wording); page digest excludes the seal display block; tarball = index.html | 2026-11-02 footer deroll: 27 scheme pages drop the hard-coded Internet-Draft publish date (revision-proof footer, ID line moved to last); rttp-URI / iqa-URI / brief resealed (append-only, supersedes prior records) | 2026-11-02 not-when align: iqa-URI FAQ sentence gains the -02 clause \"and not when\" (draft-li-rttp-iqa-addressing-02 Section 4.4); demo and site home edited in place (unsealed); page resealed (append-only, supersedes prior record) | 2026-11-02 whitepaper v0.7: aligned with draft-li-rttp-iqa-addressing-02 (-01 refs -> -02, page/date updated, fragile line-number cite dropped, \"and not when\" clause added x2, registry index switched to versionless datatracker series URL); page first-sealed | 2026-11-04 conformance seal wave: lra-runner rev2/rev3 + aae-runner report pages and aicent-grant-ref + aicent-lease-boundary family pages site-freeze sealed (page digest excludes the seal display block; tarball = index.html; RTTP side bundle resynced to identical bytes) | 2026-11-04 full dogfood audit: 80/80 bundle envelopes + 80/80 live artifacts + 87/87 blog envelopes verified; registry itself sealed as this record | 2026-11-04 brief reseal: seven public-record rows (two PR merges, two third-party touchpoints, AAE independent run, full audit) + stamp to 2026-11-04; supersedes site/brief@2026-11-02-footer-deroll (append-only) | 2026-11-05 brief reseal: two public-record rows pinned atop (five records filed on the ProbityAI issue channel #453; PR #215 AAE interop record merged, Mode A) and the first-screen stamp converted to a table-driven auto-date with static fallback; supersedes site/brief@2026-11-04-brief-reseal (append-only) | 2026-11-05b brief reseal: IANA row pinned atop the public record (both CRI 27/28 registry references now cite the -02 draft; no-notice-for-version-bumps policy recorded); supersedes site/brief@2026-11-05-brief-reseal (append-only) | 2026-11-07 lab door seal: azuli.com (the conformance lab public door, lapis blue) frozen on go-live; page digest excludes the seal display block; tarball = deployment unit (index.html + fonts.css + favicon.svg + fonts/) | 2026-11-07 azuli reseal: hero enriched, append-only (b tarball supersedes a) | 2026-11-07 azuli third-party cut: footer family links & member-site claim removed, append-only (c tarball supersedes b) | 2026-11-07 azuli contact line: info@azuli.com added, append-only (d tarball supersedes c) | 2026-11-08 brief reseal: four entries pinned atop the public record (the refusal-reason-priority registry entry; the maintainer review accepting the priority-order claim; the corpus formalized upstream with provenance credit; the first third-party candidate on the lease-boundary family) and first-screen date rolled to 8 November; supersedes 2026-11-05b-brief-reseal; prior record and tarball remain online (append-only) | 2026-11-08 family suite reference: both family pages (aicent-grant-ref, aicent-lease-boundary) note that refusal-priority cases written from each family were merged into the agent-evidence-vectors refusal-reason-priority corpus (PR #483, 33 members, provenance credited); supersedes 2026-11-04-conformance-seal; prior records and tarballs remain online (append-only) | 2026-11-08 icam run: independent (non-author-produced) runner over the icam-temporal-derivation candidate (lab PR #218 head 72a0f72, pre-merge); 24/24 vectors agree, 6/6 independent mutation battery killed, isolated rerun exit 0, byte replay identical | 2026-11-08 icam wave: the lease-boundary family page notes the independent run of its first third-party extension (lab PR #218, pre-merge) and the brief pins the run record; report page at /conformance/icam-runner/; supersedes noted per record; prior tarballs remain online (append-only) | 2026-11-08 azuli public brand: operator disclosure + AZULI.COM copyright, append-only (a 20261108 tarball supersedes contact-line) | 2026-11-08 factsheet first seal: zero content changes, SEAL display block inserted before </body> (strip restores original byte-exact), tarball hosted at iqa.org/seal/ | 2026-11-09 V1.3.2 release wave: six 1.3.2 artifacts sealed (PyPI/npm/crates) + five site pages resealed, append-only with supersedes chains preserved | 2026-11-09 v132-fix: rttp-URI resealed (JS/badge/pane repair), append-only (b tarball supersedes v132-release) | 2026-11-09 wp-v07: iqa-URI/brief/rttp-URI resealed (footer whitepaper label unified to v0.7), append-only | 2026-11-09 fam18: six family pages upgraded to the full recorded-run report format and sealed (family_runner run 125/125 cases agree, 94/94 mutants killed), append-only | 2026-11-09 fam18b: six family pages resealed (append-only, supersedes fam18) after display fixes (mutation-table column width, Organ AID wrapping) and the one-artifact-two-addresses card block added to the page foot | 2026-11-09 fam18b: six family pages resealed (append-only, supersedes fam18) after display fixes (mutation-table column width, Organ AID wrapping) and the one-artifact-two-addresses card block added to the page foot | 2026-11-09 fam18d: six family pages resealed (append-only, supersedes fam18c) after the lab filing wave -- PRs #221-224 opened for the four new families and the two merged families still carried stale \"lab filing pending\" text; sub rows and canonical notes updated to the true lab state, four CANDIDATE.md downloads refreshed to repo 42f2a04 | 2026-11-09 brief-lab-filings: brief resealed (append-only, supersedes wp-v07) after four public-record entries for lab PRs #221-224; downloads and attestations display pages updated with the four family rows in the same wave | 2026-11-09 icam merged-run: complete independent rerun of icam-temporal-derivation against the merged lab mainline (PR #218 merged at 3c36e95) recorded as interop/rttp-iqa-icam-temporal-derivation-3c36e95 in the operator repository -- the 2026-11-08-icam-run record (pre-merge head 72a0f72) is untouched; append-only | 2026-11-09 icam merged-run page: /conformance/icam-runner/ gained the merged-mainline re-run section (append-only) and was resealed; supersedes 2026-11-08-strip-position-fix | 2026-11-09 icam pr-number page: /conformance/icam-runner/ merged-mainline section now cites lab interop PR #225; resealed (supersedes 2026-11-09-icam-merged-run-page) | 2026-11-13 site-freeze wave 3: maxcap/core + cmtn/hosting subpages first seal + mcp.iqa.org hosted-endpoint page first seal; page digest excludes the seal display block; sealline v2 resolver links | 2026-11-13 wave 4: maxcap/core + cmtn/hosting promoted to site homepages (previous myth homepages retired), mcp.iqa.org footer commercial link retargeted to maxcap.com root; sealline forced single line on desktop (display block, digest-excluded) | 2026-11-13 wave4b: sealline centering fix (margin-left !important beats inline margin shorthand); display-only, page digests unchanged, tarballs rebuilt in place | 2026-11-13: brief Public record topped with mcp.iqa.org launch, maintenance-window notice and lab PR #225 | 2026-11-13b: brief precision amendment on restoration timing (b-wave) | 2026-11-13 azuli families-six: FAMILY 03-06 cards + shelf copy Two->Six + sealline nowrap fix, append-only (a 20261113 tarball supersedes public-brand) | 2026-11-14 fam18e: six family pages resealed (append-only, supersedes fam18d) after the PR #221 review wave -- AE-N12/AE-N13 valid-MAC parser-isolated variants added to the ae128 family, recorded run regenerated (127/127 cases, 94/94 mutants, repo 8088cbb, CI replay run 43488086178), CANDIDATE.md runner links repaired on all six families, hub card synced | 2026-11-14 icam #225: scoring-fix re-run -- mutation battery scored per rule (wire-gate killed by exactly TD-W02/TD-W04), run relabeled author-produced Mode B, records regenerated (24/24 agree, 6/6 killed, exit 0), third sealed artifact icam-runner-20261114a.tar.gz, page resealed (supersedes 2026-11-09 waves) | 2026-11-15 icam #225 round two: vendor-pin gate fail-closed before scoring, independence wording aligned with the author-produced Mode B label, records regenerated (run-output.json byte-identical, console adds VENDOR PIN OK 6/6), fourth sealed artifact icam-runner-20261115a.tar.gz, page resealed (supersedes 2026-11-14 waves) | 2026-11-15 icam #225 round three: pin-boundary hardening (unlisted inputs and manifests without vectors.json refused, exit 1 before scoring), records byte-identical, fifth sealed artifact icam-runner-20261115b.tar.gz, page resealed (supersedes 2026-11-15 waves) | 2026-11-15a: brief Public record month-archive tabs (display-layer reseal, entries untouched) | 2026-11-15b: brief Public record four rows (nov 13-15 events) | 2026-11-15: ae128 family page status advanced to merged (PR #221) | 2026-11-15: five family pages title fix (route-shard residue), five reseals append-only | 2026-11-16 icam #225 round four: rerun-record documentation (Results decomposition 20 DERIVE + 4 WIRE_TIME_GATE, explicit rerun byte-comparison to a different file), records byte-identical, sixth sealed artifact icam-runner-20261116a.tar.gz, page resealed (supersedes 2026-11-15 waves) | 2026-11-17: uri-grammar family page re-sealed after the PR #223 dual-reading revision (proposed-tightening, 12 mutants) | 2026-11-18: brief Public record five rows (nov 16-18 events) | 2026-11-18: pulse-header/route-shard family pages merged-mainline status reseals | 2026-11-18b: brief row re-date/order correction (#234 is a 2026-11-17 filing) | 2026-11-18c: brief row classification alignment (#234 merged; author-produced Mode B per lab maintainer) | 2026-11-18 run234: pipeline replay of the merged sparysh-reading-aicent-grant-ref-20186f3 lab record (PR #234) published as grant-ref-replay-sparysh with first seal grant-ref-replay-sparysh-20261118a.tar.gz, page site-frozen, classification per aeoess (author-produced Mode B because Andrii wrote the checker) | 2026-11-18 run234: aicent-grant-ref family page resealed (append-only, supersedes 2026-11-15-title-fix) to link the family's first external reading (lab PR #234, merged) and our pipeline replay record (grant-ref-replay-sparysh) | 2026-11-18 run234 patch: grant-ref-replay-sparysh report page resealed to generation b (append-only, supersedes 2026-11-18-grant-ref-replay-sparysh-page) -- eighteen-block template completed with Oracle checkpoints (honest not-applicable adaptation) and the On independence statement; recorded numbers unchanged | 2026-11-18 run234 patch2: grant-ref-replay-sparysh report page resealed to generation c (append-only, supersedes 2026-11-18-replay-reseal-b) -- CRLF attribution direction corrected in the Results sentence per the record author's follow-up; recorded numbers unchanged | 2026-11-19a: brief Public record +3 entries (#239 replay merged; subscription closed w/ sealed blog ref; #234 row promoted, independent->external) + stamp bump | 2026-11-21a: brief Public record top row + Reviewer brief -03 update | 2026-11-21: draft-03 sealed archive (txt record + tarball, three official renderings) | whitepaper v0.8 rev03-alignment wave (site-freeze, organ exempt by design) | footer unify wave brief (site-freeze, organ exempt by design) | footer unify wave iqa-URI (site-freeze, organ exempt by design) | footer unify wave rttp-URI (site-freeze, organ exempt by design; page deploys to RTTP host via deploy_host) | factsheet refresh wave (site-freeze, organ exempt by design) | brief seal-verify spec wave (site-freeze, organ exempt by design) | aicent.com compute-floor wave (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page first seal (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page live-platform sync (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com homepage live-platform sync (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page figures wave (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | vocabulary page first publication (site-freeze, organ exempt by design) | vocabulary attribution page first publication (site-freeze, organ exempt by design) | brief reseal: vocabulary reading-aid entry pinned top of Public record (append-only) | brief reseal: AE-128 registry entry pinned top of Public record (append-only) | factsheet reseal: AE-128 predicate registered (site-freeze, organ exempt by design) | vocabulary anonymization wave (site-freeze, organ exempt by design) | aicent.com compute page W18 redesign wave (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page W18b preview-banner removal (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | brief 2026-12-07: dual-pillar commercial landing rows; invoice link intentionally omitted (buyer-once, not public); page body taken from the owner-approved preview at E:/WEB/_deploy/_settle_1202/_brief_preview_1207/index.html | 2026-12-10a: brief Public record two rows (interchange v0.2 / fail-closed fixture) | 2026-12-12a: brief Public record one row (compute internal beta) | 2026-12-12-compute: full-volume figures with honest stress-test conditions | 2026-12-12-compute-b: redacted real-invoice sample link | 2026-12-12-compute-c: IANA status Provisional only | 2026-12-12-compute-d: Google site-verification meta | 2026-12-12-compute-e: nav parity (VERIFY) | 2026-12-14a: brief Public record three rows (verification kit repo + installers; Paraphern fixture replay with tamper controls; OVO field comparison issue #2) | 2026-12-15-compute-wide-narrative: platform claim widened | 2026-12-15-subdomain-home: canonical home = compute.aicent.com/ | 2026-12-15-by-application-explicit | sealkit v2.1: azuli lab links merged-address wave 2026-12-16 | sealkit v2.1: Aicent Compute 03-alignment presentation wave 2026-12-17 (site-freeze, organ exempt by design) | sealkit v2.1: Aicent Compute intent-addressing + signed-claim presentation wave 2026-12-17b (site-freeze, organ exempt by design) | 2026-12-17a: brief status refresh (17 Dec, iqa-mcp 1.0.3) + Intent addressing row + one Public record entry (two live receipts). Completed verifiable artifacts only. | sealkit v2.1: Aicent Compute partners-nav + footer brand colors 2026-12-18 (site-freeze, organ exempt by design) | sealkit v2.1: Aicent Compute reference-floor narrative restructure + CFO invoice wording 2026-12-19 (site-freeze, organ exempt by design) | sealkit v2.1: Aicent Compute inline verification links 2026-12-19b (site-freeze, organ exempt by design) | 2026-12-20a: brief Status date 12-20, I-D row -04 (54 pp) with -03 historical, Public record -04 posting row | 2026-12-20: draft-04 sealed archive (txt record + tarball, three official renderings as served by ietf.org) | 2026-12-20a: whitepaper evidence row -04 (54 pp, 2026-12-20) | 2026-12-20a: iqa-URI footer title -04 | 2026-12-20a: rttp-URI footer title -04 | 2026-12-20b: iqa-URI citable title -04 | 2026-12-20c: iqa-URI draft-04 alignment | 2026-12-20c: rttp-URI draft-04 alignment | 2026-12-20b: whitepaper v1.0 draft-04 + commercial chapters | 2026-12-20c: whitepaper dark theme | 2026-12-20c: compute home draft-04 alignment | 2026-12-21a: brief Reviewer brief + Public record carbon-metering landing (two editions, scoped key delegation) | sealkit v2.1: azuli.com v:3 five-step paired + hero motto + cyan 2026-12-24 (site-freeze, organ exempt by design) | sealkit v2.1: azuli.com footer seal date alignment to 2026-12-25 (site-freeze, organ exempt by design, body P unchanged) | sealkit v2.1: whitepaper navbar v5 tighten 2026-12-25 (site-freeze, organ exempt by design) | sealkit v2.1: whitepaper main 1400px wide 2026-12-25b (site-freeze, organ exempt by design) | sealkit v2.1: brief 20261226d (ZCMK reviewer brief + Public record top row; site-freeze, organ exempt by design) | sealkit v2.1: brief 20261226e (PR #303 missing-context alignment + third-party -04 citation, auto-derived status date; site-freeze, organ exempt by design) | sealkit v2.1: itsun 20261226a (recast homepage + synthetic telemetry declaration; site-freeze, organ exempt by design) | sealkit v2.1: command 20261226a (recast homepage + synthetic intent declaration; site-freeze, organ exempt by design) | sealkit v2.1: brief 20261227a (COMMAND + ITSUN live landings, Reviewer brief + Public record, auto-derived 27 Dec 2026; site-freeze, organ exempt by design) | sealkit v2.1: footer+wide 2026-12-27 brief (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 whitepaper (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 brief (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 whitepaper (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 brief (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 whitepaper (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: rttp-home first site-freeze seal (seal bar above footer) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: rttp-home first site-freeze seal (seal bar above footer) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: footer+wide 2026-12-27 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: QA section draft-04 alignment 2026-12-28 iqa-home (seal bar above footer; site-freeze) | sealkit v2.1: QA section draft-04 alignment 2026-12-28 rttp-home (seal bar above footer; site-freeze) | sealkit v2.1: QA section draft-04 alignment 2026-12-28 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: QA citation fix 2026-12-28 iqa-home (seal bar above footer; site-freeze) | sealkit v2.1: full draft-04 alignment of [RTTP-SPEC] rttp.com/URI + Router Console rebuild 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: full draft-04 alignment of [RTTP-SPEC] rttp.com/URI + Router Console rebuild 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: strict full draft-04 alignment of [IQA-SPEC] iqa.org/URI 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: strict draft-04 reread alignment of whitepaper v1.0 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: whitepaper v1.1 Option A LIVE scenario evidence + strict draft-04 alignment 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: 18-block report IQA seal + Mode A correction + append-only technical credit 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: Public record 2026-12-28 technical-credit entry aligned with 18-block report (seal bar above footer; site-freeze) | sealkit v2.1: Public record 2026-12-28 technical-credit entry aligned with 18-block report (seal bar above footer; site-freeze) | sealkit v2.1: Public record three milestone entries 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: 1.4.0 release wave 1/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 2/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 3/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 4/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 5/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 6/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: Public record technical-neutrality attribution sentence 2026-12-29 (seal bar above footer; site-freeze) | R43 IANA status wording cleanup 01/17 Aicent-net/index.html (site-freeze) | R43 IANA status wording cleanup 02/17 Aicent/command/index.html (site-freeze) | R43 IANA status wording cleanup 03/17 Aicent/index.html (site-freeze) | R43 IANA status wording cleanup 04/17 BEWHO/index.html (site-freeze) | R43 IANA status wording cleanup 05/17 Dioon/index.html (site-freeze) | R43 IANA status wording cleanup 06/17 GTIOT/index.html (site-freeze) | R43 IANA status wording cleanup 07/17 IQA.ORG/brief/index.html (site-freeze) | R43 IANA status wording cleanup 08/17 IQA.ORG/vocabulary/attribution/index.html (site-freeze) | R43 IANA status wording cleanup 09/17 IQA.ORG/vocabulary/index.html (site-freeze) | R43 IANA status wording cleanup 10/17 ITSUN/index.html (site-freeze) | R43 IANA status wording cleanup 11/17 Moloon/index.html (site-freeze) | R43 IANA status wording cleanup 12/17 Picsi/index.html (site-freeze) | R43 IANA status wording cleanup 13/17 RTTP/URI/index.html (site-freeze) | R43 IANA status wording cleanup 14/17 RTTP/index.html (site-freeze) | R43 IANA status wording cleanup 15/17 SASCAR/index.html (site-freeze) | R43 IANA status wording cleanup 16/17 epoekie/index.html (site-freeze) | MCP 1.0.4 sync 01/02 IQA.ORG/brief/index.html (site-freeze) | MCP 1.0.4 sync 02/02 mcp.iqa.org/index.html (site-freeze) | MCP 1.0.4 append-only restoration 03/03 IQA.ORG/brief/index.html (site-freeze) | MCP 1.0.4 brief update (local draft, NOT executed) | MCP 1.0.4 full alignment 1230 mcp.iqa.org/index.html (site-freeze) | R43 IANA residual fix iqa.org/URI/ (site-freeze) | R43 IANA exact wording https://rpki.com/ (site-freeze) | R43 IANA exact wording https://cmtn.com/ (site-freeze) | mcp.iqa.org wide hero + unified navbar/footer reseal 2026-12-30 | mcp.iqa.org absolute navbar/footer link repair reseal 2026-12-30",
+ "tool": "dogfood slice 4 + iqa-mcp 0.1.0 wave + conformance archive wave (rev c supersedes rev b: exit-status fix + executed oracle-inputs guard, report numbers unchanged; rev b supersedes rev a; 2026-10-26-rev3 is the revision-3 cut: one runner, two revisions, two recorded outputs) | 2026-10-29 site-freeze wave: epoekie.com (back-seal) + aicent.com (first seal), myth pages frozen; page digest excludes the seal display block; tarball = full deployment unit | 2026-10-29 site-freeze wave: epoekie.com (back-seal) + aicent.com (first seal), myth pages frozen; page digest excludes the seal display block; tarball = full deployment unit | 2026-10-30 site-freeze wave 2: 12 myth recast sites (rpki zcmk gtiot aicent-net bewho cmtn sascar itsun moloon dioon picsi maxcap) frozen on go-live; page digest excludes the seal display block; tarball = deployment unit (index.html + fonts.css + fonts/) | 2026-10-30 myth reseal wave: 7 registered-trademark sites (gtiot itsun sascar picsi maxcap bewho epoekie) re-sealed after applying (R) marking to all visible brand mentions; prior seals retained as history (append-only) | 2026-10-30 site-freeze: iqa.org/brief first seal (3 timeline entries + classification alignment + date roll); page digest excludes the seal display block; sealline v2: both scheme addresses resolve via rttp.com/open/ and iqa.org/open/; tarball = index.html only | 2026-10-31 brief reseal: October-summary entry pinned atop the public record (wall post 0124 + companion 0125 + blog EN/ZH) and first-screen date rolled to 31 October; supersedes 2026-10-30-brief-seal; prior record and tarball remain online (append-only) | 2026-11-01 ISE wave: draft -02 sealed (txt, 40 pages, 97594B) + sealed archive tarball of the three official renderings (100216B) + iqa.org/brief reseal (I-D row rolled to -02, public record entry 2026-11-01, dates rolled to 1 November); supersedes 2026-10-31-brief-reseal; prior record and tarball remain online (append-only) | 2026-11-02 canonical URI freeze: rttp.com/URI and iqa.org/URI sealed after sync to draft-li-rttp-iqa-addressing-02 (S4/5 cross-refs, S4.5.4 no-lookup, S2 standing wording); page digest excludes the seal display block; tarball = index.html | 2026-11-02 footer deroll: 27 scheme pages drop the hard-coded Internet-Draft publish date (revision-proof footer, ID line moved to last); rttp-URI / iqa-URI / brief resealed (append-only, supersedes prior records) | 2026-11-02 not-when align: iqa-URI FAQ sentence gains the -02 clause \"and not when\" (draft-li-rttp-iqa-addressing-02 Section 4.4); demo and site home edited in place (unsealed); page resealed (append-only, supersedes prior record) | 2026-11-02 whitepaper v0.7: aligned with draft-li-rttp-iqa-addressing-02 (-01 refs -> -02, page/date updated, fragile line-number cite dropped, \"and not when\" clause added x2, registry index switched to versionless datatracker series URL); page first-sealed | 2026-11-04 conformance seal wave: lra-runner rev2/rev3 + aae-runner report pages and aicent-grant-ref + aicent-lease-boundary family pages site-freeze sealed (page digest excludes the seal display block; tarball = index.html; RTTP side bundle resynced to identical bytes) | 2026-11-04 full dogfood audit: 80/80 bundle envelopes + 80/80 live artifacts + 87/87 blog envelopes verified; registry itself sealed as this record | 2026-11-04 brief reseal: seven public-record rows (two PR merges, two third-party touchpoints, AAE independent run, full audit) + stamp to 2026-11-04; supersedes site/brief@2026-11-02-footer-deroll (append-only) | 2026-11-05 brief reseal: two public-record rows pinned atop (five records filed on the ProbityAI issue channel #453; PR #215 AAE interop record merged, Mode A) and the first-screen stamp converted to a table-driven auto-date with static fallback; supersedes site/brief@2026-11-04-brief-reseal (append-only) | 2026-11-05b brief reseal: IANA row pinned atop the public record (both CRI 27/28 registry references now cite the -02 draft; no-notice-for-version-bumps policy recorded); supersedes site/brief@2026-11-05-brief-reseal (append-only) | 2026-11-07 lab door seal: azuli.com (the conformance lab public door, lapis blue) frozen on go-live; page digest excludes the seal display block; tarball = deployment unit (index.html + fonts.css + favicon.svg + fonts/) | 2026-11-07 azuli reseal: hero enriched, append-only (b tarball supersedes a) | 2026-11-07 azuli third-party cut: footer family links & member-site claim removed, append-only (c tarball supersedes b) | 2026-11-07 azuli contact line: info@azuli.com added, append-only (d tarball supersedes c) | 2026-11-08 brief reseal: four entries pinned atop the public record (the refusal-reason-priority registry entry; the maintainer review accepting the priority-order claim; the corpus formalized upstream with provenance credit; the first third-party candidate on the lease-boundary family) and first-screen date rolled to 8 November; supersedes 2026-11-05b-brief-reseal; prior record and tarball remain online (append-only) | 2026-11-08 family suite reference: both family pages (aicent-grant-ref, aicent-lease-boundary) note that refusal-priority cases written from each family were merged into the agent-evidence-vectors refusal-reason-priority corpus (PR #483, 33 members, provenance credited); supersedes 2026-11-04-conformance-seal; prior records and tarballs remain online (append-only) | 2026-11-08 icam run: independent (non-author-produced) runner over the icam-temporal-derivation candidate (lab PR #218 head 72a0f72, pre-merge); 24/24 vectors agree, 6/6 independent mutation battery killed, isolated rerun exit 0, byte replay identical | 2026-11-08 icam wave: the lease-boundary family page notes the independent run of its first third-party extension (lab PR #218, pre-merge) and the brief pins the run record; report page at /conformance/icam-runner/; supersedes noted per record; prior tarballs remain online (append-only) | 2026-11-08 azuli public brand: operator disclosure + AZULI.COM copyright, append-only (a 20261108 tarball supersedes contact-line) | 2026-11-08 factsheet first seal: zero content changes, SEAL display block inserted before </body> (strip restores original byte-exact), tarball hosted at iqa.org/seal/ | 2026-11-09 V1.3.2 release wave: six 1.3.2 artifacts sealed (PyPI/npm/crates) + five site pages resealed, append-only with supersedes chains preserved | 2026-11-09 v132-fix: rttp-URI resealed (JS/badge/pane repair), append-only (b tarball supersedes v132-release) | 2026-11-09 wp-v07: iqa-URI/brief/rttp-URI resealed (footer whitepaper label unified to v0.7), append-only | 2026-11-09 fam18: six family pages upgraded to the full recorded-run report format and sealed (family_runner run 125/125 cases agree, 94/94 mutants killed), append-only | 2026-11-09 fam18b: six family pages resealed (append-only, supersedes fam18) after display fixes (mutation-table column width, Organ AID wrapping) and the one-artifact-two-addresses card block added to the page foot | 2026-11-09 fam18b: six family pages resealed (append-only, supersedes fam18) after display fixes (mutation-table column width, Organ AID wrapping) and the one-artifact-two-addresses card block added to the page foot | 2026-11-09 fam18d: six family pages resealed (append-only, supersedes fam18c) after the lab filing wave -- PRs #221-224 opened for the four new families and the two merged families still carried stale \"lab filing pending\" text; sub rows and canonical notes updated to the true lab state, four CANDIDATE.md downloads refreshed to repo 42f2a04 | 2026-11-09 brief-lab-filings: brief resealed (append-only, supersedes wp-v07) after four public-record entries for lab PRs #221-224; downloads and attestations display pages updated with the four family rows in the same wave | 2026-11-09 icam merged-run: complete independent rerun of icam-temporal-derivation against the merged lab mainline (PR #218 merged at 3c36e95) recorded as interop/rttp-iqa-icam-temporal-derivation-3c36e95 in the operator repository -- the 2026-11-08-icam-run record (pre-merge head 72a0f72) is untouched; append-only | 2026-11-09 icam merged-run page: /conformance/icam-runner/ gained the merged-mainline re-run section (append-only) and was resealed; supersedes 2026-11-08-strip-position-fix | 2026-11-09 icam pr-number page: /conformance/icam-runner/ merged-mainline section now cites lab interop PR #225; resealed (supersedes 2026-11-09-icam-merged-run-page) | 2026-11-13 site-freeze wave 3: maxcap/core + cmtn/hosting subpages first seal + mcp.iqa.org hosted-endpoint page first seal; page digest excludes the seal display block; sealline v2 resolver links | 2026-11-13 wave 4: maxcap/core + cmtn/hosting promoted to site homepages (previous myth homepages retired), mcp.iqa.org footer commercial link retargeted to maxcap.com root; sealline forced single line on desktop (display block, digest-excluded) | 2026-11-13 wave4b: sealline centering fix (margin-left !important beats inline margin shorthand); display-only, page digests unchanged, tarballs rebuilt in place | 2026-11-13: brief Public record topped with mcp.iqa.org launch, maintenance-window notice and lab PR #225 | 2026-11-13b: brief precision amendment on restoration timing (b-wave) | 2026-11-13 azuli families-six: FAMILY 03-06 cards + shelf copy Two->Six + sealline nowrap fix, append-only (a 20261113 tarball supersedes public-brand) | 2026-11-14 fam18e: six family pages resealed (append-only, supersedes fam18d) after the PR #221 review wave -- AE-N12/AE-N13 valid-MAC parser-isolated variants added to the ae128 family, recorded run regenerated (127/127 cases, 94/94 mutants, repo 8088cbb, CI replay run 43488086178), CANDIDATE.md runner links repaired on all six families, hub card synced | 2026-11-14 icam #225: scoring-fix re-run -- mutation battery scored per rule (wire-gate killed by exactly TD-W02/TD-W04), run relabeled author-produced Mode B, records regenerated (24/24 agree, 6/6 killed, exit 0), third sealed artifact icam-runner-20261114a.tar.gz, page resealed (supersedes 2026-11-09 waves) | 2026-11-15 icam #225 round two: vendor-pin gate fail-closed before scoring, independence wording aligned with the author-produced Mode B label, records regenerated (run-output.json byte-identical, console adds VENDOR PIN OK 6/6), fourth sealed artifact icam-runner-20261115a.tar.gz, page resealed (supersedes 2026-11-14 waves) | 2026-11-15 icam #225 round three: pin-boundary hardening (unlisted inputs and manifests without vectors.json refused, exit 1 before scoring), records byte-identical, fifth sealed artifact icam-runner-20261115b.tar.gz, page resealed (supersedes 2026-11-15 waves) | 2026-11-15a: brief Public record month-archive tabs (display-layer reseal, entries untouched) | 2026-11-15b: brief Public record four rows (nov 13-15 events) | 2026-11-15: ae128 family page status advanced to merged (PR #221) | 2026-11-15: five family pages title fix (route-shard residue), five reseals append-only | 2026-11-16 icam #225 round four: rerun-record documentation (Results decomposition 20 DERIVE + 4 WIRE_TIME_GATE, explicit rerun byte-comparison to a different file), records byte-identical, sixth sealed artifact icam-runner-20261116a.tar.gz, page resealed (supersedes 2026-11-15 waves) | 2026-11-17: uri-grammar family page re-sealed after the PR #223 dual-reading revision (proposed-tightening, 12 mutants) | 2026-11-18: brief Public record five rows (nov 16-18 events) | 2026-11-18: pulse-header/route-shard family pages merged-mainline status reseals | 2026-11-18b: brief row re-date/order correction (#234 is a 2026-11-17 filing) | 2026-11-18c: brief row classification alignment (#234 merged; author-produced Mode B per lab maintainer) | 2026-11-18 run234: pipeline replay of the merged sparysh-reading-aicent-grant-ref-20186f3 lab record (PR #234) published as grant-ref-replay-sparysh with first seal grant-ref-replay-sparysh-20261118a.tar.gz, page site-frozen, classification per aeoess (author-produced Mode B because Andrii wrote the checker) | 2026-11-18 run234: aicent-grant-ref family page resealed (append-only, supersedes 2026-11-15-title-fix) to link the family's first external reading (lab PR #234, merged) and our pipeline replay record (grant-ref-replay-sparysh) | 2026-11-18 run234 patch: grant-ref-replay-sparysh report page resealed to generation b (append-only, supersedes 2026-11-18-grant-ref-replay-sparysh-page) -- eighteen-block template completed with Oracle checkpoints (honest not-applicable adaptation) and the On independence statement; recorded numbers unchanged | 2026-11-18 run234 patch2: grant-ref-replay-sparysh report page resealed to generation c (append-only, supersedes 2026-11-18-replay-reseal-b) -- CRLF attribution direction corrected in the Results sentence per the record author's follow-up; recorded numbers unchanged | 2026-11-19a: brief Public record +3 entries (#239 replay merged; subscription closed w/ sealed blog ref; #234 row promoted, independent->external) + stamp bump | 2026-11-21a: brief Public record top row + Reviewer brief -03 update | 2026-11-21: draft-03 sealed archive (txt record + tarball, three official renderings) | whitepaper v0.8 rev03-alignment wave (site-freeze, organ exempt by design) | footer unify wave brief (site-freeze, organ exempt by design) | footer unify wave iqa-URI (site-freeze, organ exempt by design) | footer unify wave rttp-URI (site-freeze, organ exempt by design; page deploys to RTTP host via deploy_host) | factsheet refresh wave (site-freeze, organ exempt by design) | brief seal-verify spec wave (site-freeze, organ exempt by design) | aicent.com compute-floor wave (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page first seal (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page live-platform sync (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com homepage live-platform sync (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page figures wave (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | vocabulary page first publication (site-freeze, organ exempt by design) | vocabulary attribution page first publication (site-freeze, organ exempt by design) | brief reseal: vocabulary reading-aid entry pinned top of Public record (append-only) | brief reseal: AE-128 registry entry pinned top of Public record (append-only) | factsheet reseal: AE-128 predicate registered (site-freeze, organ exempt by design) | vocabulary anonymization wave (site-freeze, organ exempt by design) | aicent.com compute page W18 redesign wave (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page W18b preview-banner removal (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | brief 2026-12-07: dual-pillar commercial landing rows; invoice link intentionally omitted (buyer-once, not public); page body taken from the owner-approved preview at E:/WEB/_deploy/_settle_1202/_brief_preview_1207/index.html | 2026-12-10a: brief Public record two rows (interchange v0.2 / fail-closed fixture) | 2026-12-12a: brief Public record one row (compute internal beta) | 2026-12-12-compute: full-volume figures with honest stress-test conditions | 2026-12-12-compute-b: redacted real-invoice sample link | 2026-12-12-compute-c: IANA status Provisional only | 2026-12-12-compute-d: Google site-verification meta | 2026-12-12-compute-e: nav parity (VERIFY) | 2026-12-14a: brief Public record three rows (verification kit repo + installers; Paraphern fixture replay with tamper controls; OVO field comparison issue #2) | 2026-12-15-compute-wide-narrative: platform claim widened | 2026-12-15-subdomain-home: canonical home = compute.aicent.com/ | 2026-12-15-by-application-explicit | sealkit v2.1: azuli lab links merged-address wave 2026-12-16 | sealkit v2.1: Aicent Compute 03-alignment presentation wave 2026-12-17 (site-freeze, organ exempt by design) | sealkit v2.1: Aicent Compute intent-addressing + signed-claim presentation wave 2026-12-17b (site-freeze, organ exempt by design) | 2026-12-17a: brief status refresh (17 Dec, iqa-mcp 1.0.3) + Intent addressing row + one Public record entry (two live receipts). Completed verifiable artifacts only. | sealkit v2.1: Aicent Compute partners-nav + footer brand colors 2026-12-18 (site-freeze, organ exempt by design) | sealkit v2.1: Aicent Compute reference-floor narrative restructure + CFO invoice wording 2026-12-19 (site-freeze, organ exempt by design) | sealkit v2.1: Aicent Compute inline verification links 2026-12-19b (site-freeze, organ exempt by design) | 2026-12-20a: brief Status date 12-20, I-D row -04 (54 pp) with -03 historical, Public record -04 posting row | 2026-12-20: draft-04 sealed archive (txt record + tarball, three official renderings as served by ietf.org) | 2026-12-20a: whitepaper evidence row -04 (54 pp, 2026-12-20) | 2026-12-20a: iqa-URI footer title -04 | 2026-12-20a: rttp-URI footer title -04 | 2026-12-20b: iqa-URI citable title -04 | 2026-12-20c: iqa-URI draft-04 alignment | 2026-12-20c: rttp-URI draft-04 alignment | 2026-12-20b: whitepaper v1.0 draft-04 + commercial chapters | 2026-12-20c: whitepaper dark theme | 2026-12-20c: compute home draft-04 alignment | 2026-12-21a: brief Reviewer brief + Public record carbon-metering landing (two editions, scoped key delegation) | sealkit v2.1: azuli.com v:3 five-step paired + hero motto + cyan 2026-12-24 (site-freeze, organ exempt by design) | sealkit v2.1: azuli.com footer seal date alignment to 2026-12-25 (site-freeze, organ exempt by design, body P unchanged) | sealkit v2.1: whitepaper navbar v5 tighten 2026-12-25 (site-freeze, organ exempt by design) | sealkit v2.1: whitepaper main 1400px wide 2026-12-25b (site-freeze, organ exempt by design) | sealkit v2.1: brief 20261226d (ZCMK reviewer brief + Public record top row; site-freeze, organ exempt by design) | sealkit v2.1: brief 20261226e (PR #303 missing-context alignment + third-party -04 citation, auto-derived status date; site-freeze, organ exempt by design) | sealkit v2.1: itsun 20261226a (recast homepage + synthetic telemetry declaration; site-freeze, organ exempt by design) | sealkit v2.1: command 20261226a (recast homepage + synthetic intent declaration; site-freeze, organ exempt by design) | sealkit v2.1: brief 20261227a (COMMAND + ITSUN live landings, Reviewer brief + Public record, auto-derived 27 Dec 2026; site-freeze, organ exempt by design) | sealkit v2.1: footer+wide 2026-12-27 brief (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 whitepaper (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 brief (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 whitepaper (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 brief (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 whitepaper (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: rttp-home first site-freeze seal (seal bar above footer) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: rttp-home first site-freeze seal (seal bar above footer) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: footer+wide 2026-12-27 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: QA section draft-04 alignment 2026-12-28 iqa-home (seal bar above footer; site-freeze) | sealkit v2.1: QA section draft-04 alignment 2026-12-28 rttp-home (seal bar above footer; site-freeze) | sealkit v2.1: QA section draft-04 alignment 2026-12-28 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: QA citation fix 2026-12-28 iqa-home (seal bar above footer; site-freeze) | sealkit v2.1: full draft-04 alignment of [RTTP-SPEC] rttp.com/URI + Router Console rebuild 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: full draft-04 alignment of [RTTP-SPEC] rttp.com/URI + Router Console rebuild 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: strict full draft-04 alignment of [IQA-SPEC] iqa.org/URI 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: strict draft-04 reread alignment of whitepaper v1.0 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: whitepaper v1.1 Option A LIVE scenario evidence + strict draft-04 alignment 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: 18-block report IQA seal + Mode A correction + append-only technical credit 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: Public record 2026-12-28 technical-credit entry aligned with 18-block report (seal bar above footer; site-freeze) | sealkit v2.1: Public record 2026-12-28 technical-credit entry aligned with 18-block report (seal bar above footer; site-freeze) | sealkit v2.1: Public record three milestone entries 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: 1.4.0 release wave 1/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 2/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 3/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 4/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 5/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 6/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: Public record technical-neutrality attribution sentence 2026-12-29 (seal bar above footer; site-freeze) | R43 IANA status wording cleanup 01/17 Aicent-net/index.html (site-freeze) | R43 IANA status wording cleanup 02/17 Aicent/command/index.html (site-freeze) | R43 IANA status wording cleanup 03/17 Aicent/index.html (site-freeze) | R43 IANA status wording cleanup 04/17 BEWHO/index.html (site-freeze) | R43 IANA status wording cleanup 05/17 Dioon/index.html (site-freeze) | R43 IANA status wording cleanup 06/17 GTIOT/index.html (site-freeze) | R43 IANA status wording cleanup 07/17 IQA.ORG/brief/index.html (site-freeze) | R43 IANA status wording cleanup 08/17 IQA.ORG/vocabulary/attribution/index.html (site-freeze) | R43 IANA status wording cleanup 09/17 IQA.ORG/vocabulary/index.html (site-freeze) | R43 IANA status wording cleanup 10/17 ITSUN/index.html (site-freeze) | R43 IANA status wording cleanup 11/17 Moloon/index.html (site-freeze) | R43 IANA status wording cleanup 12/17 Picsi/index.html (site-freeze) | R43 IANA status wording cleanup 13/17 RTTP/URI/index.html (site-freeze) | R43 IANA status wording cleanup 14/17 RTTP/index.html (site-freeze) | R43 IANA status wording cleanup 15/17 SASCAR/index.html (site-freeze) | R43 IANA status wording cleanup 16/17 epoekie/index.html (site-freeze) | MCP 1.0.4 sync 01/02 IQA.ORG/brief/index.html (site-freeze) | MCP 1.0.4 sync 02/02 mcp.iqa.org/index.html (site-freeze) | MCP 1.0.4 append-only restoration 03/03 IQA.ORG/brief/index.html (site-freeze) | MCP 1.0.4 brief update (local draft, NOT executed) | MCP 1.0.4 full alignment 1230 mcp.iqa.org/index.html (site-freeze) | R43 IANA residual fix iqa.org/URI/ (site-freeze) | R43 IANA exact wording https://rpki.com/ (site-freeze) | R43 IANA exact wording https://cmtn.com/ (site-freeze) | mcp.iqa.org wide hero + unified navbar/footer reseal 2026-12-30 | mcp.iqa.org absolute navbar/footer link repair reseal 2026-12-30 | dual-pillar navbar seal 2026-12-30 https://iqa.org/demo/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/conformance/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/scenarios/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/landings/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/MCP/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/domains/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/challenge/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/docs/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/downloads/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/attestations/ | dual-pillar navbar seal 2026-12-30 https://rttp.com/challenge/ | dual-pillar navbar seal 2026-12-30 https://rttp.com/AICENT-002/ | dual-pillar navbar seal 2026-12-30 https://rttp.com/README/ | dual-pillar navbar seal 2026-12-30 https://rttp.com/open/ | dual-pillar navbar seal 2026-12-31 (Beijing time) https://rttp.com/record/ | dual-pillar navbar seal 2026-12-31 (Beijing time) https://rttp.com/verify/ | dual-pillar navbar seal 2026-12-31 (Beijing time) https://rttp.com/naming/",
  "v": 1
 }
