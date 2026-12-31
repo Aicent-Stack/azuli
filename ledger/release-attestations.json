@@ -15184,9 +15184,789 @@
    "tarball_size": 11151,
    "url": "https://iqa.org/seal/rttp_downloads-site-20270101bjdatefix38rttp_downloads.tar.gz",
    "version": "2027-01-01-footer-auto-year-rttp_downloads-beijing-sealdate-fix"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "040126b215ebda8b",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://c351f3c3aa0f64b1986a49cf9bd87afa.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "eca8fdad2568cb9ab004da6ce931f44d4ac0eee045dd2fd987a19272366cf32a67e5b39971c3638dc9bc39568a4253500381466dcc84c472b20aec2ac804930a",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "iqa_demo-site-20270101bjreseal13iqa_demo.tar.gz",
+   "package": "site/iqa_demo",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://c351f3c3.site.iqa",
+   "sha256": "c351f3c3aa0f64b1986a49cf9bd87afa02dee5f4717136e63683d05fc6b876aa",
+   "size": 39993,
+   "supersedes": "2027-01-01-footer-auto-year-iqa_demo-beijing-sealdate-fix",
+   "tarball_sha256": "252268c57a1cdcfe3354c6c94c94ccc90e41f9abad3cddcad30a150612e89459",
+   "tarball_size": 12230,
+   "url": "https://iqa.org/seal/iqa_demo-site-20270101bjreseal13iqa_demo.tar.gz",
+   "version": "2027-01-01-footer-auto-year-iqa_demo-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "65737d9f69088b15",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://20e3b836511f86e7ab42337ee8441617.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d4d05cddb3857db6536a8de42dd2962f8b31f4d4dd28fc4317df946f890a78c2a53334158f036384337e5ed905bf8cf1e33821af6800ccf0ab05a8feae233608",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "iqa_docs-site-20270101bjreseal14iqa_docs.tar.gz",
+   "package": "site/iqa_docs",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://20e3b836.site.iqa",
+   "sha256": "20e3b836511f86e7ab42337ee8441617a59fbf535e75d1530321bfe6b235f8f8",
+   "size": 49936,
+   "supersedes": "2027-01-01-footer-auto-year-iqa_docs-beijing-sealdate-fix",
+   "tarball_sha256": "3f6c6211ea3559fce0379b0bf945da484c856609d3d3655c683245524fcffaa7",
+   "tarball_size": 14586,
+   "url": "https://iqa.org/seal/iqa_docs-site-20270101bjreseal14iqa_docs.tar.gz",
+   "version": "2027-01-01-footer-auto-year-iqa_docs-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "b886c2391320fa19",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://bf0abed2565f96ab58c18ec54734f06b.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "6e08b3a928db018db2132d781f0d2440340e5b1aa93efb51a520a5a2a6e0ab7f9edc62b1231c35922e4bb43e18d78178e2141ca8606fec1be0c79c6839137708",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "iqa_domains-site-20270101bjreseal15iqa_domains.tar.gz",
+   "package": "site/iqa_domains",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://bf0abed2.site.iqa",
+   "sha256": "bf0abed2565f96ab58c18ec54734f06b662b87c12997af98542c813b38062c71",
+   "size": 31117,
+   "supersedes": "2027-01-01-footer-auto-year-iqa_domains-beijing-sealdate-fix",
+   "tarball_sha256": "b6cc904547602abdd07c6afb6bbb2bb2da75aea60fe4501e7c956af85bce088e",
+   "tarball_size": 9569,
+   "url": "https://iqa.org/seal/iqa_domains-site-20270101bjreseal15iqa_domains.tar.gz",
+   "version": "2027-01-01-footer-auto-year-iqa_domains-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "14aa1cbf8c4da0e4",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://4f4427effa050ca721aa12d9040db592.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "8598761504bd24cfcac3907d163da1e22dab2b267856391cd6eba7d02785c6a93d1fcb7bc14fe794760ebb5f2087b3634d91f00256f6e9e347343d32f5711e08",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "iqa_downloads-site-20270101bjreseal16iqa_downloads.tar.gz",
+   "package": "site/iqa_downloads",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://4f4427ef.site.iqa",
+   "sha256": "4f4427effa050ca721aa12d9040db5922ed4a3af7fccb69824273f64bf10e00f",
+   "size": 37001,
+   "supersedes": "2027-01-01-footer-auto-year-iqa_downloads-beijing-sealdate-fix",
+   "tarball_sha256": "d3732c788426ba0697056fa6b6fcf55c8aa32ecb014a88cd4d3c105f99c777b9",
+   "tarball_size": 11255,
+   "url": "https://iqa.org/seal/iqa_downloads-site-20270101bjreseal16iqa_downloads.tar.gz",
+   "version": "2027-01-01-footer-auto-year-iqa_downloads-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "b49cd9c9804c3db7",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://94a52d2a940a0c3fbd3ec7cac47bcf88.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "a25ea3c3be955053cf8df66d00ffae75f35c82ba9023e86d135ce886c480d9a97c2b02f90129eb8b5e62759b85bd858665beb557e083d84ff68a0af3c8eae50c",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "iqa_factsheet-site-20270101bjreseal17iqa_factsheet.tar.gz",
+   "package": "site/iqa_factsheet",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://94a52d2a.site.iqa",
+   "sha256": "94a52d2a940a0c3fbd3ec7cac47bcf88f09643a0d89f35f56a52a60812d6db73",
+   "size": 43420,
+   "supersedes": "2027-01-01-footer-auto-year-iqa_factsheet-beijing-sealdate-fix",
+   "tarball_sha256": "927c76ee9e0508a59df36e4f57c8f6ac6d5efa67e15bdb8c0e1a0e91ae87fbac",
+   "tarball_size": 12576,
+   "url": "https://iqa.org/seal/iqa_factsheet-site-20270101bjreseal17iqa_factsheet.tar.gz",
+   "version": "2027-01-01-footer-auto-year-iqa_factsheet-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "94a01e16b8a2457a",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://c750eb50297eeced3a69ff62b149866e.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "a9c634e4002924a9f258004eed59e75dae5ae096ec701db8b2ae687fca55b0d0302a7998186a3ed36eb02b98211fe50db68732b1dfb1515e7c47ccf15ec2b90b",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "iqa_home-site-20270101bjreseal18iqa_home.tar.gz",
+   "package": "site/iqa_home",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://c750eb50.site.iqa",
+   "sha256": "c750eb50297eeced3a69ff62b149866e2d326efa782a6045afc2244b1035952c",
+   "size": 54175,
+   "supersedes": "2027-01-01-footer-auto-year-iqa_home-beijing-sealdate-fix",
+   "tarball_sha256": "b940282979c70c134ec445c563c59e04d8e88a832f59a516ad16cf2bf83961ff",
+   "tarball_size": 14640,
+   "url": "https://iqa.org/seal/iqa_home-site-20270101bjreseal18iqa_home.tar.gz",
+   "version": "2027-01-01-footer-auto-year-iqa_home-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "263683f50dd655e6",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://a1ee619faff4fdb6b9669b222b245937.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "224228968cc7379a500098b8de01bfa25ae53f55b4cc60396d51a27daada385b1d87d987f38d817a3a16836e34aac0a6fc986d2876c3fce3d7fa3972dc93ea06",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "iqa_landings-site-20270101bjreseal19iqa_landings.tar.gz",
+   "package": "site/iqa_landings",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://a1ee619f.site.iqa",
+   "sha256": "a1ee619faff4fdb6b9669b222b245937be4ba4a24c4fd12ced7021d9fc6c4cdd",
+   "size": 37796,
+   "supersedes": "2027-01-01-footer-auto-year-iqa_landings-beijing-sealdate-fix",
+   "tarball_sha256": "3bc03569fd954e8fdc86c97fca2175f36fa476d85969a927331a3105a4af65b1",
+   "tarball_size": 10697,
+   "url": "https://iqa.org/seal/iqa_landings-site-20270101bjreseal19iqa_landings.tar.gz",
+   "version": "2027-01-01-footer-auto-year-iqa_landings-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "73331634b9932485",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://6af6f9b2e31b0c1e0115761f65562216.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "e9b5ef1acd94be41ca5c429a38bd07f4e45a22eed2b22ae60b49fb1cdd271706d8809c99a005465c75cc868efc98fc84bcc24c1919d1832dd6f578e834d1ea0e",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "iqa_scenarios-site-20270101bjreseal20iqa_scenarios.tar.gz",
+   "package": "site/iqa_scenarios",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://6af6f9b2.site.iqa",
+   "sha256": "6af6f9b2e31b0c1e0115761f655622168d545ac3fc8b094bcbad3fff4fd6b574",
+   "size": 31747,
+   "supersedes": "2027-01-01-footer-auto-year-iqa_scenarios-beijing-sealdate-fix",
+   "tarball_sha256": "dda7d7340884dcb698611f75c048dd2eff658d51a9e60b2b679f33cbab146cdc",
+   "tarball_size": 9782,
+   "url": "https://iqa.org/seal/iqa_scenarios-site-20270101bjreseal20iqa_scenarios.tar.gz",
+   "version": "2027-01-01-footer-auto-year-iqa_scenarios-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "2802c4636f8858ac",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://9a6a668549bc9e16e4ec713770bbffc9.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "1ab95ae709c3d5994bd28c90f11bf38f4d0b016948ae8e955327c043f0753f4b6670dfb19e0821c189c25a8add83d8e6ad3ed5b99905af9b6aeb090d2cb7250a",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "iqa_vocabulary_attribution-site-20270101bjreseal21iqa_vocabulary_attribution.tar.gz",
+   "package": "site/iqa_vocabulary_attribution",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://9a6a6685.site.iqa",
+   "sha256": "9a6a668549bc9e16e4ec713770bbffc9c13786bc313e05175164e3cbdd31f347",
+   "size": 41034,
+   "supersedes": "2027-01-01-footer-auto-year-iqa_vocabulary_attribution-beijing-sealdate-fix",
+   "tarball_sha256": "74fa6202d54adaa5e672862649440d28a9c0908fde6fcc7a29c50932a5bb7e56",
+   "tarball_size": 10972,
+   "url": "https://iqa.org/seal/iqa_vocabulary_attribution-site-20270101bjreseal21iqa_vocabulary_attribution.tar.gz",
+   "version": "2027-01-01-footer-auto-year-iqa_vocabulary_attribution-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "ce1b2eb9d5688f59",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://4f6150cb913fa458d8c4636a9d7b766a.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "c0c3e3d52003aeb7429fbd3b0772b69bb41b0127cb6f5c7ee5f423d7bf114416744864d125c7b5168d28fcbd6ff0eebda3f15b92590ccdabada33abcbecc990b",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "iqa_vocabulary-site-20270101bjreseal22iqa_vocabulary.tar.gz",
+   "package": "site/iqa_vocabulary",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://4f6150cb.site.iqa",
+   "sha256": "4f6150cb913fa458d8c4636a9d7b766a17dc51db159b43c6aa3cbe557fa36b22",
+   "size": 40883,
+   "supersedes": "2027-01-01-footer-auto-year-iqa_vocabulary-beijing-sealdate-fix",
+   "tarball_sha256": "7162b0c7b6e6472817bd47967f04888a86cf94ad7ba213f33c60468b515f1b56",
+   "tarball_size": 10882,
+   "url": "https://iqa.org/seal/iqa_vocabulary-site-20270101bjreseal22iqa_vocabulary.tar.gz",
+   "version": "2027-01-01-footer-auto-year-iqa_vocabulary-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "3cb8fe49b7b9d97a",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://1535a2e5938164bc54ed7bb4c43b8da9.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "4aaca4dfe99ac559a22c389c6e634df402016e815bac3c03270eae4685a74565f6ca64714d2bfe60bb046cdfe5525771dbf7ba0f6fb12b2b3379036674e82405",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "iqa_whitepaper-site-20270101bjreseal23iqa_whitepaper.tar.gz",
+   "package": "site/iqa_whitepaper",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://1535a2e5.site.iqa",
+   "sha256": "1535a2e5938164bc54ed7bb4c43b8da91677a54b9eed629201e5a387aa7ebf44",
+   "size": 125602,
+   "supersedes": "2027-01-01-footer-auto-year-iqa_whitepaper-beijing-sealdate-fix",
+   "tarball_sha256": "ed6a621abaad799dfe2a4178444e4ecf86044b211ba65e2c601a2fea0ab2b39a",
+   "tarball_size": 41740,
+   "url": "https://iqa.org/seal/iqa_whitepaper-site-20270101bjreseal23iqa_whitepaper.tar.gz",
+   "version": "2027-01-01-footer-auto-year-iqa_whitepaper-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "00bb7f7fcc16f477",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://5a36c76ec3bfa2354a1fcbc3ac16e8fe.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "5d2108f224b60a671c285483fca9988e51654d080298068d7e6a4f5fd36342bafadd70671043fca84a4dbad8106533f6877bcde7b911bc758c9e6ee7623e590b",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "moloon-site-20270101bjreseal24moloon.tar.gz",
+   "package": "site/moloon",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://5a36c76e.site.iqa",
+   "sha256": "5a36c76ec3bfa2354a1fcbc3ac16e8fe8d3d0c019c0a1f2b049645b2adc765b0",
+   "size": 37906,
+   "supersedes": "2027-01-01-footer-auto-year-moloon-beijing-sealdate-fix",
+   "tarball_sha256": "4d0fa7160e32a10292b0bdf245caaf0bc59dbe21ea985d0e2f97aa2d15976253",
+   "tarball_size": 10764,
+   "url": "https://iqa.org/seal/moloon-site-20270101bjreseal24moloon.tar.gz",
+   "version": "2027-01-01-footer-auto-year-moloon-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "edcf2565c279780b",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://01bfe27e0bc6e8b7b1b49e46a406b2e9.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "810338670a100a958636fc65d161f995de97a4b22cb9b060eb33cedb8e21f00d6ed73fbb11b44c5880eec6e0cb88eebf0fc0b36f011999c23282fec45864c301",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "picsi_home-site-20270101bjreseal25picsi_home.tar.gz",
+   "package": "site/picsi_home",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://01bfe27e.site.iqa",
+   "sha256": "01bfe27e0bc6e8b7b1b49e46a406b2e9b8d73327a4597fda16c0988dc32547b5",
+   "size": 37904,
+   "supersedes": "2027-01-01-footer-auto-year-picsi_home-beijing-sealdate-fix",
+   "tarball_sha256": "d5c13530ad686c68db691992a40721373dae39953c8d845ea7308a7dc2f9094a",
+   "tarball_size": 10743,
+   "url": "https://iqa.org/seal/picsi_home-site-20270101bjreseal25picsi_home.tar.gz",
+   "version": "2027-01-01-footer-auto-year-picsi_home-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "1611d4c909a5ab89",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://b562634c76332d2fa5f643374f5c9959.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "de3247eb49245531487bbd66b90a61ddacbdc8e4be5c3d169ceeff257cc8dc322b080f79f530d325e0664732952a7d1e69422675ce7929626264d1536c57130a",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "rttp_AICENT-002-site-20270101bjreseal26rttp_AICENT-002.tar.gz",
+   "package": "site/rttp_AICENT-002",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://b562634c.site.iqa",
+   "sha256": "b562634c76332d2fa5f643374f5c99598168313c3ed2afd300f341204908c30e",
+   "size": 75894,
+   "supersedes": "2027-01-01-footer-auto-year-rttp_AICENT-002-beijing-sealdate-fix",
+   "tarball_sha256": "fffdf4a21342e09eb1ae8a36866127af0ffb8f9dff486e8a8dcb7744b1251f08",
+   "tarball_size": 23580,
+   "url": "https://iqa.org/seal/rttp_AICENT-002-site-20270101bjreseal26rttp_AICENT-002.tar.gz",
+   "version": "2027-01-01-footer-auto-year-rttp_AICENT-002-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "cbc76a0e8b28b0b8",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://48e7fb30eae7c08e2d351d78774bc5be.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "37ba49eef2fcc19ce365d20b195dc0eb253e6d9f0b90e09993058a08309bdc91fec45dd2ee82a904ef437b7850b65b1eb92e5f97110924f4362efe052d80fa05",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "rttp_README-site-20270101bjreseal27rttp_README.tar.gz",
+   "package": "site/rttp_README",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://48e7fb30.site.iqa",
+   "sha256": "48e7fb30eae7c08e2d351d78774bc5be6ebb9b3a3731d10e245670cb576ac406",
+   "size": 78685,
+   "supersedes": "2027-01-01-footer-auto-year-rttp_README-beijing-sealdate-fix",
+   "tarball_sha256": "39805ccd18ca83e5a0e6288544934fa0849dc21fb3c62ef7d0bfc75db686e45f",
+   "tarball_size": 16609,
+   "url": "https://iqa.org/seal/rttp_README-site-20270101bjreseal27rttp_README.tar.gz",
+   "version": "2027-01-01-footer-auto-year-rttp_README-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "3484f3ae879e0587",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://0dd28a8c439e2a15dfd986b4746af390.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "9aa1d59a1280f2345e3ddabc0f334fcf3129f115db35702536abae62439218c48877c320e610231ada7e6b564b56907d58fbbb1bc401905280fc6340ab1ad40d",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "rttp_URI-site-20270101bjreseal28rttp_URI.tar.gz",
+   "package": "site/rttp_URI",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://0dd28a8c.site.iqa",
+   "sha256": "0dd28a8c439e2a15dfd986b4746af3903d76ac7ef6324735cd6ec7d9029cb0d3",
+   "size": 69386,
+   "supersedes": "2027-01-01-footer-auto-year-rttp_URI-beijing-sealdate-fix",
+   "tarball_sha256": "77dde09f4ca9b7ea6fc40afc980b98a47cb6e7122aee0199a474bb44a246009a",
+   "tarball_size": 18232,
+   "url": "https://iqa.org/seal/rttp_URI-site-20270101bjreseal28rttp_URI.tar.gz",
+   "version": "2027-01-01-footer-auto-year-rttp_URI-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "e0cfeeb43bcac697",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://a5828b4d88e09f4882710e84498b2c1b.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "7eebd42a09ecc5a39c682c3cea6c5f37c0b72607bf2ad281aa054102cc6eac27f0adaf1d6fb5656843c2dd16092646325be388adf94a11206ca7710bd64e2008",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "rttp_challenge-site-20270101bjreseal29rttp_challenge.tar.gz",
+   "package": "site/rttp_challenge",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://a5828b4d.site.iqa",
+   "sha256": "a5828b4d88e09f4882710e84498b2c1b1338aba91ec130bb788a6a38fe4c6d31",
+   "size": 15372,
+   "supersedes": "2027-01-01-footer-auto-year-rttp_challenge-beijing-sealdate-fix",
+   "tarball_sha256": "7b55e7faa6f9b03c2db31d4a8243ed83d9a3abcc2f3aa36813d7610565be62c6",
+   "tarball_size": 5137,
+   "url": "https://iqa.org/seal/rttp_challenge-site-20270101bjreseal29rttp_challenge.tar.gz",
+   "version": "2027-01-01-footer-auto-year-rttp_challenge-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "c018454518ecdfc2",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://753de626ce8039d7211711c0a33c2df1.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "ef7345bc333dc6f3ac72056aecb70c43b3abfef8c6ae0bc2b674f40258f0c7143ec5d6b67ac59aa6f852908d66fb4fd61ed6f494f6115af7f9ddfddbbb1bd50a",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "rttp_home-site-20270101bjreseal30rttp_home.tar.gz",
+   "package": "site/rttp_home",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://753de626.site.iqa",
+   "sha256": "753de626ce8039d7211711c0a33c2df1c32f6ec5bda164123fbe9d6aa4d1ec97",
+   "size": 60538,
+   "supersedes": "2027-01-01-footer-auto-year-rttp_home-beijing-sealdate-fix",
+   "tarball_sha256": "a925918a62da13000e0aa4e610df8e6ce9d11309427c4b78049ea35036868fd7",
+   "tarball_size": 15213,
+   "url": "https://iqa.org/seal/rttp_home-site-20270101bjreseal30rttp_home.tar.gz",
+   "version": "2027-01-01-footer-auto-year-rttp_home-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "50ad50fc2496547c",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://271c2bd9eb66ad6006e6984cbbe824f9.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "559605d352c1b42cfcc88883e6e2e56f9122284c8bb3f6aad36c0eeb4a36993c47653466130c47478b4d3ae753c343f4865b05b9d0da95ca90df2532dfcd9f00",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "rttp_naming-site-20270101bjreseal31rttp_naming.tar.gz",
+   "package": "site/rttp_naming",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://271c2bd9.site.iqa",
+   "sha256": "271c2bd9eb66ad6006e6984cbbe824f9816eb7945d1341ab6e44bfba57b68d2f",
+   "size": 37425,
+   "supersedes": "2027-01-01-footer-auto-year-rttp_naming-beijing-sealdate-fix",
+   "tarball_sha256": "2c77a19752b1923327d799b8e545447cae63e3efbad8522c3b708937b0a06b23",
+   "tarball_size": 10734,
+   "url": "https://iqa.org/seal/rttp_naming-site-20270101bjreseal31rttp_naming.tar.gz",
+   "version": "2027-01-01-footer-auto-year-rttp_naming-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "44570e4b9426bc16",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://5c3bab5720cf41926d0016cbe00afe75.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "f7baff42cbe51e8c371d10241ab6d4c103e7c4fc775a24b307a8b6ae66c84eadd3d3d6bc4bd7161303c49917c93991dfbf21b685664a043131b99a0e99b6260f",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "rttp_open-site-20270101bjreseal32rttp_open.tar.gz",
+   "package": "site/rttp_open",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://5c3bab57.site.iqa",
+   "sha256": "5c3bab5720cf41926d0016cbe00afe75f9fdba6c1dff1b2e8001ff44e5475a3e",
+   "size": 44393,
+   "supersedes": "2027-01-01-footer-auto-year-rttp_open-beijing-sealdate-fix",
+   "tarball_sha256": "b96b467d300455efe7e37448d6cf3c76bdbe4c9b906cc9edb0ca3014c3c63c0d",
+   "tarball_size": 13213,
+   "url": "https://iqa.org/seal/rttp_open-site-20270101bjreseal32rttp_open.tar.gz",
+   "version": "2027-01-01-footer-auto-year-rttp_open-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "a0c52d1e205fa71c",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://532bbecfe9439281bb583bfd96321846.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "af3971e891d34c7ce31c978f4d4fbfbdf42670f4c0262aa310b9cca57606028224712bd0e95046a148aedf811dd7b15d7d4f0b1d34d8f9c17ce821751ac0ff08",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "rttp_record-site-20270101bjreseal33rttp_record.tar.gz",
+   "package": "site/rttp_record",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://532bbecf.site.iqa",
+   "sha256": "532bbecfe9439281bb583bfd96321846d9150a1ed602fb5b32ab396157c97de9",
+   "size": 43026,
+   "supersedes": "2027-01-01-footer-auto-year-rttp_record-beijing-sealdate-fix",
+   "tarball_sha256": "96766e322c05863a70a1729a05a964f1fa4012c29e8c94ab33cbf380ac632c6c",
+   "tarball_size": 12069,
+   "url": "https://iqa.org/seal/rttp_record-site-20270101bjreseal33rttp_record.tar.gz",
+   "version": "2027-01-01-footer-auto-year-rttp_record-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "7d316e23f2d8e6c9",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://2c64c1f634f0e6041d0d0cf2ac8b66c2.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "bc9a7433a28cdc6fc1e90a15440b0615195c263185fe5f57b9b3a1fc78f77614cacd5c4285daa7dc7ca200633d6daeb2b33ffad7bb4fb30d00240cbb8f299204",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "rttp_verify-site-20270101bjreseal34rttp_verify.tar.gz",
+   "package": "site/rttp_verify",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://2c64c1f6.site.iqa",
+   "sha256": "2c64c1f634f0e6041d0d0cf2ac8b66c2785fe91798c69b297dda9f2798831b04",
+   "size": 43579,
+   "supersedes": "2027-01-01-footer-auto-year-rttp_verify-beijing-sealdate-fix",
+   "tarball_sha256": "a807d5188ea5eb480c5523fe31c31e74a37e84442bc718b650ffaf885bd6cff0",
+   "tarball_size": 12542,
+   "url": "https://iqa.org/seal/rttp_verify-site-20270101bjreseal34rttp_verify.tar.gz",
+   "version": "2027-01-01-footer-auto-year-rttp_verify-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "5d8fcfaa02f6604e",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://e4f85cfe4ac61a5ed90286c0dc99e70e.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "e8cc0cb94daf3d0369f893eecbd5b80b274d7390c7216f317ea34ddb5a5b933f955d9d29035e8e7d86aea841d47a6e1bb5aef6722f3be3a1263a517a7820220c",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "sascar-site-20270101bjreseal35sascar.tar.gz",
+   "package": "site/sascar",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://e4f85cfe.site.iqa",
+   "sha256": "e4f85cfe4ac61a5ed90286c0dc99e70e2a9a3fb4ed1ce6b6cd373d2add63f5f7",
+   "size": 37699,
+   "supersedes": "2027-01-01-footer-auto-year-sascar-beijing-sealdate-fix",
+   "tarball_sha256": "7bbde6feeafea43e6e75bd5e5c3f5e5d492f0058b2328bbd7a591f5ed48a9667",
+   "tarball_size": 10685,
+   "url": "https://iqa.org/seal/sascar-site-20270101bjreseal35sascar.tar.gz",
+   "version": "2027-01-01-footer-auto-year-sascar-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "1690e2a4bcc394dd",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://f76f6dfc7ea9c3c5ab137ef030388fb4.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "61c880b2e918373d0974ba540fa06fd28d067c0888737e1eba40002130242eb8ae0dca0a33212f07974f8e39c4ef11ad2dd6eda521d7dedcaafa530cc3cf040d",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "epoekie-site-20270101bjreseal36epoekie.tar.gz",
+   "package": "site/epoekie",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://f76f6dfc.site.iqa",
+   "sha256": "f76f6dfc7ea9c3c5ab137ef030388fb49ee0d83ae57e4587dd22665089b171e9",
+   "size": 36005,
+   "supersedes": "2027-01-01-footer-auto-year-epoekie-beijing-sealdate-fix",
+   "tarball_sha256": "12d86f692a784e0fcff16d44c9d5b379da90888160b416dabea6128ff3e44b06",
+   "tarball_size": 10418,
+   "url": "https://iqa.org/seal/epoekie-site-20270101bjreseal36epoekie.tar.gz",
+   "version": "2027-01-01-footer-auto-year-epoekie-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "d05b2ef82c9e1774",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://ee3520b4c1cc286c54d84650f1b58c73.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "f671fd2573dc3412d89febb07e508ab7e482dbd4e8b41b0907891ca6451550abc9d0efef28bec9eec95a89bd21d9cc992e026a288a62d91ed41c6801c0dac500",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "mcp_iqa_org-site-20270101bjreseal37mcp_iqa_org.tar.gz",
+   "package": "site/mcp_iqa_org",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://ee3520b4.site.iqa",
+   "sha256": "ee3520b4c1cc286c54d84650f1b58c735e8cc77a77410c2580494bad8a38203e",
+   "size": 30361,
+   "supersedes": "2027-01-01-footer-auto-year-mcp_iqa_org-beijing-sealdate-fix",
+   "tarball_sha256": "c35181d0a933718e7ad7c910a9121d2ba570acb689854df146f1a08754e5ed35",
+   "tarball_size": 9357,
+   "url": "https://iqa.org/seal/mcp_iqa_org-site-20270101bjreseal37mcp_iqa_org.tar.gz",
+   "version": "2027-01-01-footer-auto-year-mcp_iqa_org-beijing-time-reseal"
+  },
+  {
+   "artifact_kind": "site-freeze",
+   "envelope": {
+    "aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
+    "alg": "ed25519",
+    "nonce": "b129859eb4d683fa",
+    "payload": {
+     "organ": "forge",
+     "standing": "radiant",
+     "subject_uri": "iqa://8a8246a78f2006fdfeb26e74d0baf0bf.forge.iqa"
+    },
+    "pub": "59e20c39c50c6d2de9008873bf89107cc506c46c439618835ee291005df99302",
+    "sig": "d42af16879b0e66cb1204a98a778014279425bf3469d9bc6d36bb5695a8a299d64958fa1a08bbc0f11fb2c48b9ef005dd14bde9242fb714c675a9bdf7f907b0c",
+    "ts": 1798741581,
+    "v": 1
+   },
+   "filename": "rttp_downloads-site-20270101bjreseal38rttp_downloads.tar.gz",
+   "package": "site/rttp_downloads",
+   "page_sha256_note": "sha256 of index.html with the SEAL display block excluded (hard gate)",
+   "registry": "iqa.org",
+   "reseal_reason": "R45 Beijing-time re-attestation 2027-01-01 02:26:21 CST: fresh organ envelope so the ledger Sealed column shows the actual re-seal time; SEAL display date remains 2027-01-01, artifact link updated to this tarball, page body sha256 P unchanged",
+   "rttp_address": "rttp://8a8246a7.site.iqa",
+   "sha256": "8a8246a78f2006fdfeb26e74d0baf0bfda400641ee24a732ee11570312d981fc",
+   "size": 36712,
+   "supersedes": "2027-01-01-footer-auto-year-rttp_downloads-beijing-sealdate-fix",
+   "tarball_sha256": "b7d8254102c903dfd9a94cfd58bdd905f544385060eb6b4c0b36ef65a3f3a0e7",
+   "tarball_size": 11150,
+   "url": "https://iqa.org/seal/rttp_downloads-site-20270101bjreseal38rttp_downloads.tar.gz",
+   "version": "2027-01-01-footer-auto-year-rttp_downloads-beijing-time-reseal"
   }
  ],
  "organ_aid": "ba92fadd46a51caf25633e0f315c4ad10103b879d7397397362f89dc33817153",
- "tool": "dogfood slice 4 + iqa-mcp 0.1.0 wave + conformance archive wave (rev c supersedes rev b: exit-status fix + executed oracle-inputs guard, report numbers unchanged; rev b supersedes rev a; 2026-10-26-rev3 is the revision-3 cut: one runner, two revisions, two recorded outputs) | 2026-10-29 site-freeze wave: epoekie.com (back-seal) + aicent.com (first seal), myth pages frozen; page digest excludes the seal display block; tarball = full deployment unit | 2026-10-29 site-freeze wave: epoekie.com (back-seal) + aicent.com (first seal), myth pages frozen; page digest excludes the seal display block; tarball = full deployment unit | 2026-10-30 site-freeze wave 2: 12 myth recast sites (rpki zcmk gtiot aicent-net bewho cmtn sascar itsun moloon dioon picsi maxcap) frozen on go-live; page digest excludes the seal display block; tarball = deployment unit (index.html + fonts.css + fonts/) | 2026-10-30 myth reseal wave: 7 registered-trademark sites (gtiot itsun sascar picsi maxcap bewho epoekie) re-sealed after applying (R) marking to all visible brand mentions; prior seals retained as history (append-only) | 2026-10-30 site-freeze: iqa.org/brief first seal (3 timeline entries + classification alignment + date roll); page digest excludes the seal display block; sealline v2: both scheme addresses resolve via rttp.com/open/ and iqa.org/open/; tarball = index.html only | 2026-10-31 brief reseal: October-summary entry pinned atop the public record (wall post 0124 + companion 0125 + blog EN/ZH) and first-screen date rolled to 31 October; supersedes 2026-10-30-brief-seal; prior record and tarball remain online (append-only) | 2026-11-01 ISE wave: draft -02 sealed (txt, 40 pages, 97594B) + sealed archive tarball of the three official renderings (100216B) + iqa.org/brief reseal (I-D row rolled to -02, public record entry 2026-11-01, dates rolled to 1 November); supersedes 2026-10-31-brief-reseal; prior record and tarball remain online (append-only) | 2026-11-02 canonical URI freeze: rttp.com/URI and iqa.org/URI sealed after sync to draft-li-rttp-iqa-addressing-02 (S4/5 cross-refs, S4.5.4 no-lookup, S2 standing wording); page digest excludes the seal display block; tarball = index.html | 2026-11-02 footer deroll: 27 scheme pages drop the hard-coded Internet-Draft publish date (revision-proof footer, ID line moved to last); rttp-URI / iqa-URI / brief resealed (append-only, supersedes prior records) | 2026-11-02 not-when align: iqa-URI FAQ sentence gains the -02 clause \"and not when\" (draft-li-rttp-iqa-addressing-02 Section 4.4); demo and site home edited in place (unsealed); page resealed (append-only, supersedes prior record) | 2026-11-02 whitepaper v0.7: aligned with draft-li-rttp-iqa-addressing-02 (-01 refs -> -02, page/date updated, fragile line-number cite dropped, \"and not when\" clause added x2, registry index switched to versionless datatracker series URL); page first-sealed | 2026-11-04 conformance seal wave: lra-runner rev2/rev3 + aae-runner report pages and aicent-grant-ref + aicent-lease-boundary family pages site-freeze sealed (page digest excludes the seal display block; tarball = index.html; RTTP side bundle resynced to identical bytes) | 2026-11-04 full dogfood audit: 80/80 bundle envelopes + 80/80 live artifacts + 87/87 blog envelopes verified; registry itself sealed as this record | 2026-11-04 brief reseal: seven public-record rows (two PR merges, two third-party touchpoints, AAE independent run, full audit) + stamp to 2026-11-04; supersedes site/brief@2026-11-02-footer-deroll (append-only) | 2026-11-05 brief reseal: two public-record rows pinned atop (five records filed on the ProbityAI issue channel #453; PR #215 AAE interop record merged, Mode A) and the first-screen stamp converted to a table-driven auto-date with static fallback; supersedes site/brief@2026-11-04-brief-reseal (append-only) | 2026-11-05b brief reseal: IANA row pinned atop the public record (both CRI 27/28 registry references now cite the -02 draft; no-notice-for-version-bumps policy recorded); supersedes site/brief@2026-11-05-brief-reseal (append-only) | 2026-11-07 lab door seal: azuli.com (the conformance lab public door, lapis blue) frozen on go-live; page digest excludes the seal display block; tarball = deployment unit (index.html + fonts.css + favicon.svg + fonts/) | 2026-11-07 azuli reseal: hero enriched, append-only (b tarball supersedes a) | 2026-11-07 azuli third-party cut: footer family links & member-site claim removed, append-only (c tarball supersedes b) | 2026-11-07 azuli contact line: info@azuli.com added, append-only (d tarball supersedes c) | 2026-11-08 brief reseal: four entries pinned atop the public record (the refusal-reason-priority registry entry; the maintainer review accepting the priority-order claim; the corpus formalized upstream with provenance credit; the first third-party candidate on the lease-boundary family) and first-screen date rolled to 8 November; supersedes 2026-11-05b-brief-reseal; prior record and tarball remain online (append-only) | 2026-11-08 family suite reference: both family pages (aicent-grant-ref, aicent-lease-boundary) note that refusal-priority cases written from each family were merged into the agent-evidence-vectors refusal-reason-priority corpus (PR #483, 33 members, provenance credited); supersedes 2026-11-04-conformance-seal; prior records and tarballs remain online (append-only) | 2026-11-08 icam run: independent (non-author-produced) runner over the icam-temporal-derivation candidate (lab PR #218 head 72a0f72, pre-merge); 24/24 vectors agree, 6/6 independent mutation battery killed, isolated rerun exit 0, byte replay identical | 2026-11-08 icam wave: the lease-boundary family page notes the independent run of its first third-party extension (lab PR #218, pre-merge) and the brief pins the run record; report page at /conformance/icam-runner/; supersedes noted per record; prior tarballs remain online (append-only) | 2026-11-08 azuli public brand: operator disclosure + AZULI.COM copyright, append-only (a 20261108 tarball supersedes contact-line) | 2026-11-08 factsheet first seal: zero content changes, SEAL display block inserted before </body> (strip restores original byte-exact), tarball hosted at iqa.org/seal/ | 2026-11-09 V1.3.2 release wave: six 1.3.2 artifacts sealed (PyPI/npm/crates) + five site pages resealed, append-only with supersedes chains preserved | 2026-11-09 v132-fix: rttp-URI resealed (JS/badge/pane repair), append-only (b tarball supersedes v132-release) | 2026-11-09 wp-v07: iqa-URI/brief/rttp-URI resealed (footer whitepaper label unified to v0.7), append-only | 2026-11-09 fam18: six family pages upgraded to the full recorded-run report format and sealed (family_runner run 125/125 cases agree, 94/94 mutants killed), append-only | 2026-11-09 fam18b: six family pages resealed (append-only, supersedes fam18) after display fixes (mutation-table column width, Organ AID wrapping) and the one-artifact-two-addresses card block added to the page foot | 2026-11-09 fam18b: six family pages resealed (append-only, supersedes fam18) after display fixes (mutation-table column width, Organ AID wrapping) and the one-artifact-two-addresses card block added to the page foot | 2026-11-09 fam18d: six family pages resealed (append-only, supersedes fam18c) after the lab filing wave -- PRs #221-224 opened for the four new families and the two merged families still carried stale \"lab filing pending\" text; sub rows and canonical notes updated to the true lab state, four CANDIDATE.md downloads refreshed to repo 42f2a04 | 2026-11-09 brief-lab-filings: brief resealed (append-only, supersedes wp-v07) after four public-record entries for lab PRs #221-224; downloads and attestations display pages updated with the four family rows in the same wave | 2026-11-09 icam merged-run: complete independent rerun of icam-temporal-derivation against the merged lab mainline (PR #218 merged at 3c36e95) recorded as interop/rttp-iqa-icam-temporal-derivation-3c36e95 in the operator repository -- the 2026-11-08-icam-run record (pre-merge head 72a0f72) is untouched; append-only | 2026-11-09 icam merged-run page: /conformance/icam-runner/ gained the merged-mainline re-run section (append-only) and was resealed; supersedes 2026-11-08-strip-position-fix | 2026-11-09 icam pr-number page: /conformance/icam-runner/ merged-mainline section now cites lab interop PR #225; resealed (supersedes 2026-11-09-icam-merged-run-page) | 2026-11-13 site-freeze wave 3: maxcap/core + cmtn/hosting subpages first seal + mcp.iqa.org hosted-endpoint page first seal; page digest excludes the seal display block; sealline v2 resolver links | 2026-11-13 wave 4: maxcap/core + cmtn/hosting promoted to site homepages (previous myth homepages retired), mcp.iqa.org footer commercial link retargeted to maxcap.com root; sealline forced single line on desktop (display block, digest-excluded) | 2026-11-13 wave4b: sealline centering fix (margin-left !important beats inline margin shorthand); display-only, page digests unchanged, tarballs rebuilt in place | 2026-11-13: brief Public record topped with mcp.iqa.org launch, maintenance-window notice and lab PR #225 | 2026-11-13b: brief precision amendment on restoration timing (b-wave) | 2026-11-13 azuli families-six: FAMILY 03-06 cards + shelf copy Two->Six + sealline nowrap fix, append-only (a 20261113 tarball supersedes public-brand) | 2026-11-14 fam18e: six family pages resealed (append-only, supersedes fam18d) after the PR #221 review wave -- AE-N12/AE-N13 valid-MAC parser-isolated variants added to the ae128 family, recorded run regenerated (127/127 cases, 94/94 mutants, repo 8088cbb, CI replay run 43488086178), CANDIDATE.md runner links repaired on all six families, hub card synced | 2026-11-14 icam #225: scoring-fix re-run -- mutation battery scored per rule (wire-gate killed by exactly TD-W02/TD-W04), run relabeled author-produced Mode B, records regenerated (24/24 agree, 6/6 killed, exit 0), third sealed artifact icam-runner-20261114a.tar.gz, page resealed (supersedes 2026-11-09 waves) | 2026-11-15 icam #225 round two: vendor-pin gate fail-closed before scoring, independence wording aligned with the author-produced Mode B label, records regenerated (run-output.json byte-identical, console adds VENDOR PIN OK 6/6), fourth sealed artifact icam-runner-20261115a.tar.gz, page resealed (supersedes 2026-11-14 waves) | 2026-11-15 icam #225 round three: pin-boundary hardening (unlisted inputs and manifests without vectors.json refused, exit 1 before scoring), records byte-identical, fifth sealed artifact icam-runner-20261115b.tar.gz, page resealed (supersedes 2026-11-15 waves) | 2026-11-15a: brief Public record month-archive tabs (display-layer reseal, entries untouched) | 2026-11-15b: brief Public record four rows (nov 13-15 events) | 2026-11-15: ae128 family page status advanced to merged (PR #221) | 2026-11-15: five family pages title fix (route-shard residue), five reseals append-only | 2026-11-16 icam #225 round four: rerun-record documentation (Results decomposition 20 DERIVE + 4 WIRE_TIME_GATE, explicit rerun byte-comparison to a different file), records byte-identical, sixth sealed artifact icam-runner-20261116a.tar.gz, page resealed (supersedes 2026-11-15 waves) | 2026-11-17: uri-grammar family page re-sealed after the PR #223 dual-reading revision (proposed-tightening, 12 mutants) | 2026-11-18: brief Public record five rows (nov 16-18 events) | 2026-11-18: pulse-header/route-shard family pages merged-mainline status reseals | 2026-11-18b: brief row re-date/order correction (#234 is a 2026-11-17 filing) | 2026-11-18c: brief row classification alignment (#234 merged; author-produced Mode B per lab maintainer) | 2026-11-18 run234: pipeline replay of the merged sparysh-reading-aicent-grant-ref-20186f3 lab record (PR #234) published as grant-ref-replay-sparysh with first seal grant-ref-replay-sparysh-20261118a.tar.gz, page site-frozen, classification per aeoess (author-produced Mode B because Andrii wrote the checker) | 2026-11-18 run234: aicent-grant-ref family page resealed (append-only, supersedes 2026-11-15-title-fix) to link the family's first external reading (lab PR #234, merged) and our pipeline replay record (grant-ref-replay-sparysh) | 2026-11-18 run234 patch: grant-ref-replay-sparysh report page resealed to generation b (append-only, supersedes 2026-11-18-grant-ref-replay-sparysh-page) -- eighteen-block template completed with Oracle checkpoints (honest not-applicable adaptation) and the On independence statement; recorded numbers unchanged | 2026-11-18 run234 patch2: grant-ref-replay-sparysh report page resealed to generation c (append-only, supersedes 2026-11-18-replay-reseal-b) -- CRLF attribution direction corrected in the Results sentence per the record author's follow-up; recorded numbers unchanged | 2026-11-19a: brief Public record +3 entries (#239 replay merged; subscription closed w/ sealed blog ref; #234 row promoted, independent->external) + stamp bump | 2026-11-21a: brief Public record top row + Reviewer brief -03 update | 2026-11-21: draft-03 sealed archive (txt record + tarball, three official renderings) | whitepaper v0.8 rev03-alignment wave (site-freeze, organ exempt by design) | footer unify wave brief (site-freeze, organ exempt by design) | footer unify wave iqa-URI (site-freeze, organ exempt by design) | footer unify wave rttp-URI (site-freeze, organ exempt by design; page deploys to RTTP host via deploy_host) | factsheet refresh wave (site-freeze, organ exempt by design) | brief seal-verify spec wave (site-freeze, organ exempt by design) | aicent.com compute-floor wave (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page first seal (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page live-platform sync (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com homepage live-platform sync (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page figures wave (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | vocabulary page first publication (site-freeze, organ exempt by design) | vocabulary attribution page first publication (site-freeze, organ exempt by design) | brief reseal: vocabulary reading-aid entry pinned top of Public record (append-only) | brief reseal: AE-128 registry entry pinned top of Public record (append-only) | factsheet reseal: AE-128 predicate registered (site-freeze, organ exempt by design) | vocabulary anonymization wave (site-freeze, organ exempt by design) | aicent.com compute page W18 redesign wave (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page W18b preview-banner removal (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | brief 2026-12-07: dual-pillar commercial landing rows; invoice link intentionally omitted (buyer-once, not public); page body taken from the owner-approved preview at E:/WEB/_deploy/_settle_1202/_brief_preview_1207/index.html | 2026-12-10a: brief Public record two rows (interchange v0.2 / fail-closed fixture) | 2026-12-12a: brief Public record one row (compute internal beta) | 2026-12-12-compute: full-volume figures with honest stress-test conditions | 2026-12-12-compute-b: redacted real-invoice sample link | 2026-12-12-compute-c: IANA status Provisional only | 2026-12-12-compute-d: Google site-verification meta | 2026-12-12-compute-e: nav parity (VERIFY) | 2026-12-14a: brief Public record three rows (verification kit repo + installers; Paraphern fixture replay with tamper controls; OVO field comparison issue #2) | 2026-12-15-compute-wide-narrative: platform claim widened | 2026-12-15-subdomain-home: canonical home = compute.aicent.com/ | 2026-12-15-by-application-explicit | sealkit v2.1: azuli lab links merged-address wave 2026-12-16 | sealkit v2.1: Aicent Compute 03-alignment presentation wave 2026-12-17 (site-freeze, organ exempt by design) | sealkit v2.1: Aicent Compute intent-addressing + signed-claim presentation wave 2026-12-17b (site-freeze, organ exempt by design) | 2026-12-17a: brief status refresh (17 Dec, iqa-mcp 1.0.3) + Intent addressing row + one Public record entry (two live receipts). Completed verifiable artifacts only. | sealkit v2.1: Aicent Compute partners-nav + footer brand colors 2026-12-18 (site-freeze, organ exempt by design) | sealkit v2.1: Aicent Compute reference-floor narrative restructure + CFO invoice wording 2026-12-19 (site-freeze, organ exempt by design) | sealkit v2.1: Aicent Compute inline verification links 2026-12-19b (site-freeze, organ exempt by design) | 2026-12-20a: brief Status date 12-20, I-D row -04 (54 pp) with -03 historical, Public record -04 posting row | 2026-12-20: draft-04 sealed archive (txt record + tarball, three official renderings as served by ietf.org) | 2026-12-20a: whitepaper evidence row -04 (54 pp, 2026-12-20) | 2026-12-20a: iqa-URI footer title -04 | 2026-12-20a: rttp-URI footer title -04 | 2026-12-20b: iqa-URI citable title -04 | 2026-12-20c: iqa-URI draft-04 alignment | 2026-12-20c: rttp-URI draft-04 alignment | 2026-12-20b: whitepaper v1.0 draft-04 + commercial chapters | 2026-12-20c: whitepaper dark theme | 2026-12-20c: compute home draft-04 alignment | 2026-12-21a: brief Reviewer brief + Public record carbon-metering landing (two editions, scoped key delegation) | sealkit v2.1: azuli.com v:3 five-step paired + hero motto + cyan 2026-12-24 (site-freeze, organ exempt by design) | sealkit v2.1: azuli.com footer seal date alignment to 2026-12-25 (site-freeze, organ exempt by design, body P unchanged) | sealkit v2.1: whitepaper navbar v5 tighten 2026-12-25 (site-freeze, organ exempt by design) | sealkit v2.1: whitepaper main 1400px wide 2026-12-25b (site-freeze, organ exempt by design) | sealkit v2.1: brief 20261226d (ZCMK reviewer brief + Public record top row; site-freeze, organ exempt by design) | sealkit v2.1: brief 20261226e (PR #303 missing-context alignment + third-party -04 citation, auto-derived status date; site-freeze, organ exempt by design) | sealkit v2.1: itsun 20261226a (recast homepage + synthetic telemetry declaration; site-freeze, organ exempt by design) | sealkit v2.1: command 20261226a (recast homepage + synthetic intent declaration; site-freeze, organ exempt by design) | sealkit v2.1: brief 20261227a (COMMAND + ITSUN live landings, Reviewer brief + Public record, auto-derived 27 Dec 2026; site-freeze, organ exempt by design) | sealkit v2.1: footer+wide 2026-12-27 brief (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 whitepaper (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 brief (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 whitepaper (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 brief (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 whitepaper (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: rttp-home first site-freeze seal (seal bar above footer) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: rttp-home first site-freeze seal (seal bar above footer) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: footer+wide 2026-12-27 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: QA section draft-04 alignment 2026-12-28 iqa-home (seal bar above footer; site-freeze) | sealkit v2.1: QA section draft-04 alignment 2026-12-28 rttp-home (seal bar above footer; site-freeze) | sealkit v2.1: QA section draft-04 alignment 2026-12-28 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: QA citation fix 2026-12-28 iqa-home (seal bar above footer; site-freeze) | sealkit v2.1: full draft-04 alignment of [RTTP-SPEC] rttp.com/URI + Router Console rebuild 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: full draft-04 alignment of [RTTP-SPEC] rttp.com/URI + Router Console rebuild 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: strict full draft-04 alignment of [IQA-SPEC] iqa.org/URI 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: strict draft-04 reread alignment of whitepaper v1.0 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: whitepaper v1.1 Option A LIVE scenario evidence + strict draft-04 alignment 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: 18-block report IQA seal + Mode A correction + append-only technical credit 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: Public record 2026-12-28 technical-credit entry aligned with 18-block report (seal bar above footer; site-freeze) | sealkit v2.1: Public record 2026-12-28 technical-credit entry aligned with 18-block report (seal bar above footer; site-freeze) | sealkit v2.1: Public record three milestone entries 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: 1.4.0 release wave 1/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 2/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 3/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 4/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 5/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 6/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: Public record technical-neutrality attribution sentence 2026-12-29 (seal bar above footer; site-freeze) | R43 IANA status wording cleanup 01/17 Aicent-net/index.html (site-freeze) | R43 IANA status wording cleanup 02/17 Aicent/command/index.html (site-freeze) | R43 IANA status wording cleanup 03/17 Aicent/index.html (site-freeze) | R43 IANA status wording cleanup 04/17 BEWHO/index.html (site-freeze) | R43 IANA status wording cleanup 05/17 Dioon/index.html (site-freeze) | R43 IANA status wording cleanup 06/17 GTIOT/index.html (site-freeze) | R43 IANA status wording cleanup 07/17 IQA.ORG/brief/index.html (site-freeze) | R43 IANA status wording cleanup 08/17 IQA.ORG/vocabulary/attribution/index.html (site-freeze) | R43 IANA status wording cleanup 09/17 IQA.ORG/vocabulary/index.html (site-freeze) | R43 IANA status wording cleanup 10/17 ITSUN/index.html (site-freeze) | R43 IANA status wording cleanup 11/17 Moloon/index.html (site-freeze) | R43 IANA status wording cleanup 12/17 Picsi/index.html (site-freeze) | R43 IANA status wording cleanup 13/17 RTTP/URI/index.html (site-freeze) | R43 IANA status wording cleanup 14/17 RTTP/index.html (site-freeze) | R43 IANA status wording cleanup 15/17 SASCAR/index.html (site-freeze) | R43 IANA status wording cleanup 16/17 epoekie/index.html (site-freeze) | MCP 1.0.4 sync 01/02 IQA.ORG/brief/index.html (site-freeze) | MCP 1.0.4 sync 02/02 mcp.iqa.org/index.html (site-freeze) | MCP 1.0.4 append-only restoration 03/03 IQA.ORG/brief/index.html (site-freeze) | MCP 1.0.4 brief update (local draft, NOT executed) | MCP 1.0.4 full alignment 1230 mcp.iqa.org/index.html (site-freeze) | R43 IANA residual fix iqa.org/URI/ (site-freeze) | R43 IANA exact wording https://rpki.com/ (site-freeze) | R43 IANA exact wording https://cmtn.com/ (site-freeze) | mcp.iqa.org wide hero + unified navbar/footer reseal 2026-12-30 | mcp.iqa.org absolute navbar/footer link repair reseal 2026-12-30 | dual-pillar navbar seal 2026-12-30 https://iqa.org/demo/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/conformance/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/scenarios/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/landings/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/MCP/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/domains/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/challenge/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/docs/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/downloads/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/attestations/ | dual-pillar navbar seal 2026-12-30 https://rttp.com/challenge/ | dual-pillar navbar seal 2026-12-30 https://rttp.com/AICENT-002/ | dual-pillar navbar seal 2026-12-30 https://rttp.com/README/ | dual-pillar navbar seal 2026-12-30 https://rttp.com/open/ | dual-pillar navbar seal 2026-12-31 (Beijing time) https://rttp.com/record/ | dual-pillar navbar seal 2026-12-31 (Beijing time) https://rttp.com/verify/ | dual-pillar navbar seal 2026-12-31 (Beijing time) https://rttp.com/naming/ | RTTP /URI/ 2026-12-31 Beijing-time hero + body alignment reseal | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/ | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/attestations/ | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/downloads/ | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/brief/ | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/whitepaper/ | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/URI/ | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/vocabulary/ | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/vocabulary/attribution/ | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/factsheet/ | footer auto-year 2026-12-31: https://aicent.net/ | footer auto-year 2026-12-31: https://compute.aicent.com/ | footer auto-year 2026-12-31: https://aicent.com/ | footer auto-year 2026-12-31: https://bewho.com/ | footer auto-year 2026-12-31: https://dioon.com/ | footer auto-year 2026-12-31: https://gtiot.com/ | footer auto-year 2026-12-31: https://iqa.org/MCP/ | footer auto-year 2026-12-31: https://iqa.org/URI/ | footer auto-year 2026-12-31: https://iqa.org/attestations/ | footer auto-year 2026-12-31: https://iqa.org/brief/ | footer auto-year 2026-12-31: https://iqa.org/challenge/ | footer auto-year 2026-12-31: https://iqa.org/conformance/ | footer auto-year 2026-12-31: https://iqa.org/demo/ | footer auto-year 2026-12-31: https://iqa.org/docs/ | footer auto-year 2026-12-31: https://iqa.org/domains/ | footer auto-year 2026-12-31: https://iqa.org/downloads/ | footer auto-year 2026-12-31: https://iqa.org/factsheet/ | footer auto-year 2026-12-31: https://iqa.org/ | footer auto-year 2026-12-31: https://iqa.org/landings/ | footer auto-year 2026-12-31: https://iqa.org/scenarios/ | footer auto-year 2026-12-31: https://iqa.org/vocabulary/attribution/ | footer auto-year 2026-12-31: https://iqa.org/vocabulary/ | footer auto-year 2026-12-31: https://iqa.org/whitepaper/ | footer auto-year 2026-12-31: https://moloon.com/ | footer auto-year 2026-12-31: https://picsi.com/ | footer auto-year 2026-12-31: https://rttp.com/AICENT-002/ | footer auto-year 2026-12-31: https://rttp.com/README/ | footer auto-year 2026-12-31: https://rttp.com/URI/ | footer auto-year 2026-12-31: https://rttp.com/challenge/ | footer auto-year 2026-12-31: https://rttp.com/ | footer auto-year 2026-12-31: https://rttp.com/naming/ | footer auto-year 2026-12-31: https://rttp.com/open/ | footer auto-year 2026-12-31: https://rttp.com/record/ | footer auto-year 2026-12-31: https://rttp.com/verify/ | footer auto-year 2026-12-31: https://sascar.com/ | footer auto-year 2026-12-31: https://epoekie.com/ | footer auto-year 2026-12-31: https://mcp.iqa.org/ | footer auto-year 2026-12-31: https://rttp.com/downloads/index.html | R45 Beijing-time seal-date fix 2027-01-01: 26 footer auto-year site-freeze pages re-recorded with SEAL display date 2027-01-01, body P unchanged",
+ "tool": "dogfood slice 4 + iqa-mcp 0.1.0 wave + conformance archive wave (rev c supersedes rev b: exit-status fix + executed oracle-inputs guard, report numbers unchanged; rev b supersedes rev a; 2026-10-26-rev3 is the revision-3 cut: one runner, two revisions, two recorded outputs) | 2026-10-29 site-freeze wave: epoekie.com (back-seal) + aicent.com (first seal), myth pages frozen; page digest excludes the seal display block; tarball = full deployment unit | 2026-10-29 site-freeze wave: epoekie.com (back-seal) + aicent.com (first seal), myth pages frozen; page digest excludes the seal display block; tarball = full deployment unit | 2026-10-30 site-freeze wave 2: 12 myth recast sites (rpki zcmk gtiot aicent-net bewho cmtn sascar itsun moloon dioon picsi maxcap) frozen on go-live; page digest excludes the seal display block; tarball = deployment unit (index.html + fonts.css + fonts/) | 2026-10-30 myth reseal wave: 7 registered-trademark sites (gtiot itsun sascar picsi maxcap bewho epoekie) re-sealed after applying (R) marking to all visible brand mentions; prior seals retained as history (append-only) | 2026-10-30 site-freeze: iqa.org/brief first seal (3 timeline entries + classification alignment + date roll); page digest excludes the seal display block; sealline v2: both scheme addresses resolve via rttp.com/open/ and iqa.org/open/; tarball = index.html only | 2026-10-31 brief reseal: October-summary entry pinned atop the public record (wall post 0124 + companion 0125 + blog EN/ZH) and first-screen date rolled to 31 October; supersedes 2026-10-30-brief-seal; prior record and tarball remain online (append-only) | 2026-11-01 ISE wave: draft -02 sealed (txt, 40 pages, 97594B) + sealed archive tarball of the three official renderings (100216B) + iqa.org/brief reseal (I-D row rolled to -02, public record entry 2026-11-01, dates rolled to 1 November); supersedes 2026-10-31-brief-reseal; prior record and tarball remain online (append-only) | 2026-11-02 canonical URI freeze: rttp.com/URI and iqa.org/URI sealed after sync to draft-li-rttp-iqa-addressing-02 (S4/5 cross-refs, S4.5.4 no-lookup, S2 standing wording); page digest excludes the seal display block; tarball = index.html | 2026-11-02 footer deroll: 27 scheme pages drop the hard-coded Internet-Draft publish date (revision-proof footer, ID line moved to last); rttp-URI / iqa-URI / brief resealed (append-only, supersedes prior records) | 2026-11-02 not-when align: iqa-URI FAQ sentence gains the -02 clause \"and not when\" (draft-li-rttp-iqa-addressing-02 Section 4.4); demo and site home edited in place (unsealed); page resealed (append-only, supersedes prior record) | 2026-11-02 whitepaper v0.7: aligned with draft-li-rttp-iqa-addressing-02 (-01 refs -> -02, page/date updated, fragile line-number cite dropped, \"and not when\" clause added x2, registry index switched to versionless datatracker series URL); page first-sealed | 2026-11-04 conformance seal wave: lra-runner rev2/rev3 + aae-runner report pages and aicent-grant-ref + aicent-lease-boundary family pages site-freeze sealed (page digest excludes the seal display block; tarball = index.html; RTTP side bundle resynced to identical bytes) | 2026-11-04 full dogfood audit: 80/80 bundle envelopes + 80/80 live artifacts + 87/87 blog envelopes verified; registry itself sealed as this record | 2026-11-04 brief reseal: seven public-record rows (two PR merges, two third-party touchpoints, AAE independent run, full audit) + stamp to 2026-11-04; supersedes site/brief@2026-11-02-footer-deroll (append-only) | 2026-11-05 brief reseal: two public-record rows pinned atop (five records filed on the ProbityAI issue channel #453; PR #215 AAE interop record merged, Mode A) and the first-screen stamp converted to a table-driven auto-date with static fallback; supersedes site/brief@2026-11-04-brief-reseal (append-only) | 2026-11-05b brief reseal: IANA row pinned atop the public record (both CRI 27/28 registry references now cite the -02 draft; no-notice-for-version-bumps policy recorded); supersedes site/brief@2026-11-05-brief-reseal (append-only) | 2026-11-07 lab door seal: azuli.com (the conformance lab public door, lapis blue) frozen on go-live; page digest excludes the seal display block; tarball = deployment unit (index.html + fonts.css + favicon.svg + fonts/) | 2026-11-07 azuli reseal: hero enriched, append-only (b tarball supersedes a) | 2026-11-07 azuli third-party cut: footer family links & member-site claim removed, append-only (c tarball supersedes b) | 2026-11-07 azuli contact line: info@azuli.com added, append-only (d tarball supersedes c) | 2026-11-08 brief reseal: four entries pinned atop the public record (the refusal-reason-priority registry entry; the maintainer review accepting the priority-order claim; the corpus formalized upstream with provenance credit; the first third-party candidate on the lease-boundary family) and first-screen date rolled to 8 November; supersedes 2026-11-05b-brief-reseal; prior record and tarball remain online (append-only) | 2026-11-08 family suite reference: both family pages (aicent-grant-ref, aicent-lease-boundary) note that refusal-priority cases written from each family were merged into the agent-evidence-vectors refusal-reason-priority corpus (PR #483, 33 members, provenance credited); supersedes 2026-11-04-conformance-seal; prior records and tarballs remain online (append-only) | 2026-11-08 icam run: independent (non-author-produced) runner over the icam-temporal-derivation candidate (lab PR #218 head 72a0f72, pre-merge); 24/24 vectors agree, 6/6 independent mutation battery killed, isolated rerun exit 0, byte replay identical | 2026-11-08 icam wave: the lease-boundary family page notes the independent run of its first third-party extension (lab PR #218, pre-merge) and the brief pins the run record; report page at /conformance/icam-runner/; supersedes noted per record; prior tarballs remain online (append-only) | 2026-11-08 azuli public brand: operator disclosure + AZULI.COM copyright, append-only (a 20261108 tarball supersedes contact-line) | 2026-11-08 factsheet first seal: zero content changes, SEAL display block inserted before </body> (strip restores original byte-exact), tarball hosted at iqa.org/seal/ | 2026-11-09 V1.3.2 release wave: six 1.3.2 artifacts sealed (PyPI/npm/crates) + five site pages resealed, append-only with supersedes chains preserved | 2026-11-09 v132-fix: rttp-URI resealed (JS/badge/pane repair), append-only (b tarball supersedes v132-release) | 2026-11-09 wp-v07: iqa-URI/brief/rttp-URI resealed (footer whitepaper label unified to v0.7), append-only | 2026-11-09 fam18: six family pages upgraded to the full recorded-run report format and sealed (family_runner run 125/125 cases agree, 94/94 mutants killed), append-only | 2026-11-09 fam18b: six family pages resealed (append-only, supersedes fam18) after display fixes (mutation-table column width, Organ AID wrapping) and the one-artifact-two-addresses card block added to the page foot | 2026-11-09 fam18b: six family pages resealed (append-only, supersedes fam18) after display fixes (mutation-table column width, Organ AID wrapping) and the one-artifact-two-addresses card block added to the page foot | 2026-11-09 fam18d: six family pages resealed (append-only, supersedes fam18c) after the lab filing wave -- PRs #221-224 opened for the four new families and the two merged families still carried stale \"lab filing pending\" text; sub rows and canonical notes updated to the true lab state, four CANDIDATE.md downloads refreshed to repo 42f2a04 | 2026-11-09 brief-lab-filings: brief resealed (append-only, supersedes wp-v07) after four public-record entries for lab PRs #221-224; downloads and attestations display pages updated with the four family rows in the same wave | 2026-11-09 icam merged-run: complete independent rerun of icam-temporal-derivation against the merged lab mainline (PR #218 merged at 3c36e95) recorded as interop/rttp-iqa-icam-temporal-derivation-3c36e95 in the operator repository -- the 2026-11-08-icam-run record (pre-merge head 72a0f72) is untouched; append-only | 2026-11-09 icam merged-run page: /conformance/icam-runner/ gained the merged-mainline re-run section (append-only) and was resealed; supersedes 2026-11-08-strip-position-fix | 2026-11-09 icam pr-number page: /conformance/icam-runner/ merged-mainline section now cites lab interop PR #225; resealed (supersedes 2026-11-09-icam-merged-run-page) | 2026-11-13 site-freeze wave 3: maxcap/core + cmtn/hosting subpages first seal + mcp.iqa.org hosted-endpoint page first seal; page digest excludes the seal display block; sealline v2 resolver links | 2026-11-13 wave 4: maxcap/core + cmtn/hosting promoted to site homepages (previous myth homepages retired), mcp.iqa.org footer commercial link retargeted to maxcap.com root; sealline forced single line on desktop (display block, digest-excluded) | 2026-11-13 wave4b: sealline centering fix (margin-left !important beats inline margin shorthand); display-only, page digests unchanged, tarballs rebuilt in place | 2026-11-13: brief Public record topped with mcp.iqa.org launch, maintenance-window notice and lab PR #225 | 2026-11-13b: brief precision amendment on restoration timing (b-wave) | 2026-11-13 azuli families-six: FAMILY 03-06 cards + shelf copy Two->Six + sealline nowrap fix, append-only (a 20261113 tarball supersedes public-brand) | 2026-11-14 fam18e: six family pages resealed (append-only, supersedes fam18d) after the PR #221 review wave -- AE-N12/AE-N13 valid-MAC parser-isolated variants added to the ae128 family, recorded run regenerated (127/127 cases, 94/94 mutants, repo 8088cbb, CI replay run 43488086178), CANDIDATE.md runner links repaired on all six families, hub card synced | 2026-11-14 icam #225: scoring-fix re-run -- mutation battery scored per rule (wire-gate killed by exactly TD-W02/TD-W04), run relabeled author-produced Mode B, records regenerated (24/24 agree, 6/6 killed, exit 0), third sealed artifact icam-runner-20261114a.tar.gz, page resealed (supersedes 2026-11-09 waves) | 2026-11-15 icam #225 round two: vendor-pin gate fail-closed before scoring, independence wording aligned with the author-produced Mode B label, records regenerated (run-output.json byte-identical, console adds VENDOR PIN OK 6/6), fourth sealed artifact icam-runner-20261115a.tar.gz, page resealed (supersedes 2026-11-14 waves) | 2026-11-15 icam #225 round three: pin-boundary hardening (unlisted inputs and manifests without vectors.json refused, exit 1 before scoring), records byte-identical, fifth sealed artifact icam-runner-20261115b.tar.gz, page resealed (supersedes 2026-11-15 waves) | 2026-11-15a: brief Public record month-archive tabs (display-layer reseal, entries untouched) | 2026-11-15b: brief Public record four rows (nov 13-15 events) | 2026-11-15: ae128 family page status advanced to merged (PR #221) | 2026-11-15: five family pages title fix (route-shard residue), five reseals append-only | 2026-11-16 icam #225 round four: rerun-record documentation (Results decomposition 20 DERIVE + 4 WIRE_TIME_GATE, explicit rerun byte-comparison to a different file), records byte-identical, sixth sealed artifact icam-runner-20261116a.tar.gz, page resealed (supersedes 2026-11-15 waves) | 2026-11-17: uri-grammar family page re-sealed after the PR #223 dual-reading revision (proposed-tightening, 12 mutants) | 2026-11-18: brief Public record five rows (nov 16-18 events) | 2026-11-18: pulse-header/route-shard family pages merged-mainline status reseals | 2026-11-18b: brief row re-date/order correction (#234 is a 2026-11-17 filing) | 2026-11-18c: brief row classification alignment (#234 merged; author-produced Mode B per lab maintainer) | 2026-11-18 run234: pipeline replay of the merged sparysh-reading-aicent-grant-ref-20186f3 lab record (PR #234) published as grant-ref-replay-sparysh with first seal grant-ref-replay-sparysh-20261118a.tar.gz, page site-frozen, classification per aeoess (author-produced Mode B because Andrii wrote the checker) | 2026-11-18 run234: aicent-grant-ref family page resealed (append-only, supersedes 2026-11-15-title-fix) to link the family's first external reading (lab PR #234, merged) and our pipeline replay record (grant-ref-replay-sparysh) | 2026-11-18 run234 patch: grant-ref-replay-sparysh report page resealed to generation b (append-only, supersedes 2026-11-18-grant-ref-replay-sparysh-page) -- eighteen-block template completed with Oracle checkpoints (honest not-applicable adaptation) and the On independence statement; recorded numbers unchanged | 2026-11-18 run234 patch2: grant-ref-replay-sparysh report page resealed to generation c (append-only, supersedes 2026-11-18-replay-reseal-b) -- CRLF attribution direction corrected in the Results sentence per the record author's follow-up; recorded numbers unchanged | 2026-11-19a: brief Public record +3 entries (#239 replay merged; subscription closed w/ sealed blog ref; #234 row promoted, independent->external) + stamp bump | 2026-11-21a: brief Public record top row + Reviewer brief -03 update | 2026-11-21: draft-03 sealed archive (txt record + tarball, three official renderings) | whitepaper v0.8 rev03-alignment wave (site-freeze, organ exempt by design) | footer unify wave brief (site-freeze, organ exempt by design) | footer unify wave iqa-URI (site-freeze, organ exempt by design) | footer unify wave rttp-URI (site-freeze, organ exempt by design; page deploys to RTTP host via deploy_host) | factsheet refresh wave (site-freeze, organ exempt by design) | brief seal-verify spec wave (site-freeze, organ exempt by design) | aicent.com compute-floor wave (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page first seal (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page live-platform sync (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com homepage live-platform sync (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page figures wave (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | vocabulary page first publication (site-freeze, organ exempt by design) | vocabulary attribution page first publication (site-freeze, organ exempt by design) | brief reseal: vocabulary reading-aid entry pinned top of Public record (append-only) | brief reseal: AE-128 registry entry pinned top of Public record (append-only) | factsheet reseal: AE-128 predicate registered (site-freeze, organ exempt by design) | vocabulary anonymization wave (site-freeze, organ exempt by design) | aicent.com compute page W18 redesign wave (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | aicent.com compute page W18b preview-banner removal (site-freeze, organ exempt by design; page deploys to Aicent host via deploy_host) | brief 2026-12-07: dual-pillar commercial landing rows; invoice link intentionally omitted (buyer-once, not public); page body taken from the owner-approved preview at E:/WEB/_deploy/_settle_1202/_brief_preview_1207/index.html | 2026-12-10a: brief Public record two rows (interchange v0.2 / fail-closed fixture) | 2026-12-12a: brief Public record one row (compute internal beta) | 2026-12-12-compute: full-volume figures with honest stress-test conditions | 2026-12-12-compute-b: redacted real-invoice sample link | 2026-12-12-compute-c: IANA status Provisional only | 2026-12-12-compute-d: Google site-verification meta | 2026-12-12-compute-e: nav parity (VERIFY) | 2026-12-14a: brief Public record three rows (verification kit repo + installers; Paraphern fixture replay with tamper controls; OVO field comparison issue #2) | 2026-12-15-compute-wide-narrative: platform claim widened | 2026-12-15-subdomain-home: canonical home = compute.aicent.com/ | 2026-12-15-by-application-explicit | sealkit v2.1: azuli lab links merged-address wave 2026-12-16 | sealkit v2.1: Aicent Compute 03-alignment presentation wave 2026-12-17 (site-freeze, organ exempt by design) | sealkit v2.1: Aicent Compute intent-addressing + signed-claim presentation wave 2026-12-17b (site-freeze, organ exempt by design) | 2026-12-17a: brief status refresh (17 Dec, iqa-mcp 1.0.3) + Intent addressing row + one Public record entry (two live receipts). Completed verifiable artifacts only. | sealkit v2.1: Aicent Compute partners-nav + footer brand colors 2026-12-18 (site-freeze, organ exempt by design) | sealkit v2.1: Aicent Compute reference-floor narrative restructure + CFO invoice wording 2026-12-19 (site-freeze, organ exempt by design) | sealkit v2.1: Aicent Compute inline verification links 2026-12-19b (site-freeze, organ exempt by design) | 2026-12-20a: brief Status date 12-20, I-D row -04 (54 pp) with -03 historical, Public record -04 posting row | 2026-12-20: draft-04 sealed archive (txt record + tarball, three official renderings as served by ietf.org) | 2026-12-20a: whitepaper evidence row -04 (54 pp, 2026-12-20) | 2026-12-20a: iqa-URI footer title -04 | 2026-12-20a: rttp-URI footer title -04 | 2026-12-20b: iqa-URI citable title -04 | 2026-12-20c: iqa-URI draft-04 alignment | 2026-12-20c: rttp-URI draft-04 alignment | 2026-12-20b: whitepaper v1.0 draft-04 + commercial chapters | 2026-12-20c: whitepaper dark theme | 2026-12-20c: compute home draft-04 alignment | 2026-12-21a: brief Reviewer brief + Public record carbon-metering landing (two editions, scoped key delegation) | sealkit v2.1: azuli.com v:3 five-step paired + hero motto + cyan 2026-12-24 (site-freeze, organ exempt by design) | sealkit v2.1: azuli.com footer seal date alignment to 2026-12-25 (site-freeze, organ exempt by design, body P unchanged) | sealkit v2.1: whitepaper navbar v5 tighten 2026-12-25 (site-freeze, organ exempt by design) | sealkit v2.1: whitepaper main 1400px wide 2026-12-25b (site-freeze, organ exempt by design) | sealkit v2.1: brief 20261226d (ZCMK reviewer brief + Public record top row; site-freeze, organ exempt by design) | sealkit v2.1: brief 20261226e (PR #303 missing-context alignment + third-party -04 citation, auto-derived status date; site-freeze, organ exempt by design) | sealkit v2.1: itsun 20261226a (recast homepage + synthetic telemetry declaration; site-freeze, organ exempt by design) | sealkit v2.1: command 20261226a (recast homepage + synthetic intent declaration; site-freeze, organ exempt by design) | sealkit v2.1: brief 20261227a (COMMAND + ITSUN live landings, Reviewer brief + Public record, auto-derived 27 Dec 2026; site-freeze, organ exempt by design) | sealkit v2.1: footer+wide 2026-12-27 brief (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 whitepaper (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 brief (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 whitepaper (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 brief (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 whitepaper (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: rttp-home first site-freeze seal (seal bar above footer) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: rttp-home first site-freeze seal (seal bar above footer) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: footer+wide 2026-12-27 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: iqa-home first site-freeze seal (seal bar above footer) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: footer+wide 2026-12-27 iqa-uri (seal bar above footer; site-freeze) | sealkit v2.1: QA section draft-04 alignment 2026-12-28 iqa-home (seal bar above footer; site-freeze) | sealkit v2.1: QA section draft-04 alignment 2026-12-28 rttp-home (seal bar above footer; site-freeze) | sealkit v2.1: QA section draft-04 alignment 2026-12-28 rttp-uri (seal bar above footer; site-freeze) | sealkit v2.1: QA citation fix 2026-12-28 iqa-home (seal bar above footer; site-freeze) | sealkit v2.1: full draft-04 alignment of [RTTP-SPEC] rttp.com/URI + Router Console rebuild 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: full draft-04 alignment of [RTTP-SPEC] rttp.com/URI + Router Console rebuild 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: strict full draft-04 alignment of [IQA-SPEC] iqa.org/URI 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: strict draft-04 reread alignment of whitepaper v1.0 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: whitepaper v1.1 Option A LIVE scenario evidence + strict draft-04 alignment 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: 18-block report IQA seal + Mode A correction + append-only technical credit 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: Public record 2026-12-28 technical-credit entry aligned with 18-block report (seal bar above footer; site-freeze) | sealkit v2.1: Public record 2026-12-28 technical-credit entry aligned with 18-block report (seal bar above footer; site-freeze) | sealkit v2.1: Public record three milestone entries 2026-12-28 (seal bar above footer; site-freeze) | sealkit v2.1: 1.4.0 release wave 1/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 2/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 3/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 4/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 5/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: 1.4.0 release wave 6/7 site-freeze (bare footer, -04 normative) | sealkit v2.1: Public record technical-neutrality attribution sentence 2026-12-29 (seal bar above footer; site-freeze) | R43 IANA status wording cleanup 01/17 Aicent-net/index.html (site-freeze) | R43 IANA status wording cleanup 02/17 Aicent/command/index.html (site-freeze) | R43 IANA status wording cleanup 03/17 Aicent/index.html (site-freeze) | R43 IANA status wording cleanup 04/17 BEWHO/index.html (site-freeze) | R43 IANA status wording cleanup 05/17 Dioon/index.html (site-freeze) | R43 IANA status wording cleanup 06/17 GTIOT/index.html (site-freeze) | R43 IANA status wording cleanup 07/17 IQA.ORG/brief/index.html (site-freeze) | R43 IANA status wording cleanup 08/17 IQA.ORG/vocabulary/attribution/index.html (site-freeze) | R43 IANA status wording cleanup 09/17 IQA.ORG/vocabulary/index.html (site-freeze) | R43 IANA status wording cleanup 10/17 ITSUN/index.html (site-freeze) | R43 IANA status wording cleanup 11/17 Moloon/index.html (site-freeze) | R43 IANA status wording cleanup 12/17 Picsi/index.html (site-freeze) | R43 IANA status wording cleanup 13/17 RTTP/URI/index.html (site-freeze) | R43 IANA status wording cleanup 14/17 RTTP/index.html (site-freeze) | R43 IANA status wording cleanup 15/17 SASCAR/index.html (site-freeze) | R43 IANA status wording cleanup 16/17 epoekie/index.html (site-freeze) | MCP 1.0.4 sync 01/02 IQA.ORG/brief/index.html (site-freeze) | MCP 1.0.4 sync 02/02 mcp.iqa.org/index.html (site-freeze) | MCP 1.0.4 append-only restoration 03/03 IQA.ORG/brief/index.html (site-freeze) | MCP 1.0.4 brief update (local draft, NOT executed) | MCP 1.0.4 full alignment 1230 mcp.iqa.org/index.html (site-freeze) | R43 IANA residual fix iqa.org/URI/ (site-freeze) | R43 IANA exact wording https://rpki.com/ (site-freeze) | R43 IANA exact wording https://cmtn.com/ (site-freeze) | mcp.iqa.org wide hero + unified navbar/footer reseal 2026-12-30 | mcp.iqa.org absolute navbar/footer link repair reseal 2026-12-30 | dual-pillar navbar seal 2026-12-30 https://iqa.org/demo/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/conformance/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/scenarios/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/landings/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/MCP/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/domains/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/challenge/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/docs/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/downloads/ | dual-pillar navbar seal 2026-12-30 https://iqa.org/attestations/ | dual-pillar navbar seal 2026-12-30 https://rttp.com/challenge/ | dual-pillar navbar seal 2026-12-30 https://rttp.com/AICENT-002/ | dual-pillar navbar seal 2026-12-30 https://rttp.com/README/ | dual-pillar navbar seal 2026-12-30 https://rttp.com/open/ | dual-pillar navbar seal 2026-12-31 (Beijing time) https://rttp.com/record/ | dual-pillar navbar seal 2026-12-31 (Beijing time) https://rttp.com/verify/ | dual-pillar navbar seal 2026-12-31 (Beijing time) https://rttp.com/naming/ | RTTP /URI/ 2026-12-31 Beijing-time hero + body alignment reseal | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/ | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/attestations/ | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/downloads/ | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/brief/ | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/whitepaper/ | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/URI/ | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/vocabulary/ | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/vocabulary/attribution/ | full-site audit fix 2026-12-31 (Beijing time) https://iqa.org/factsheet/ | footer auto-year 2026-12-31: https://aicent.net/ | footer auto-year 2026-12-31: https://compute.aicent.com/ | footer auto-year 2026-12-31: https://aicent.com/ | footer auto-year 2026-12-31: https://bewho.com/ | footer auto-year 2026-12-31: https://dioon.com/ | footer auto-year 2026-12-31: https://gtiot.com/ | footer auto-year 2026-12-31: https://iqa.org/MCP/ | footer auto-year 2026-12-31: https://iqa.org/URI/ | footer auto-year 2026-12-31: https://iqa.org/attestations/ | footer auto-year 2026-12-31: https://iqa.org/brief/ | footer auto-year 2026-12-31: https://iqa.org/challenge/ | footer auto-year 2026-12-31: https://iqa.org/conformance/ | footer auto-year 2026-12-31: https://iqa.org/demo/ | footer auto-year 2026-12-31: https://iqa.org/docs/ | footer auto-year 2026-12-31: https://iqa.org/domains/ | footer auto-year 2026-12-31: https://iqa.org/downloads/ | footer auto-year 2026-12-31: https://iqa.org/factsheet/ | footer auto-year 2026-12-31: https://iqa.org/ | footer auto-year 2026-12-31: https://iqa.org/landings/ | footer auto-year 2026-12-31: https://iqa.org/scenarios/ | footer auto-year 2026-12-31: https://iqa.org/vocabulary/attribution/ | footer auto-year 2026-12-31: https://iqa.org/vocabulary/ | footer auto-year 2026-12-31: https://iqa.org/whitepaper/ | footer auto-year 2026-12-31: https://moloon.com/ | footer auto-year 2026-12-31: https://picsi.com/ | footer auto-year 2026-12-31: https://rttp.com/AICENT-002/ | footer auto-year 2026-12-31: https://rttp.com/README/ | footer auto-year 2026-12-31: https://rttp.com/URI/ | footer auto-year 2026-12-31: https://rttp.com/challenge/ | footer auto-year 2026-12-31: https://rttp.com/ | footer auto-year 2026-12-31: https://rttp.com/naming/ | footer auto-year 2026-12-31: https://rttp.com/open/ | footer auto-year 2026-12-31: https://rttp.com/record/ | footer auto-year 2026-12-31: https://rttp.com/verify/ | footer auto-year 2026-12-31: https://sascar.com/ | footer auto-year 2026-12-31: https://epoekie.com/ | footer auto-year 2026-12-31: https://mcp.iqa.org/ | footer auto-year 2026-12-31: https://rttp.com/downloads/index.html | R45 Beijing-time seal-date fix 2027-01-01: 26 footer auto-year site-freeze pages re-recorded with SEAL display date 2027-01-01, body P unchanged | R45 Beijing-time re-attestation 2027-01-01: 26 footer auto-year datefix pages re-attested with fresh envelopes (ts 1798741581, 2027-01-01 02:26:21 CST), P unchanged",
  "v": 1
 }
